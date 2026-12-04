@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:iron_fancy_lantern"
+    }
+  ],
+  "result": {
+    "id": "dotea:french_fancy_lantern",
+    "count": 1
+  }
+}

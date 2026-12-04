@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "dawnoftimeextras:block/acacia_foundation_column_top",
-    "top": "dawnoftimeextras:block/acacia_foundation_column_top",
-    "side": "dawnoftimeextras:block/acacia_foundation_column"
-  }
-}

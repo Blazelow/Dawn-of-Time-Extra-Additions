@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:stone_bricks_machicolation"
+    }
+  ],
+  "result": {
+    "id": "dotea:french_machicolation",
+    "count": 1
+  }
+}

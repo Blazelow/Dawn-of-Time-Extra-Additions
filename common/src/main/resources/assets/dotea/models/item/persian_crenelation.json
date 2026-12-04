@@ -1,0 +1,125 @@
+{
+  "parent": "dawnoftimebuilder:item/sandstone_crenelation",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/quartz_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/stone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/limestone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/deepslate_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/tuff_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/granite_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/andesite_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/diorite_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/basalt_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/calcite_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/dripstone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/netherrack_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "dotea:item/blackstone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "dotea:item/end_stone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "dotea:item/prismarine_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "dotea:item/dark_prismarine_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "dotea:item/sandstone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "dotea:item/purpur_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "dotea:item/red_sandstone_persian_crenelation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "dotea:item/marble_persian_crenelation"
+    }
+  ]
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "dawnoftimeextras:block/netherrack_bricks_masonry",
-    "top": "dawnoftimeextras:block/netherrack_bricks_masonry",
-    "side": "dawnoftimeextras:block/netherrack_bricks_masonry"
-  }
-}

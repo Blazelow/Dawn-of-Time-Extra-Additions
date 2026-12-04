@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "dotea:block/cherry_foundation_column_top",
+    "top": "dotea:block/cherry_foundation_column_top",
+    "side": "dotea:block/cherry_foundation_column"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:roman_black_fresco",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:roman_black_fresco",
+              "properties": [
+                "colour"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

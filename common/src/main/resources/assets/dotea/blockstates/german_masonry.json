@@ -1,0 +1,61 @@
+{
+  "variants": {
+    "material=stone": {
+      "model": "dotea:block/stone_bricks_masonry"
+    },
+    "material=andesite": {
+      "model": "dotea:block/andesite_bricks_masonry"
+    },
+    "material=basalt": {
+      "model": "dotea:block/basalt_bricks_masonry"
+    },
+    "material=blackstone": {
+      "model": "dotea:block/blackstone_bricks_masonry"
+    },
+    "material=calcite": {
+      "model": "dotea:block/calcite_bricks_masonry"
+    },
+    "material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry"
+    },
+    "material=deepslate": {
+      "model": "dotea:block/deepslate_bricks_masonry"
+    },
+    "material=diorite": {
+      "model": "dotea:block/diorite_bricks_masonry"
+    },
+    "material=dripstone": {
+      "model": "dotea:block/dripstone_bricks_masonry"
+    },
+    "material=end_stone": {
+      "model": "dotea:block/end_stone_bricks_masonry"
+    },
+    "material=granite": {
+      "model": "dotea:block/granite_bricks_masonry"
+    },
+    "material=limestone": {
+      "model": "dotea:block/limestone_bricks_masonry"
+    },
+    "material=netherrack": {
+      "model": "dotea:block/netherrack_bricks_masonry"
+    },
+    "material=prismarine": {
+      "model": "dotea:block/prismarine_bricks_masonry"
+    },
+    "material=purpur": {
+      "model": "dotea:block/purpur_bricks_masonry"
+    },
+    "material=quartz": {
+      "model": "dotea:block/quartz_bricks_masonry"
+    },
+    "material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_bricks_masonry"
+    },
+    "material=sandstone": {
+      "model": "dotea:block/sandstone_bricks_masonry"
+    },
+    "material=tuff": {
+      "model": "dotea:block/tuff_bricks_masonry"
+    }
+  }
+}

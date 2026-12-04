@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:spruce_paper_door"
+    }
+  ],
+  "result": {
+    "id": "dotea:japanese_paper_door",
+    "count": 1
+  }
+}

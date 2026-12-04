@@ -1,0 +1,904 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_post_none"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_small",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_post_small"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "pillar_big",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_post_big"
+      }
+    },
+    {
+      "when": {
+        "fence_pillar": "cap_pillar_big",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_post_cap_big"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_railing_side",
+        "y": 270
+      }
+    }
+  ]
+}

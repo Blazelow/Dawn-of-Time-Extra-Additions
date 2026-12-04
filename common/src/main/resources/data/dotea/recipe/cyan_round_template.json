@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " i ",
+    "idi",
+    " i "
+  ],
+  "key": {
+    "i": {
+      "item": "dawnoftimebuilder:white_painted_stone"
+    },
+    "d": {
+      "item": "minecraft:cyan_dye"
+    }
+  },
+  "result": {
+    "id": "dotea:pre_columbian_cyan_round_template",
+    "count": 6
+  }
+}

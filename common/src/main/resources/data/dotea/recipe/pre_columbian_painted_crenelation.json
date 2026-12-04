@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:red_painted_crenelation"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_painted_crenelation",
+    "count": 1
+  }
+}

@@ -1,0 +1,4228 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "none",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "above",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_middle"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_middle"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_middle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_middle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "both",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_middle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_side_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_top"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "vertical_connection": "under",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flowery_noside_top",
+        "y": 270
+      }
+    }
+  ]
+}

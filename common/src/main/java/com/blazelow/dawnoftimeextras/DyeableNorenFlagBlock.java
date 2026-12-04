@@ -1,0 +1,45 @@
+package com.blazelow.dawnoftimeextras;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.phys.BlockHitResult;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class DyeableNorenFlagBlock extends HangingNorenFlagBlock {
+    public DyeableNorenFlagBlock(Properties properties) {
+        super(properties);
+        this.registerDefaultState(this.defaultBlockState().setValue(DyeableBlocks.COLOUR, DyeColor.WHITE));
+    }
+
+    @Override
+    protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+                                              Player player, InteractionHand hand, BlockHitResult hit) {
+        List<BlockPos> chain = new ArrayList<>();
+        chain.add(pos);
+        for (BlockPos p = pos.above(); level.getBlockState(p).is(this); p = p.above()) {
+            chain.add(p);
+        }
+        for (BlockPos p = pos.below(); level.getBlockState(p).is(this); p = p.below()) {
+            chain.add(p);
+        }
+        ItemInteractionResult result = DyeableBlocks.dye(stack, level, player, chain.toArray(new BlockPos[0]));
+        return result == ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION
+                ? super.useItemOn(stack, state, level, pos, player, hand, hit) : result;
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        super.createBlockStateDefinition(builder);
+        builder.add(DyeableBlocks.COLOUR);
+    }
+}

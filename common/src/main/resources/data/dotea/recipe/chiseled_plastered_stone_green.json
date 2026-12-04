@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:green_chiseled_plastered_stone"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_green_chiseled_plastered_stone",
+    "count": 1
+  }
+}

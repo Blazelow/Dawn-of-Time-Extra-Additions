@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:smooth_white_terracotta_slab"
+    }
+  ],
+  "result": {
+    "id": "dotea:roman_smooth_terracotta_slab",
+    "count": 1
+  }
+}

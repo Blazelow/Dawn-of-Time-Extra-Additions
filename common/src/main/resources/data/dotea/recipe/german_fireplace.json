@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:stone_bricks_fireplace"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_fireplace",
+    "count": 1
+  }
+}

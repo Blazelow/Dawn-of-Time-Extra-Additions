@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "material=quartz": {
+      "model": "dotea:block/quartz_pillar"
+    },
+    "material=stone": {
+      "model": "dotea:block/stone_pillar"
+    },
+    "material=limestone": {
+      "model": "dotea:block/limestone_pillar"
+    },
+    "material=deepslate": {
+      "model": "dotea:block/deepslate_pillar"
+    },
+    "material=tuff": {
+      "model": "dotea:block/tuff_pillar"
+    },
+    "material=granite": {
+      "model": "dotea:block/granite_pillar"
+    },
+    "material=andesite": {
+      "model": "dotea:block/andesite_pillar"
+    },
+    "material=diorite": {
+      "model": "dotea:block/diorite_pillar"
+    },
+    "material=basalt": {
+      "model": "dotea:block/basalt_pillar"
+    },
+    "material=calcite": {
+      "model": "dotea:block/calcite_pillar"
+    },
+    "material=dripstone": {
+      "model": "dotea:block/dripstone_pillar"
+    },
+    "material=netherrack": {
+      "model": "dotea:block/netherrack_pillar"
+    },
+    "material=blackstone": {
+      "model": "dotea:block/blackstone_pillar"
+    },
+    "material=end_stone": {
+      "model": "dotea:block/end_stone_pillar"
+    },
+    "material=prismarine": {
+      "model": "dotea:block/prismarine_pillar"
+    },
+    "material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_pillar"
+    },
+    "material=sandstone": {
+      "model": "dotea:block/sandstone_pillar"
+    },
+    "material=purpur": {
+      "model": "dotea:block/purpur_pillar"
+    },
+    "material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_pillar"
+    },
+    "material=marble": {
+      "model": "dawnoftimebuilder:block/roman/marble_pillar"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "dotea:block/plastered_stone_slab_bottom" },
+        "type=top": { "model": "dotea:block/plastered_stone_slab_top" },
+        "type=double": { "model": "dotea:block/plastered_stone_slab_double" }
+    }
+}

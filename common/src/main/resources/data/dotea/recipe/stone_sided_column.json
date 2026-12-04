@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:limestone_sided_column"
+    }
+  ],
+  "result": {
+    "id": "dotea:french_sided_column",
+    "count": 1
+  }
+}

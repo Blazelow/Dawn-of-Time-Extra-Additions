@@ -1,0 +1,125 @@
+{
+  "parent": "dawnoftimebuilder:item/limestone_gargoyle",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/quartz_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/stone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dawnoftimebuilder:item/limestone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/deepslate_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/tuff_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/granite_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/andesite_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/diorite_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/basalt_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/calcite_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/dripstone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/netherrack_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "dotea:item/blackstone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "dotea:item/end_stone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "dotea:item/prismarine_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "dotea:item/dark_prismarine_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "dotea:item/sandstone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "dotea:item/purpur_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "dotea:item/red_sandstone_gargoyle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "dotea:item/quartz_gargoyle"
+    }
+  ]
+}

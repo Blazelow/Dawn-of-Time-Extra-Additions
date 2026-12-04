@@ -1,0 +1,296 @@
+{
+  "parent": "block/block",
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "texture": "#top",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "texture": "#top",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#frieze"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8,
+            16
+          ],
+          "texture": "#frieze",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            16,
+            16
+          ],
+          "texture": "#frieze",
+          "cullface": "east"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "particle": "#frieze",
+    "side": "dotea:block/stone_bricks_masonry_icon",
+    "top": "dotea:block/stone_bricks_masonry_icon",
+    "frieze": "dotea:block/stone_bricks_masonry_icon"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        0,
+        -3
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/quartz_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dawnoftimebuilder:item/stone_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/limestone_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/deepslate_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/tuff_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/granite_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/andesite_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/diorite_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/basalt_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/calcite_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/dripstone_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/netherrack_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "dotea:item/blackstone_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "dotea:item/end_stone_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "dotea:item/prismarine_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "dotea:item/dark_prismarine_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "dotea:item/sandstone_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "dotea:item/purpur_bricks_masonry_plate"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "dotea:item/red_sandstone_bricks_masonry_plate"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:marble_pillar"
+    }
+  ],
+  "result": {
+    "id": "dotea:roman_pillar",
+    "count": 1
+  }
+}

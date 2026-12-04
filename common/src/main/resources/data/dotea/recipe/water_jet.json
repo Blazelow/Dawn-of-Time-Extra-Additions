@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:stone_bricks_water_jet"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_water_jet",
+    "count": 1
+  }
+}

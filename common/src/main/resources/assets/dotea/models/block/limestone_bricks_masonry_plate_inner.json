@@ -1,0 +1,8 @@
+{
+  "parent": "dotea:block/general/plate_inner",
+  "textures": {
+    "side": "dotea:block/limestone_bricks_masonry",
+    "top": "dotea:block/limestone_bricks_masonry",
+    "frieze": "dotea:block/limestone_bricks_masonry"
+  }
+}

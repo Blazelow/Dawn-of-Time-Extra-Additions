@@ -1,8 +1,0 @@
-{
-    "parent": "block/inner_stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/smooth_cyan_terracotta",
-        "top": "dawnoftimeextras:block/smooth_cyan_terracotta",
-        "side": "dawnoftimeextras:block/smooth_cyan_terracotta"
-    }
-}

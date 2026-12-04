@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:lattice_stone_bricks_window"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_stone_lattice_window",
+    "count": 1
+  }
+}

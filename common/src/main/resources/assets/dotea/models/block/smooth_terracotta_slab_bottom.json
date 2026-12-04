@@ -1,0 +1,8 @@
+{
+    "parent": "block/slab",
+    "textures": {
+        "bottom": "dotea:block/smooth_terracotta",
+        "top": "dotea:block/smooth_terracotta",
+        "side": "dotea:block/smooth_terracotta"
+    }
+}

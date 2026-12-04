@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:spruce_foundation"
+    }
+  ],
+  "result": {
+    "id": "dotea:japanese_foundation",
+    "count": 1
+  }
+}

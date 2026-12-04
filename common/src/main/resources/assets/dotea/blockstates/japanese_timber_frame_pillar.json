@@ -1,0 +1,148 @@
+{
+  "variants": {
+    "axis=x,wood=acacia": {
+      "model": "dotea:block/acacia_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=bamboo": {
+      "model": "dotea:block/bamboo_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=birch": {
+      "model": "dotea:block/birch_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=cherry": {
+      "model": "dotea:block/cherry_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=crimson": {
+      "model": "dotea:block/crimson_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=jungle": {
+      "model": "dotea:block/jungle_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=mangrove": {
+      "model": "dotea:block/mangrove_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=oak": {
+      "model": "dotea:block/oak_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=spruce": {
+      "model": "dotea:block/spruce_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,wood=warped": {
+      "model": "dotea:block/warped_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,wood=acacia": {
+      "model": "dotea:block/acacia_timber_frame_pillar"
+    },
+    "axis=y,wood=bamboo": {
+      "model": "dotea:block/bamboo_timber_frame_pillar"
+    },
+    "axis=y,wood=birch": {
+      "model": "dotea:block/birch_timber_frame_pillar"
+    },
+    "axis=y,wood=cherry": {
+      "model": "dotea:block/cherry_timber_frame_pillar"
+    },
+    "axis=y,wood=crimson": {
+      "model": "dotea:block/crimson_timber_frame_pillar"
+    },
+    "axis=y,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_timber_frame_pillar"
+    },
+    "axis=y,wood=jungle": {
+      "model": "dotea:block/jungle_timber_frame_pillar"
+    },
+    "axis=y,wood=mangrove": {
+      "model": "dotea:block/mangrove_timber_frame_pillar"
+    },
+    "axis=y,wood=oak": {
+      "model": "dotea:block/oak_timber_frame_pillar"
+    },
+    "axis=y,wood=spruce": {
+      "model": "dotea:block/spruce_timber_frame_pillar"
+    },
+    "axis=y,wood=warped": {
+      "model": "dotea:block/warped_timber_frame_pillar"
+    },
+    "axis=z,wood=acacia": {
+      "model": "dotea:block/acacia_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=bamboo": {
+      "model": "dotea:block/bamboo_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=birch": {
+      "model": "dotea:block/birch_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=cherry": {
+      "model": "dotea:block/cherry_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=crimson": {
+      "model": "dotea:block/crimson_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=jungle": {
+      "model": "dotea:block/jungle_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=mangrove": {
+      "model": "dotea:block/mangrove_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=oak": {
+      "model": "dotea:block/oak_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=spruce": {
+      "model": "dotea:block/spruce_timber_frame_pillar",
+      "x": 90
+    },
+    "axis=z,wood=warped": {
+      "model": "dotea:block/warped_timber_frame_pillar",
+      "x": 90
+    },
+    "wood=charred_spruce,axis=y": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_timber_frame_pillar"
+    },
+    "wood=charred_spruce,axis=z": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_timber_frame_pillar",
+      "x": 90
+    },
+    "wood=charred_spruce,axis=x": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_timber_frame_pillar",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

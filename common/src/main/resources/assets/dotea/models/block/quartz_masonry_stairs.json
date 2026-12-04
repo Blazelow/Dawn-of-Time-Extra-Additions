@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "dotea:block/quartz_masonry",
+    "top": "dotea:block/quartz_masonry",
+    "side": "dotea:block/quartz_masonry"
+  }
+}

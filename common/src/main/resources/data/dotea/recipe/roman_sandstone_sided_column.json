@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:sandstone_sided_column"
+    }
+  ],
+  "result": {
+    "id": "dotea:roman_sandstone_sided_column",
+    "count": 1
+  }
+}

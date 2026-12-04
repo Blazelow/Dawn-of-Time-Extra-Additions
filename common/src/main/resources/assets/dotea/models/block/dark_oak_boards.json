@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "dotea:block/dark_oak_boards",
+        "side": "dotea:block/dark_oak_boards"
+    }
+}

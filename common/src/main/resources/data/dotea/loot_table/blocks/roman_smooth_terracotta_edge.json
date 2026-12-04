@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:roman_smooth_terracotta_edge",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:roman_smooth_terracotta_edge",
+              "properties": [
+                "colour", "painted_white"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

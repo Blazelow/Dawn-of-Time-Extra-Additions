@@ -1,0 +1,112 @@
+{
+  "variants": {
+    "type=bottom,wood=acacia": {
+      "model": "dotea:block/acacia_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=bamboo": {
+      "model": "dotea:block/bamboo_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=birch": {
+      "model": "dotea:block/birch_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=cherry": {
+      "model": "dotea:block/cherry_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=crimson": {
+      "model": "dotea:block/crimson_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=jungle": {
+      "model": "dotea:block/jungle_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=mangrove": {
+      "model": "dotea:block/mangrove_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=oak": {
+      "model": "dotea:block/oak_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=spruce": {
+      "model": "dotea:block/spruce_foundation_column_slab_slab_bottom"
+    },
+    "type=bottom,wood=warped": {
+      "model": "dotea:block/warped_foundation_column_slab_slab_bottom"
+    },
+    "type=double,wood=acacia": {
+      "model": "dotea:block/acacia_foundation_column"
+    },
+    "type=double,wood=bamboo": {
+      "model": "dotea:block/bamboo_foundation_column"
+    },
+    "type=double,wood=birch": {
+      "model": "dotea:block/birch_foundation_column"
+    },
+    "type=double,wood=cherry": {
+      "model": "dotea:block/cherry_foundation_column"
+    },
+    "type=double,wood=crimson": {
+      "model": "dotea:block/crimson_foundation_column"
+    },
+    "type=double,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_foundation_column"
+    },
+    "type=double,wood=jungle": {
+      "model": "dotea:block/jungle_foundation_column"
+    },
+    "type=double,wood=mangrove": {
+      "model": "dotea:block/mangrove_foundation_column"
+    },
+    "type=double,wood=oak": {
+      "model": "dotea:block/oak_foundation_column"
+    },
+    "type=double,wood=spruce": {
+      "model": "dotea:block/spruce_foundation_column"
+    },
+    "type=double,wood=warped": {
+      "model": "dotea:block/warped_foundation_column"
+    },
+    "type=top,wood=acacia": {
+      "model": "dotea:block/acacia_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=bamboo": {
+      "model": "dotea:block/bamboo_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=birch": {
+      "model": "dotea:block/birch_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=cherry": {
+      "model": "dotea:block/cherry_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=crimson": {
+      "model": "dotea:block/crimson_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=jungle": {
+      "model": "dotea:block/jungle_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=mangrove": {
+      "model": "dotea:block/mangrove_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=oak": {
+      "model": "dotea:block/oak_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=spruce": {
+      "model": "dotea:block/spruce_foundation_column_slab_slab_top"
+    },
+    "type=top,wood=warped": {
+      "model": "dotea:block/warped_foundation_column_slab_slab_top"
+    },
+    "wood=charred_spruce,type=bottom": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation_slab_bottom"
+    },
+    "wood=charred_spruce,type=top": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation_slab_top"
+    },
+    "wood=charred_spruce,type=double": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation"
+    }
+  }
+}

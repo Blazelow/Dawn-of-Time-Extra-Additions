@@ -1,0 +1,208 @@
+{
+  "variants": {
+    "wood=acacia": [
+      {
+        "model": "dotea:block/acacia_foundation_column"
+      },
+      {
+        "model": "dotea:block/acacia_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/acacia_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/acacia_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=bamboo": [
+      {
+        "model": "dotea:block/bamboo_foundation_column"
+      },
+      {
+        "model": "dotea:block/bamboo_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/bamboo_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/bamboo_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=birch": [
+      {
+        "model": "dotea:block/birch_foundation_column"
+      },
+      {
+        "model": "dotea:block/birch_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/birch_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/birch_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=cherry": [
+      {
+        "model": "dotea:block/cherry_foundation_column"
+      },
+      {
+        "model": "dotea:block/cherry_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/cherry_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/cherry_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=crimson": [
+      {
+        "model": "dotea:block/crimson_foundation_column"
+      },
+      {
+        "model": "dotea:block/crimson_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/crimson_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/crimson_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=dark_oak": [
+      {
+        "model": "dotea:block/dark_oak_foundation_column"
+      },
+      {
+        "model": "dotea:block/dark_oak_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/dark_oak_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/dark_oak_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=jungle": [
+      {
+        "model": "dotea:block/jungle_foundation_column"
+      },
+      {
+        "model": "dotea:block/jungle_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/jungle_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/jungle_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=mangrove": [
+      {
+        "model": "dotea:block/mangrove_foundation_column"
+      },
+      {
+        "model": "dotea:block/mangrove_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/mangrove_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/mangrove_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=oak": [
+      {
+        "model": "dotea:block/oak_foundation_column"
+      },
+      {
+        "model": "dotea:block/oak_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/oak_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/oak_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=spruce": [
+      {
+        "model": "dotea:block/spruce_foundation_column"
+      },
+      {
+        "model": "dotea:block/spruce_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/spruce_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/spruce_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=warped": [
+      {
+        "model": "dotea:block/warped_foundation_column"
+      },
+      {
+        "model": "dotea:block/warped_foundation_column",
+        "y": 90
+      },
+      {
+        "model": "dotea:block/warped_foundation_column",
+        "y": 180
+      },
+      {
+        "model": "dotea:block/warped_foundation_column",
+        "y": 270
+      }
+    ],
+    "wood=charred_spruce": [
+      {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation"
+      },
+      {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation",
+        "y": 90
+      },
+      {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation",
+        "y": 180
+      },
+      {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_foundation",
+        "y": 270
+      }
+    ]
+  }
+}

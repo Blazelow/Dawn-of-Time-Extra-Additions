@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "dotea:block/smooth_terracotta_slab_bottom" },
+        "type=top": { "model": "dotea:block/smooth_terracotta_slab_top" },
+        "type=double": { "model": "dotea:block/smooth_terracotta" }
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:stone_bricks_masonry_plate"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_masonry_plate",
+    "count": 1
+  }
+}

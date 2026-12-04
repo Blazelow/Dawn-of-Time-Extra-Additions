@@ -1,0 +1,8 @@
+{
+    "parent": "block/inner_stairs",
+    "textures": {
+        "bottom": "dotea:block/mangrove_boards",
+        "top": "dotea:block/mangrove_boards",
+        "side": "dotea:block/mangrove_boards"
+    }
+}

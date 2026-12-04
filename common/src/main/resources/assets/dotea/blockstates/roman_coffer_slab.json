@@ -1,0 +1,184 @@
+{
+  "variants": {
+    "type=bottom,material=quartz": {
+      "model": "dotea:block/quartz_coffer_slab_bottom"
+    },
+    "type=top,material=quartz": {
+      "model": "dotea:block/quartz_coffer_slab_top"
+    },
+    "type=double,material=quartz": {
+      "model": "dotea:block/quartz_coffer"
+    },
+    "type=bottom,material=stone": {
+      "model": "dotea:block/stone_coffer_slab_bottom"
+    },
+    "type=top,material=stone": {
+      "model": "dotea:block/stone_coffer_slab_top"
+    },
+    "type=double,material=stone": {
+      "model": "dotea:block/stone_coffer"
+    },
+    "type=bottom,material=limestone": {
+      "model": "dotea:block/limestone_coffer_slab_bottom"
+    },
+    "type=top,material=limestone": {
+      "model": "dotea:block/limestone_coffer_slab_top"
+    },
+    "type=double,material=limestone": {
+      "model": "dotea:block/limestone_coffer"
+    },
+    "type=bottom,material=deepslate": {
+      "model": "dotea:block/deepslate_coffer_slab_bottom"
+    },
+    "type=top,material=deepslate": {
+      "model": "dotea:block/deepslate_coffer_slab_top"
+    },
+    "type=double,material=deepslate": {
+      "model": "dotea:block/deepslate_coffer"
+    },
+    "type=bottom,material=tuff": {
+      "model": "dotea:block/tuff_coffer_slab_bottom"
+    },
+    "type=top,material=tuff": {
+      "model": "dotea:block/tuff_coffer_slab_top"
+    },
+    "type=double,material=tuff": {
+      "model": "dotea:block/tuff_coffer"
+    },
+    "type=bottom,material=granite": {
+      "model": "dotea:block/granite_coffer_slab_bottom"
+    },
+    "type=top,material=granite": {
+      "model": "dotea:block/granite_coffer_slab_top"
+    },
+    "type=double,material=granite": {
+      "model": "dotea:block/granite_coffer"
+    },
+    "type=bottom,material=andesite": {
+      "model": "dotea:block/andesite_coffer_slab_bottom"
+    },
+    "type=top,material=andesite": {
+      "model": "dotea:block/andesite_coffer_slab_top"
+    },
+    "type=double,material=andesite": {
+      "model": "dotea:block/andesite_coffer"
+    },
+    "type=bottom,material=diorite": {
+      "model": "dotea:block/diorite_coffer_slab_bottom"
+    },
+    "type=top,material=diorite": {
+      "model": "dotea:block/diorite_coffer_slab_top"
+    },
+    "type=double,material=diorite": {
+      "model": "dotea:block/diorite_coffer"
+    },
+    "type=bottom,material=basalt": {
+      "model": "dotea:block/basalt_coffer_slab_bottom"
+    },
+    "type=top,material=basalt": {
+      "model": "dotea:block/basalt_coffer_slab_top"
+    },
+    "type=double,material=basalt": {
+      "model": "dotea:block/basalt_coffer"
+    },
+    "type=bottom,material=calcite": {
+      "model": "dotea:block/calcite_coffer_slab_bottom"
+    },
+    "type=top,material=calcite": {
+      "model": "dotea:block/calcite_coffer_slab_top"
+    },
+    "type=double,material=calcite": {
+      "model": "dotea:block/calcite_coffer"
+    },
+    "type=bottom,material=dripstone": {
+      "model": "dotea:block/dripstone_coffer_slab_bottom"
+    },
+    "type=top,material=dripstone": {
+      "model": "dotea:block/dripstone_coffer_slab_top"
+    },
+    "type=double,material=dripstone": {
+      "model": "dotea:block/dripstone_coffer"
+    },
+    "type=bottom,material=netherrack": {
+      "model": "dotea:block/netherrack_coffer_slab_bottom"
+    },
+    "type=top,material=netherrack": {
+      "model": "dotea:block/netherrack_coffer_slab_top"
+    },
+    "type=double,material=netherrack": {
+      "model": "dotea:block/netherrack_coffer"
+    },
+    "type=bottom,material=blackstone": {
+      "model": "dotea:block/blackstone_coffer_slab_bottom"
+    },
+    "type=top,material=blackstone": {
+      "model": "dotea:block/blackstone_coffer_slab_top"
+    },
+    "type=double,material=blackstone": {
+      "model": "dotea:block/blackstone_coffer"
+    },
+    "type=bottom,material=end_stone": {
+      "model": "dotea:block/end_stone_coffer_slab_bottom"
+    },
+    "type=top,material=end_stone": {
+      "model": "dotea:block/end_stone_coffer_slab_top"
+    },
+    "type=double,material=end_stone": {
+      "model": "dotea:block/end_stone_coffer"
+    },
+    "type=bottom,material=prismarine": {
+      "model": "dotea:block/prismarine_coffer_slab_bottom"
+    },
+    "type=top,material=prismarine": {
+      "model": "dotea:block/prismarine_coffer_slab_top"
+    },
+    "type=double,material=prismarine": {
+      "model": "dotea:block/prismarine_coffer"
+    },
+    "type=bottom,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_coffer_slab_bottom"
+    },
+    "type=top,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_coffer_slab_top"
+    },
+    "type=double,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_coffer"
+    },
+    "type=bottom,material=sandstone": {
+      "model": "dotea:block/sandstone_coffer_slab_bottom"
+    },
+    "type=top,material=sandstone": {
+      "model": "dotea:block/sandstone_coffer_slab_top"
+    },
+    "type=double,material=sandstone": {
+      "model": "dotea:block/sandstone_coffer"
+    },
+    "type=bottom,material=purpur": {
+      "model": "dotea:block/purpur_coffer_slab_bottom"
+    },
+    "type=top,material=purpur": {
+      "model": "dotea:block/purpur_coffer_slab_top"
+    },
+    "type=double,material=purpur": {
+      "model": "dotea:block/purpur_coffer"
+    },
+    "type=bottom,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_coffer_slab_bottom"
+    },
+    "type=top,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_coffer_slab_top"
+    },
+    "type=double,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_coffer"
+    },
+    "material=marble,type=bottom": {
+      "model": "dawnoftimebuilder:block/roman/marble_coffer_slab_bottom"
+    },
+    "material=marble,type=top": {
+      "model": "dawnoftimebuilder:block/roman/marble_coffer_slab_top"
+    },
+    "material=marble,type=double": {
+      "model": "dawnoftimebuilder:block/roman/marble_coffer"
+    }
+  }
+}

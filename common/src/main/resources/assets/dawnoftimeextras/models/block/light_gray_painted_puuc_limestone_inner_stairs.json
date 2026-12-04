@@ -1,8 +1,0 @@
-{
-    "parent": "block/inner_stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/light_gray_painted_puuc_limestone",
-        "top": "dawnoftimeextras:block/light_gray_painted_puuc_limestone",
-        "side": "dawnoftimeextras:block/light_gray_painted_puuc_limestone"
-    }
-}

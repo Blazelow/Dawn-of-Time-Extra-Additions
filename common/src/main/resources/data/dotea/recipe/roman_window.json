@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:birch_window"
+    }
+  ],
+  "result": {
+    "id": "dotea:roman_window",
+    "count": 1
+  }
+}

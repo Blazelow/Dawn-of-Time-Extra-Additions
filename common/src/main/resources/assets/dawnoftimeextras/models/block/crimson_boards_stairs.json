@@ -1,8 +1,0 @@
-{
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/crimson_boards",
-        "top": "dawnoftimeextras:block/crimson_boards",
-        "side": "dawnoftimeextras:block/crimson_boards"
-    }
-}

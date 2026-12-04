@@ -1,0 +1,1714 @@
+{
+  "variants": {
+    "material=stone,facing=east,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=west,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=south,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_plate"
+    },
+    "material=stone,facing=north,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=west,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=south,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer"
+    },
+    "material=stone,facing=north,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=west,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer"
+    },
+    "material=stone,facing=south,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=north,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=east,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=west,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=south,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner"
+    },
+    "material=stone,facing=north,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=west,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner"
+    },
+    "material=stone,facing=south,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=north,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_plate"
+    },
+    "material=andesite,facing=north,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer"
+    },
+    "material=andesite,facing=north,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer"
+    },
+    "material=andesite,facing=south,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner"
+    },
+    "material=andesite,facing=north,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner"
+    },
+    "material=andesite,facing=south,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_plate"
+    },
+    "material=basalt,facing=north,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer"
+    },
+    "material=basalt,facing=north,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer"
+    },
+    "material=basalt,facing=south,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner"
+    },
+    "material=basalt,facing=north,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner"
+    },
+    "material=basalt,facing=south,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate"
+    },
+    "material=blackstone,facing=north,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer"
+    },
+    "material=blackstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer"
+    },
+    "material=blackstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner"
+    },
+    "material=blackstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner"
+    },
+    "material=blackstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_plate"
+    },
+    "material=calcite,facing=north,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer"
+    },
+    "material=calcite,facing=north,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer"
+    },
+    "material=calcite,facing=south,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner"
+    },
+    "material=calcite,facing=north,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner"
+    },
+    "material=calcite,facing=south,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate"
+    },
+    "material=dark_prismarine,facing=north,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer"
+    },
+    "material=dark_prismarine,facing=north,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer"
+    },
+    "material=dark_prismarine,facing=south,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner"
+    },
+    "material=dark_prismarine,facing=north,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner"
+    },
+    "material=dark_prismarine,facing=south,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate"
+    },
+    "material=deepslate,facing=north,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer"
+    },
+    "material=deepslate,facing=north,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer"
+    },
+    "material=deepslate,facing=south,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner"
+    },
+    "material=deepslate,facing=north,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner"
+    },
+    "material=deepslate,facing=south,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_plate"
+    },
+    "material=diorite,facing=north,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer"
+    },
+    "material=diorite,facing=north,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer"
+    },
+    "material=diorite,facing=south,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner"
+    },
+    "material=diorite,facing=north,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner"
+    },
+    "material=diorite,facing=south,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate"
+    },
+    "material=dripstone,facing=north,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer"
+    },
+    "material=dripstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer"
+    },
+    "material=dripstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner"
+    },
+    "material=dripstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner"
+    },
+    "material=dripstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate"
+    },
+    "material=end_stone,facing=north,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer"
+    },
+    "material=end_stone,facing=north,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer"
+    },
+    "material=end_stone,facing=south,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner"
+    },
+    "material=end_stone,facing=north,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner"
+    },
+    "material=end_stone,facing=south,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=east,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=west,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=south,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_plate"
+    },
+    "material=granite,facing=north,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=west,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=south,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer"
+    },
+    "material=granite,facing=north,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=west,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer"
+    },
+    "material=granite,facing=south,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=north,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=east,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=west,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=south,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner"
+    },
+    "material=granite,facing=north,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=west,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner"
+    },
+    "material=granite,facing=south,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=north,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_plate"
+    },
+    "material=limestone,facing=north,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer"
+    },
+    "material=limestone,facing=north,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer"
+    },
+    "material=limestone,facing=south,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner"
+    },
+    "material=limestone,facing=north,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner"
+    },
+    "material=limestone,facing=south,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate"
+    },
+    "material=netherrack,facing=north,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer"
+    },
+    "material=netherrack,facing=north,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer"
+    },
+    "material=netherrack,facing=south,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner"
+    },
+    "material=netherrack,facing=north,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner"
+    },
+    "material=netherrack,facing=south,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate"
+    },
+    "material=prismarine,facing=north,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer"
+    },
+    "material=prismarine,facing=north,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer"
+    },
+    "material=prismarine,facing=south,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner"
+    },
+    "material=prismarine,facing=north,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner"
+    },
+    "material=prismarine,facing=south,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_plate"
+    },
+    "material=purpur,facing=north,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer"
+    },
+    "material=purpur,facing=north,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer"
+    },
+    "material=purpur,facing=south,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner"
+    },
+    "material=purpur,facing=north,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner"
+    },
+    "material=purpur,facing=south,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_plate"
+    },
+    "material=quartz,facing=north,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer"
+    },
+    "material=quartz,facing=north,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer"
+    },
+    "material=quartz,facing=south,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner"
+    },
+    "material=quartz,facing=north,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner"
+    },
+    "material=quartz,facing=south,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate"
+    },
+    "material=red_sandstone,facing=north,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer"
+    },
+    "material=red_sandstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer"
+    },
+    "material=red_sandstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner"
+    },
+    "material=red_sandstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner"
+    },
+    "material=red_sandstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate"
+    },
+    "material=sandstone,facing=north,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer"
+    },
+    "material=sandstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer"
+    },
+    "material=sandstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner"
+    },
+    "material=sandstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner"
+    },
+    "material=sandstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_plate"
+    },
+    "material=tuff,facing=north,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer"
+    },
+    "material=tuff,facing=north,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer"
+    },
+    "material=tuff,facing=south,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner"
+    },
+    "material=tuff,facing=north,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner"
+    },
+    "material=tuff,facing=south,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_plate_inner",
+      "y": 90,
+      "uvlock": true
+    }
+  }
+}

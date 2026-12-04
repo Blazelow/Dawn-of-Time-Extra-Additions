@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "lit=false,wood=acacia": {
+      "model": "dotea:block/acacia_irori_fireplace_off"
+    },
+    "lit=false,wood=bamboo": {
+      "model": "dotea:block/bamboo_irori_fireplace_off"
+    },
+    "lit=false,wood=birch": {
+      "model": "dotea:block/birch_irori_fireplace_off"
+    },
+    "lit=false,wood=cherry": {
+      "model": "dotea:block/cherry_irori_fireplace_off"
+    },
+    "lit=false,wood=crimson": {
+      "model": "dotea:block/crimson_irori_fireplace_off"
+    },
+    "lit=false,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_irori_fireplace_off"
+    },
+    "lit=false,wood=jungle": {
+      "model": "dotea:block/jungle_irori_fireplace_off"
+    },
+    "lit=false,wood=mangrove": {
+      "model": "dotea:block/mangrove_irori_fireplace_off"
+    },
+    "lit=false,wood=oak": {
+      "model": "dotea:block/oak_irori_fireplace_off"
+    },
+    "lit=false,wood=spruce": {
+      "model": "dotea:block/spruce_irori_fireplace_off"
+    },
+    "lit=false,wood=warped": {
+      "model": "dotea:block/warped_irori_fireplace_off"
+    },
+    "lit=true,wood=acacia": {
+      "model": "dotea:block/acacia_irori_fireplace_on"
+    },
+    "lit=true,wood=bamboo": {
+      "model": "dotea:block/bamboo_irori_fireplace_on"
+    },
+    "lit=true,wood=birch": {
+      "model": "dotea:block/birch_irori_fireplace_on"
+    },
+    "lit=true,wood=cherry": {
+      "model": "dotea:block/cherry_irori_fireplace_on"
+    },
+    "lit=true,wood=crimson": {
+      "model": "dotea:block/crimson_irori_fireplace_on"
+    },
+    "lit=true,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_irori_fireplace_on"
+    },
+    "lit=true,wood=jungle": {
+      "model": "dotea:block/jungle_irori_fireplace_on"
+    },
+    "lit=true,wood=mangrove": {
+      "model": "dotea:block/mangrove_irori_fireplace_on"
+    },
+    "lit=true,wood=oak": {
+      "model": "dotea:block/oak_irori_fireplace_on"
+    },
+    "lit=true,wood=spruce": {
+      "model": "dotea:block/spruce_irori_fireplace_on"
+    },
+    "lit=true,wood=warped": {
+      "model": "dotea:block/warped_irori_fireplace_on"
+    },
+    "wood=charred_spruce,lit=true": {
+      "model": "dotea:block/charred_spruce_irori_fireplace_on"
+    },
+    "wood=charred_spruce,lit=false": {
+      "model": "dotea:block/charred_spruce_irori_fireplace_off"
+    }
+  }
+}

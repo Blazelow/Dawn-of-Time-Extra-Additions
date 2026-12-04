@@ -1,0 +1,125 @@
+{
+  "parent": "dawnoftimebuilder:item/marble_coffer",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/quartz_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/stone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/limestone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/deepslate_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/tuff_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/granite_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/andesite_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/diorite_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/basalt_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/calcite_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/dripstone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/netherrack_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "dotea:item/blackstone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "dotea:item/end_stone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "dotea:item/prismarine_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "dotea:item/dark_prismarine_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "dotea:item/sandstone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "dotea:item/purpur_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "dotea:item/red_sandstone_coffer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "dawnoftimebuilder:item/marble_coffer"
+    }
+  ]
+}

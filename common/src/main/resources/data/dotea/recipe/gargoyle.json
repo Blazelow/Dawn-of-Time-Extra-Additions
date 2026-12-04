@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:limestone_gargoyle"
+    }
+  ],
+  "result": {
+    "id": "dotea:french_gargoyle",
+    "count": 1
+  }
+}

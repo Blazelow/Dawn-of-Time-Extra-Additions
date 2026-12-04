@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "material=quartz": {
+      "model": "dotea:block/quartz_big_flower_pot"
+    },
+    "material=stone": {
+      "model": "dotea:block/stone_big_flower_pot"
+    },
+    "material=limestone": {
+      "model": "dotea:block/limestone_big_flower_pot"
+    },
+    "material=deepslate": {
+      "model": "dotea:block/deepslate_big_flower_pot"
+    },
+    "material=tuff": {
+      "model": "dotea:block/tuff_big_flower_pot"
+    },
+    "material=granite": {
+      "model": "dotea:block/granite_big_flower_pot"
+    },
+    "material=andesite": {
+      "model": "dotea:block/andesite_big_flower_pot"
+    },
+    "material=diorite": {
+      "model": "dotea:block/diorite_big_flower_pot"
+    },
+    "material=basalt": {
+      "model": "dotea:block/basalt_big_flower_pot"
+    },
+    "material=calcite": {
+      "model": "dotea:block/calcite_big_flower_pot"
+    },
+    "material=dripstone": {
+      "model": "dotea:block/dripstone_big_flower_pot"
+    },
+    "material=netherrack": {
+      "model": "dotea:block/netherrack_big_flower_pot"
+    },
+    "material=blackstone": {
+      "model": "dotea:block/blackstone_big_flower_pot"
+    },
+    "material=end_stone": {
+      "model": "dotea:block/end_stone_big_flower_pot"
+    },
+    "material=prismarine": {
+      "model": "dotea:block/prismarine_big_flower_pot"
+    },
+    "material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_big_flower_pot"
+    },
+    "material=sandstone": {
+      "model": "dotea:block/sandstone_big_flower_pot"
+    },
+    "material=purpur": {
+      "model": "dotea:block/purpur_big_flower_pot"
+    },
+    "material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_big_flower_pot"
+    },
+    "material=marble": {
+      "model": "dawnoftimebuilder:block/roman/marble_big_flower_pot"
+    }
+  }
+}

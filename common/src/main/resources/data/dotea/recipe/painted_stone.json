@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:white_painted_stone"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_painted_stone",
+    "count": 1
+  }
+}

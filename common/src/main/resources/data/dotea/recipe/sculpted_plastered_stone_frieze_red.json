@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:red_sculpted_plastered_stone_frieze"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_red_sculpted_plastered_stone_frieze",
+    "count": 1
+  }
+}

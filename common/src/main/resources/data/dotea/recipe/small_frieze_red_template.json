@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "IiI"
+  ],
+  "key": {
+    "I": {
+      "item": "dawnoftimebuilder:white_painted_stone"
+    },
+    "i": {
+      "item": "minecraft:red_dye"
+    }
+  },
+  "result": {
+    "id": "dotea:pre_columbian_meander_small_frieze_template",
+    "count": 6
+  }
+}

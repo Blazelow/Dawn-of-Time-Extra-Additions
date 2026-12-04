@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "i i",
+    "idi",
+    "i i"
+  ],
+  "key": {
+    "i": {
+      "item": "dawnoftimebuilder:white_painted_stone"
+    },
+    "d": {
+      "item": "minecraft:light_blue_dye"
+    }
+  },
+  "result": {
+    "id": "dotea:pre_columbian_light_blue_double_ring_template",
+    "count": 6
+  }
+}

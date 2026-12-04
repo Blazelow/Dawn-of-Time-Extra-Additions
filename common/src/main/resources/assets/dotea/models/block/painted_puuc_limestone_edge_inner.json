@@ -1,0 +1,8 @@
+{
+	"parent": "dawnoftimebuilder:block/general/small_plate_inner",
+	"textures": {
+		"side": "dotea:block/painted_puuc_limestone",
+		"top": "dotea:block/painted_puuc_limestone",
+		"frieze": "dotea:block/painted_puuc_limestone"
+	}
+}

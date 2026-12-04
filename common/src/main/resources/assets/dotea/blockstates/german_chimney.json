@@ -1,0 +1,232 @@
+{
+  "variants": {
+    "material=stone,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_chimney_top"
+    },
+    "material=stone,vertical_connection=both": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_chimney_middle"
+    },
+    "material=stone,vertical_connection=above": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_chimney_bottom"
+    },
+    "material=stone,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_chimney_top"
+    },
+    "material=andesite,vertical_connection=above": {
+      "model": "dotea:block/andesite_chimney_bottom"
+    },
+    "material=andesite,vertical_connection=under": {
+      "model": "dotea:block/andesite_chimney_top"
+    },
+    "material=andesite,vertical_connection=both": {
+      "model": "dotea:block/andesite_chimney_middle"
+    },
+    "material=andesite,vertical_connection=none": {
+      "model": "dotea:block/andesite_chimney_top"
+    },
+    "material=basalt,vertical_connection=above": {
+      "model": "dotea:block/basalt_chimney_bottom"
+    },
+    "material=basalt,vertical_connection=under": {
+      "model": "dotea:block/basalt_chimney_top"
+    },
+    "material=basalt,vertical_connection=both": {
+      "model": "dotea:block/basalt_chimney_middle"
+    },
+    "material=basalt,vertical_connection=none": {
+      "model": "dotea:block/basalt_chimney_top"
+    },
+    "material=blackstone,vertical_connection=above": {
+      "model": "dotea:block/blackstone_chimney_bottom"
+    },
+    "material=blackstone,vertical_connection=under": {
+      "model": "dotea:block/blackstone_chimney_top"
+    },
+    "material=blackstone,vertical_connection=both": {
+      "model": "dotea:block/blackstone_chimney_middle"
+    },
+    "material=blackstone,vertical_connection=none": {
+      "model": "dotea:block/blackstone_chimney_top"
+    },
+    "material=calcite,vertical_connection=above": {
+      "model": "dotea:block/calcite_chimney_bottom"
+    },
+    "material=calcite,vertical_connection=under": {
+      "model": "dotea:block/calcite_chimney_top"
+    },
+    "material=calcite,vertical_connection=both": {
+      "model": "dotea:block/calcite_chimney_middle"
+    },
+    "material=calcite,vertical_connection=none": {
+      "model": "dotea:block/calcite_chimney_top"
+    },
+    "material=dark_prismarine,vertical_connection=above": {
+      "model": "dotea:block/dark_prismarine_chimney_bottom"
+    },
+    "material=dark_prismarine,vertical_connection=under": {
+      "model": "dotea:block/dark_prismarine_chimney_top"
+    },
+    "material=dark_prismarine,vertical_connection=both": {
+      "model": "dotea:block/dark_prismarine_chimney_middle"
+    },
+    "material=dark_prismarine,vertical_connection=none": {
+      "model": "dotea:block/dark_prismarine_chimney_top"
+    },
+    "material=deepslate,vertical_connection=above": {
+      "model": "dotea:block/deepslate_chimney_bottom"
+    },
+    "material=deepslate,vertical_connection=under": {
+      "model": "dotea:block/deepslate_chimney_top"
+    },
+    "material=deepslate,vertical_connection=both": {
+      "model": "dotea:block/deepslate_chimney_middle"
+    },
+    "material=deepslate,vertical_connection=none": {
+      "model": "dotea:block/deepslate_chimney_top"
+    },
+    "material=diorite,vertical_connection=above": {
+      "model": "dotea:block/diorite_chimney_bottom"
+    },
+    "material=diorite,vertical_connection=under": {
+      "model": "dotea:block/diorite_chimney_top"
+    },
+    "material=diorite,vertical_connection=both": {
+      "model": "dotea:block/diorite_chimney_middle"
+    },
+    "material=diorite,vertical_connection=none": {
+      "model": "dotea:block/diorite_chimney_top"
+    },
+    "material=dripstone,vertical_connection=above": {
+      "model": "dotea:block/dripstone_chimney_bottom"
+    },
+    "material=dripstone,vertical_connection=under": {
+      "model": "dotea:block/dripstone_chimney_top"
+    },
+    "material=dripstone,vertical_connection=both": {
+      "model": "dotea:block/dripstone_chimney_middle"
+    },
+    "material=dripstone,vertical_connection=none": {
+      "model": "dotea:block/dripstone_chimney_top"
+    },
+    "material=end_stone,vertical_connection=above": {
+      "model": "dotea:block/end_stone_chimney_bottom"
+    },
+    "material=end_stone,vertical_connection=under": {
+      "model": "dotea:block/end_stone_chimney_top"
+    },
+    "material=end_stone,vertical_connection=both": {
+      "model": "dotea:block/end_stone_chimney_middle"
+    },
+    "material=end_stone,vertical_connection=none": {
+      "model": "dotea:block/end_stone_chimney_top"
+    },
+    "material=granite,vertical_connection=above": {
+      "model": "dotea:block/granite_chimney_bottom"
+    },
+    "material=granite,vertical_connection=under": {
+      "model": "dotea:block/granite_chimney_top"
+    },
+    "material=granite,vertical_connection=both": {
+      "model": "dotea:block/granite_chimney_middle"
+    },
+    "material=granite,vertical_connection=none": {
+      "model": "dotea:block/granite_chimney_top"
+    },
+    "material=limestone,vertical_connection=above": {
+      "model": "dotea:block/limestone_chimney_bottom"
+    },
+    "material=limestone,vertical_connection=under": {
+      "model": "dotea:block/limestone_chimney_top"
+    },
+    "material=limestone,vertical_connection=both": {
+      "model": "dotea:block/limestone_chimney_middle"
+    },
+    "material=limestone,vertical_connection=none": {
+      "model": "dotea:block/limestone_chimney_top"
+    },
+    "material=netherrack,vertical_connection=above": {
+      "model": "dotea:block/netherrack_chimney_bottom"
+    },
+    "material=netherrack,vertical_connection=under": {
+      "model": "dotea:block/netherrack_chimney_top"
+    },
+    "material=netherrack,vertical_connection=both": {
+      "model": "dotea:block/netherrack_chimney_middle"
+    },
+    "material=netherrack,vertical_connection=none": {
+      "model": "dotea:block/netherrack_chimney_top"
+    },
+    "material=prismarine,vertical_connection=above": {
+      "model": "dotea:block/prismarine_chimney_bottom"
+    },
+    "material=prismarine,vertical_connection=under": {
+      "model": "dotea:block/prismarine_chimney_top"
+    },
+    "material=prismarine,vertical_connection=both": {
+      "model": "dotea:block/prismarine_chimney_middle"
+    },
+    "material=prismarine,vertical_connection=none": {
+      "model": "dotea:block/prismarine_chimney_top"
+    },
+    "material=purpur,vertical_connection=above": {
+      "model": "dotea:block/purpur_chimney_bottom"
+    },
+    "material=purpur,vertical_connection=under": {
+      "model": "dotea:block/purpur_chimney_top"
+    },
+    "material=purpur,vertical_connection=both": {
+      "model": "dotea:block/purpur_chimney_middle"
+    },
+    "material=purpur,vertical_connection=none": {
+      "model": "dotea:block/purpur_chimney_top"
+    },
+    "material=quartz,vertical_connection=above": {
+      "model": "dotea:block/quartz_chimney_bottom"
+    },
+    "material=quartz,vertical_connection=under": {
+      "model": "dotea:block/quartz_chimney_top"
+    },
+    "material=quartz,vertical_connection=both": {
+      "model": "dotea:block/quartz_chimney_middle"
+    },
+    "material=quartz,vertical_connection=none": {
+      "model": "dotea:block/quartz_chimney_top"
+    },
+    "material=red_sandstone,vertical_connection=above": {
+      "model": "dotea:block/red_sandstone_chimney_bottom"
+    },
+    "material=red_sandstone,vertical_connection=under": {
+      "model": "dotea:block/red_sandstone_chimney_top"
+    },
+    "material=red_sandstone,vertical_connection=both": {
+      "model": "dotea:block/red_sandstone_chimney_middle"
+    },
+    "material=red_sandstone,vertical_connection=none": {
+      "model": "dotea:block/red_sandstone_chimney_top"
+    },
+    "material=sandstone,vertical_connection=above": {
+      "model": "dotea:block/sandstone_chimney_bottom"
+    },
+    "material=sandstone,vertical_connection=under": {
+      "model": "dotea:block/sandstone_chimney_top"
+    },
+    "material=sandstone,vertical_connection=both": {
+      "model": "dotea:block/sandstone_chimney_middle"
+    },
+    "material=sandstone,vertical_connection=none": {
+      "model": "dotea:block/sandstone_chimney_top"
+    },
+    "material=tuff,vertical_connection=above": {
+      "model": "dotea:block/tuff_chimney_bottom"
+    },
+    "material=tuff,vertical_connection=under": {
+      "model": "dotea:block/tuff_chimney_top"
+    },
+    "material=tuff,vertical_connection=both": {
+      "model": "dotea:block/tuff_chimney_middle"
+    },
+    "material=tuff,vertical_connection=none": {
+      "model": "dotea:block/tuff_chimney_top"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:japanese_cushion",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:japanese_cushion",
+              "properties": [
+                "colour"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

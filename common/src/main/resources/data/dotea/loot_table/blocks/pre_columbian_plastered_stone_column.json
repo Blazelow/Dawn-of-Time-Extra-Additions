@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:pre_columbian_plastered_stone_column",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:pre_columbian_plastered_stone_column",
+              "properties": [
+                "colour", "painted_white",
+                "material"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:charred_spruce_glass_pane"
+    }
+  ],
+  "result": {
+    "id": "dotea:japanese_glass_pane",
+    "count": 1
+  }
+}

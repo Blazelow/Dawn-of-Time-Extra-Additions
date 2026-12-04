@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=east": { "model": "dotea:block/feathered_serpent_sculpture", "y" : 270},
+        "facing=south": { "model": "dotea:block/feathered_serpent_sculpture" },
+        "facing=west": { "model": "dotea:block/feathered_serpent_sculpture", "y": 90 },
+        "facing=north": { "model": "dotea:block/feathered_serpent_sculpture", "y": 180 }
+    }
+}

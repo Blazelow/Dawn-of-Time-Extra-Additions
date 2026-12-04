@@ -1,0 +1,1524 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/pool_water_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/pool_water_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/pool_water_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/pool_water_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/pool_water_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/pool_water_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    },
+    {
+      "when": {
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_small_pool_floor"
+      }
+    },
+    {
+      "when": {
+        "has_pillar": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_small_pool_pillar"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_small_pool_bottom"
+      }
+    },
+    {
+      "when": {
+        "level": "1",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_11px"
+      }
+    },
+    {
+      "when": {
+        "level": "2",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_12px"
+      }
+    },
+    {
+      "when": {
+        "level": "3",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_13px"
+      }
+    },
+    {
+      "when": {
+        "level": "4",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_14px"
+      }
+    },
+    {
+      "when": {
+        "level": "5",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_15px"
+      }
+    },
+    {
+      "when": {
+        "level": "6",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/pool_16px"
+      }
+    }
+  ]
+}

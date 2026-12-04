@@ -1,0 +1,7 @@
+{
+    "parent": "dawnoftimebuilder:block/general/template_dot_pane_side",
+    "textures": {
+        "edge": "dotea:block/acacia_paper_wall",
+        "pane": "dotea:block/acacia_paper_wall_grid"
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dotea:pre_columbian_square_wave_small_frieze_template"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_square_wave_small_frieze_template",
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": {
+        "rgb": 1908001,
+        "show_in_tooltip": false
+      }
+    }
+  }
+}

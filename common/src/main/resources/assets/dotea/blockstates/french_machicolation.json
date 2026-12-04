@@ -1,0 +1,1204 @@
+{
+  "variants": {
+    "material=stone,facing=north,horizontal_connection=none": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_none"
+    },
+    "material=stone,facing=north,horizontal_connection=left": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_left"
+    },
+    "material=stone,facing=north,horizontal_connection=right": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_right"
+    },
+    "material=stone,facing=north,horizontal_connection=both": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_both"
+    },
+    "material=stone,facing=east,horizontal_connection=none": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=stone,facing=east,horizontal_connection=left": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=stone,facing=east,horizontal_connection=right": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=stone,facing=east,horizontal_connection=both": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=stone,facing=south,horizontal_connection=none": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=stone,facing=south,horizontal_connection=left": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=stone,facing=south,horizontal_connection=right": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=stone,facing=south,horizontal_connection=both": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=stone,facing=west,horizontal_connection=none": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=stone,facing=west,horizontal_connection=left": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=stone,facing=west,horizontal_connection=right": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=stone,facing=west,horizontal_connection=both": {
+      "model": "dawnoftimebuilder:block/german/stone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=andesite,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/andesite_bricks_machicolation_none"
+    },
+    "material=andesite,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/andesite_bricks_machicolation_left"
+    },
+    "material=andesite,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/andesite_bricks_machicolation_right"
+    },
+    "material=andesite,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/andesite_bricks_machicolation_both"
+    },
+    "material=andesite,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/andesite_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=andesite,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/andesite_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=andesite,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/andesite_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=andesite,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/andesite_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=andesite,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/andesite_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=andesite,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/andesite_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=andesite,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/andesite_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=andesite,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/andesite_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=andesite,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/andesite_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=andesite,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/andesite_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=andesite,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/andesite_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=andesite,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/andesite_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=basalt,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/basalt_bricks_machicolation_none"
+    },
+    "material=basalt,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/basalt_bricks_machicolation_left"
+    },
+    "material=basalt,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/basalt_bricks_machicolation_right"
+    },
+    "material=basalt,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/basalt_bricks_machicolation_both"
+    },
+    "material=basalt,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/basalt_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=basalt,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/basalt_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=basalt,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/basalt_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=basalt,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/basalt_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=basalt,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/basalt_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=basalt,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/basalt_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=basalt,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/basalt_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=basalt,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/basalt_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=basalt,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/basalt_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=basalt,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/basalt_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=basalt,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/basalt_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=basalt,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/basalt_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=blackstone,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/blackstone_bricks_machicolation_none"
+    },
+    "material=blackstone,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/blackstone_bricks_machicolation_left"
+    },
+    "material=blackstone,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/blackstone_bricks_machicolation_right"
+    },
+    "material=blackstone,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/blackstone_bricks_machicolation_both"
+    },
+    "material=blackstone,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/blackstone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=blackstone,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/blackstone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=blackstone,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/blackstone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=blackstone,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/blackstone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=blackstone,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/blackstone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=blackstone,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/blackstone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=blackstone,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/blackstone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=blackstone,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/blackstone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=blackstone,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/blackstone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=blackstone,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/blackstone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=blackstone,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/blackstone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=blackstone,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/blackstone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=calcite,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/calcite_bricks_machicolation_none"
+    },
+    "material=calcite,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/calcite_bricks_machicolation_left"
+    },
+    "material=calcite,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/calcite_bricks_machicolation_right"
+    },
+    "material=calcite,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/calcite_bricks_machicolation_both"
+    },
+    "material=calcite,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/calcite_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=calcite,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/calcite_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=calcite,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/calcite_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=calcite,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/calcite_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=calcite,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/calcite_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=calcite,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/calcite_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=calcite,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/calcite_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=calcite,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/calcite_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=calcite,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/calcite_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=calcite,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/calcite_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=calcite,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/calcite_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=calcite,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/calcite_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_none"
+    },
+    "material=dark_prismarine,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_left"
+    },
+    "material=dark_prismarine,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_right"
+    },
+    "material=dark_prismarine,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_both"
+    },
+    "material=dark_prismarine,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/dark_prismarine_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=deepslate,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/deepslate_bricks_machicolation_none"
+    },
+    "material=deepslate,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/deepslate_bricks_machicolation_left"
+    },
+    "material=deepslate,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/deepslate_bricks_machicolation_right"
+    },
+    "material=deepslate,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/deepslate_bricks_machicolation_both"
+    },
+    "material=deepslate,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/deepslate_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=deepslate,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/deepslate_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=deepslate,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/deepslate_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=deepslate,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/deepslate_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=deepslate,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/deepslate_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=deepslate,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/deepslate_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=deepslate,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/deepslate_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=deepslate,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/deepslate_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=deepslate,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/deepslate_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=deepslate,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/deepslate_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=deepslate,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/deepslate_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=deepslate,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/deepslate_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=diorite,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/diorite_bricks_machicolation_none"
+    },
+    "material=diorite,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/diorite_bricks_machicolation_left"
+    },
+    "material=diorite,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/diorite_bricks_machicolation_right"
+    },
+    "material=diorite,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/diorite_bricks_machicolation_both"
+    },
+    "material=diorite,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/diorite_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=diorite,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/diorite_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=diorite,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/diorite_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=diorite,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/diorite_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=diorite,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/diorite_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=diorite,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/diorite_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=diorite,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/diorite_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=diorite,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/diorite_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=diorite,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/diorite_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=diorite,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/diorite_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=diorite,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/diorite_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=diorite,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/diorite_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=dripstone,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/dripstone_bricks_machicolation_none"
+    },
+    "material=dripstone,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/dripstone_bricks_machicolation_left"
+    },
+    "material=dripstone,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/dripstone_bricks_machicolation_right"
+    },
+    "material=dripstone,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/dripstone_bricks_machicolation_both"
+    },
+    "material=dripstone,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/dripstone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=dripstone,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/dripstone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=dripstone,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/dripstone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=dripstone,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/dripstone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=dripstone,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/dripstone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=dripstone,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/dripstone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=dripstone,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/dripstone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=dripstone,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/dripstone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=dripstone,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/dripstone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=dripstone,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/dripstone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=dripstone,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/dripstone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=dripstone,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/dripstone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=end_stone,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/end_stone_bricks_machicolation_none"
+    },
+    "material=end_stone,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/end_stone_bricks_machicolation_left"
+    },
+    "material=end_stone,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/end_stone_bricks_machicolation_right"
+    },
+    "material=end_stone,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/end_stone_bricks_machicolation_both"
+    },
+    "material=end_stone,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/end_stone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=end_stone,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/end_stone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=end_stone,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/end_stone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=end_stone,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/end_stone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=end_stone,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/end_stone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=end_stone,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/end_stone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=end_stone,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/end_stone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=end_stone,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/end_stone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=end_stone,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/end_stone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=end_stone,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/end_stone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=end_stone,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/end_stone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=end_stone,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/end_stone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=granite,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/granite_bricks_machicolation_none"
+    },
+    "material=granite,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/granite_bricks_machicolation_left"
+    },
+    "material=granite,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/granite_bricks_machicolation_right"
+    },
+    "material=granite,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/granite_bricks_machicolation_both"
+    },
+    "material=granite,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/granite_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=granite,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/granite_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=granite,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/granite_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=granite,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/granite_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=granite,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/granite_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=granite,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/granite_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=granite,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/granite_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=granite,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/granite_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=granite,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/granite_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=granite,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/granite_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=granite,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/granite_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=granite,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/granite_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=limestone,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/limestone_bricks_machicolation_none"
+    },
+    "material=limestone,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/limestone_bricks_machicolation_left"
+    },
+    "material=limestone,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/limestone_bricks_machicolation_right"
+    },
+    "material=limestone,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/limestone_bricks_machicolation_both"
+    },
+    "material=limestone,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/limestone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=limestone,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/limestone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=limestone,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/limestone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=limestone,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/limestone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=limestone,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/limestone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=limestone,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/limestone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=limestone,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/limestone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=limestone,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/limestone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=limestone,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/limestone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=limestone,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/limestone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=limestone,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/limestone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=limestone,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/limestone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=netherrack,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/netherrack_bricks_machicolation_none"
+    },
+    "material=netherrack,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/netherrack_bricks_machicolation_left"
+    },
+    "material=netherrack,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/netherrack_bricks_machicolation_right"
+    },
+    "material=netherrack,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/netherrack_bricks_machicolation_both"
+    },
+    "material=netherrack,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/netherrack_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=netherrack,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/netherrack_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=netherrack,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/netherrack_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=netherrack,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/netherrack_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=netherrack,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/netherrack_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=netherrack,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/netherrack_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=netherrack,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/netherrack_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=netherrack,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/netherrack_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=netherrack,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/netherrack_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=netherrack,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/netherrack_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=netherrack,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/netherrack_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=netherrack,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/netherrack_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=prismarine,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/prismarine_bricks_machicolation_none"
+    },
+    "material=prismarine,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/prismarine_bricks_machicolation_left"
+    },
+    "material=prismarine,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/prismarine_bricks_machicolation_right"
+    },
+    "material=prismarine,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/prismarine_bricks_machicolation_both"
+    },
+    "material=prismarine,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/prismarine_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=prismarine,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/prismarine_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=prismarine,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/prismarine_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=prismarine,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/prismarine_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=prismarine,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/prismarine_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=prismarine,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/prismarine_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=prismarine,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/prismarine_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=prismarine,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/prismarine_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=prismarine,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/prismarine_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=prismarine,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/prismarine_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=prismarine,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/prismarine_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=prismarine,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/prismarine_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=purpur,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/purpur_bricks_machicolation_none"
+    },
+    "material=purpur,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/purpur_bricks_machicolation_left"
+    },
+    "material=purpur,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/purpur_bricks_machicolation_right"
+    },
+    "material=purpur,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/purpur_bricks_machicolation_both"
+    },
+    "material=purpur,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/purpur_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=purpur,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/purpur_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=purpur,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/purpur_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=purpur,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/purpur_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=purpur,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/purpur_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=purpur,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/purpur_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=purpur,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/purpur_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=purpur,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/purpur_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=purpur,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/purpur_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=purpur,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/purpur_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=purpur,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/purpur_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=purpur,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/purpur_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=quartz,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none"
+    },
+    "material=quartz,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left"
+    },
+    "material=quartz,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right"
+    },
+    "material=quartz,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both"
+    },
+    "material=quartz,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=quartz,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=quartz,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=quartz,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=quartz,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=quartz,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=quartz,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=quartz,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=quartz,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=quartz,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=quartz,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=quartz,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=red_sandstone,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_none"
+    },
+    "material=red_sandstone,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_left"
+    },
+    "material=red_sandstone,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_right"
+    },
+    "material=red_sandstone,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_both"
+    },
+    "material=red_sandstone,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=red_sandstone,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=red_sandstone,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=red_sandstone,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=red_sandstone,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=red_sandstone,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=red_sandstone,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=red_sandstone,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=red_sandstone,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=red_sandstone,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=red_sandstone,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=red_sandstone,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/red_sandstone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=sandstone,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/sandstone_bricks_machicolation_none"
+    },
+    "material=sandstone,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/sandstone_bricks_machicolation_left"
+    },
+    "material=sandstone,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/sandstone_bricks_machicolation_right"
+    },
+    "material=sandstone,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/sandstone_bricks_machicolation_both"
+    },
+    "material=sandstone,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/sandstone_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=sandstone,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/sandstone_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=sandstone,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/sandstone_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=sandstone,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/sandstone_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=sandstone,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/sandstone_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=sandstone,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/sandstone_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=sandstone,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/sandstone_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=sandstone,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/sandstone_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=sandstone,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/sandstone_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=sandstone,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/sandstone_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=sandstone,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/sandstone_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=sandstone,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/sandstone_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=tuff,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/tuff_bricks_machicolation_none"
+    },
+    "material=tuff,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/tuff_bricks_machicolation_left"
+    },
+    "material=tuff,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/tuff_bricks_machicolation_right"
+    },
+    "material=tuff,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/tuff_bricks_machicolation_both"
+    },
+    "material=tuff,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/tuff_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=tuff,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/tuff_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=tuff,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/tuff_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=tuff,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/tuff_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=tuff,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/tuff_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=tuff,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/tuff_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=tuff,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/tuff_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=tuff,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/tuff_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=tuff,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/tuff_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=tuff,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/tuff_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=tuff,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/tuff_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=tuff,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/tuff_bricks_machicolation_both",
+      "y": 270
+    },
+    "material=marble,facing=north,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none"
+    },
+    "material=marble,facing=north,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left"
+    },
+    "material=marble,facing=north,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right"
+    },
+    "material=marble,facing=north,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both"
+    },
+    "material=marble,facing=east,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none",
+      "y": 90
+    },
+    "material=marble,facing=east,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left",
+      "y": 90
+    },
+    "material=marble,facing=east,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right",
+      "y": 90
+    },
+    "material=marble,facing=east,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both",
+      "y": 90
+    },
+    "material=marble,facing=south,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none",
+      "y": 180
+    },
+    "material=marble,facing=south,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left",
+      "y": 180
+    },
+    "material=marble,facing=south,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right",
+      "y": 180
+    },
+    "material=marble,facing=south,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both",
+      "y": 180
+    },
+    "material=marble,facing=west,horizontal_connection=none": {
+      "model": "dotea:block/quartz_bricks_machicolation_none",
+      "y": 270
+    },
+    "material=marble,facing=west,horizontal_connection=left": {
+      "model": "dotea:block/quartz_bricks_machicolation_left",
+      "y": 270
+    },
+    "material=marble,facing=west,horizontal_connection=right": {
+      "model": "dotea:block/quartz_bricks_machicolation_right",
+      "y": 270
+    },
+    "material=marble,facing=west,horizontal_connection=both": {
+      "model": "dotea:block/quartz_bricks_machicolation_both",
+      "y": 270
+    }
+  }
+}

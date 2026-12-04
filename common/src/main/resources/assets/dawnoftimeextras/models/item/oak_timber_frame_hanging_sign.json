@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "dawnoftimeextras:item/oak_timber_frame_hanging_sign"
-  }
-}

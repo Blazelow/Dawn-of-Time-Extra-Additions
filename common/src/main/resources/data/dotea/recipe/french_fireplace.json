@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:limestone_fireplace"
+    }
+  ],
+  "result": {
+    "id": "dotea:french_fireplace",
+    "count": 1
+  }
+}

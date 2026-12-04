@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:red_paper_lantern"
+    }
+  ],
+  "result": {
+    "id": "dotea:japanese_paper_lantern",
+    "count": 1
+  }
+}

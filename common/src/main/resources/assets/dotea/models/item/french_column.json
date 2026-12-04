@@ -1,0 +1,23 @@
+{
+  "parent": "dawnoftimebuilder:item/iron_column",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dawnoftimebuilder:item/iron_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/gold_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/diamond_column"
+    }
+  ]
+}

@@ -41,9 +41,7 @@ jobs:
           java: 21
           dependencies: |
             dawn-of-time(required)
-            dawn-of-time-beyond-vanilla(required)
             fabric-api(required)
-            fusion-connected-textures(required)
 
       - name: Publish NeoForge
         uses: Kir-Antipov/mc-publish@v3.3
@@ -59,5 +57,3 @@ jobs:
           java: 21
           dependencies: |
             dawn-of-time(required)
-            dawn-of-time-beyond-vanilla(required)
-            fusion-connected-textures(required)

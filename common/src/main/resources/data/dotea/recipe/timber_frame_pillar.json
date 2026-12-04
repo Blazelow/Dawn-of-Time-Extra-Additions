@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:charred_spruce_timber_frame_pillar"
+    }
+  ],
+  "result": {
+    "id": "dotea:japanese_timber_frame_pillar",
+    "count": 1
+  }
+}

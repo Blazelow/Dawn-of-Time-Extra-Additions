@@ -2,6 +2,7 @@ package com.blazelow.dawnoftimeextras.mixin;
 
 import com.blazelow.dawnoftimeextras.DawnOfTimeExtras;
 import com.blazelow.dawnoftimeextras.ExtraAdditionsCategory;
+import com.blazelow.dawnoftimeextras.creative.CreativeGrouping;
 import com.blazelow.dawnoftimeextras.creative.ExtraAdditionsCategoryButton;
 import com.blazelow.dawnoftimeextras.creative.ExtraAdditionsGroupButton;
 import com.blazelow.dawnoftimeextras.creative.ExtraAdditionsSubTab;
@@ -17,6 +18,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -30,6 +32,10 @@ import java.util.List;
 public abstract class ExtraAdditionsCreativeMixin
         extends AbstractContainerScreen<CreativeModeInventoryScreen.ItemPickerMenu> {
 
+    @Shadow
+    private float scrollOffs;
+    @Unique
+    private List<CreativeGrouping.Header> dawnoftimeextras$headers = new ArrayList<>();
     @Unique
     private List<ExtraAdditionsCategoryButton> dawnoftimeextras$buttons;
     @Unique
@@ -84,7 +90,7 @@ public abstract class ExtraAdditionsCreativeMixin
         }
 
         this.dawnoftimeextras$subTabButtons = new ArrayList<>();
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < 4; i++) {
             final int subTabIndex = i;
             ExtraAdditionsSubTabButton subTabButton = new ExtraAdditionsSubTabButton(
                     this.leftPos + 156, this.topPos + 4, ExtraAdditionsSubTab.BUILDING, button -> {
@@ -117,6 +123,43 @@ public abstract class ExtraAdditionsCreativeMixin
             dawnoftimeextras$hasSetItemsYet = false;
         }
         this.dawnoftimeextras$toggleButtons(this.dawnoftimeextras$tabSelected);
+    }
+
+    @Inject(method = "render", at = @At("TAIL"))
+    private void dawnoftimeextras$renderHeaders(GuiGraphics graphics, int mouseX, int mouseY,
+                                                float partialTick, CallbackInfo ci) {
+        if (!this.dawnoftimeextras$tabSelected || this.dawnoftimeextras$headers.isEmpty()) {
+            return;
+        }
+        int extraRows = (this.menu.items.size() + CreativeGrouping.COLUMNS - 1) / CreativeGrouping.COLUMNS - 5;
+        int firstRow = Math.max(0, (int) (this.scrollOffs * extraRows + 0.5D));
+        for (CreativeGrouping.Header header : this.dawnoftimeextras$headers) {
+            int visible = header.row() - firstRow;
+            if (visible < 0 || visible >= 5) {
+                continue;
+            }
+            int x = this.leftPos + 9;
+            int y = this.topPos + 18 + visible * 18;
+            int width = CreativeGrouping.COLUMNS * 18;
+            graphics.fill(x - 1, y, x + width + 1, y + 17, 0xFFC6C6C6);
+            float available = width - 6.0F;
+            float scale = 0.8F;
+            String title = header.title();
+            int textWidth = this.font.width(title);
+            if (textWidth * scale > available) {
+                scale = Math.max(0.55F, available / textWidth);
+            }
+            if (this.font.width(title) * scale > available) {
+                title = this.font.plainSubstrByWidth(title, (int) (available / scale));
+            }
+            graphics.pose().pushPose();
+            graphics.pose().translate(x + 2, y + 4, 0.0F);
+            graphics.pose().scale(scale, scale, 1.0F);
+            graphics.drawString(this.font, title, 0, 0, 0x404040, false);
+            graphics.pose().popPose();
+            graphics.fill(x + 1, y + 12, x + width - 1, y + 13, 0xFF8B8B8B);
+            graphics.fill(x + 1, y + 13, x + width - 1, y + 14, 0xFFFFFFFF);
+        }
     }
 
     @Inject(method = "selectTab", at = @At("HEAD"))
@@ -204,19 +247,73 @@ public abstract class ExtraAdditionsCreativeMixin
     private void dawnoftimeextras$updateItems() {
         ExtraAdditionsCategory category = ExtraAdditionsCategory.values()[dawnoftimeextras$selectedCategoryID];
         this.menu.items.clear();
+        List<ItemStack> collected = new ArrayList<>();
         List<ExtraAdditionsSubTab> sets = ExtraAdditionsSubTab.forCategory(category);
         ExtraAdditionsSubTab subTab = dawnoftimeextras$selectedSubTab >= 0 && dawnoftimeextras$selectedSubTab < sets.size()
                 ? sets.get(dawnoftimeextras$selectedSubTab) : null;
         for (Block block : DawnOfTimeExtras.CATEGORY_BLOCKS.get(category)) {
             if (subTab == null || subTab.contains(block)) {
-                this.menu.items.add(new ItemStack(block));
+                collected.add(new ItemStack(block));
             }
         }
-        if (subTab == null) {
+        if (subTab == null || (category == ExtraAdditionsCategory.PRE_COLOMBIAN && subTab == ExtraAdditionsSubTab.TEMPLATES)) {
             for (Item item : DawnOfTimeExtras.CATEGORY_ITEMS.get(category)) {
-                this.menu.items.add(new ItemStack(item));
+                if (DawnOfTimeExtras.DYEABLE_TEMPLATE_ITEMS.contains(item)) {
+                    for (net.minecraft.world.item.DyeColor colour : net.minecraft.world.item.DyeColor.values()) {
+                        ItemStack stack = new ItemStack(item);
+                        stack.set(net.minecraft.core.component.DataComponents.DYED_COLOR,
+                                new net.minecraft.world.item.component.DyedItemColor(
+                                        colour.getTextureDiffuseColor() & 0xFFFFFF, false));
+                        collected.add(stack);
+                    }
+                } else {
+                    collected.add(new ItemStack(item));
+                }
             }
         }
+        List<CreativeGrouping.Header> headers = new ArrayList<>();
+        if (category == ExtraAdditionsCategory.PRE_COLOMBIAN && subTab == ExtraAdditionsSubTab.TEMPLATES) {
+            List<ItemStack> grouped = new ArrayList<>();
+            String lastKey = null;
+            List<String> order = List.of("wave", "round", "spiral", "double_ring", "small_frieze_red", "small_frieze_green", "lattice", "other");
+            List<ItemStack> sorted = new ArrayList<>(collected);
+            sorted.sort(java.util.Comparator.comparingInt(stack -> {
+                String path = net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem()).getPath();
+                return order.indexOf(path.contains("meander_small_frieze") ? "small_frieze_red"
+                        : path.contains("square_wave_small_frieze") ? "small_frieze_green"
+                        : path.endsWith("_wave_template") ? "wave"
+                        : path.endsWith("_round_template") ? "round"
+                        : path.endsWith("_spiral_template") ? "spiral"
+                        : path.endsWith("_double_ring_template") ? "double_ring"
+                        : path.endsWith("_painted_lattice") ? "lattice" : "other");
+            }));
+            for (ItemStack stack : sorted) {
+                String path = net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem()).getPath();
+                String key = path.contains("meander_small_frieze") ? "small_frieze_red"
+                        : path.contains("square_wave_small_frieze") ? "small_frieze_green"
+                        : path.endsWith("_wave_template") ? "wave"
+                        : path.endsWith("_round_template") ? "round"
+                        : path.endsWith("_spiral_template") ? "spiral"
+                        : path.endsWith("_double_ring_template") ? "double_ring"
+                        : path.endsWith("_painted_lattice") ? "lattice" : "other";
+                if (!key.equals(lastKey)) {
+                    while (grouped.size() % CreativeGrouping.COLUMNS != 0) {
+                        grouped.add(ItemStack.EMPTY);
+                    }
+                    headers.add(new CreativeGrouping.Header(grouped.size() / CreativeGrouping.COLUMNS,
+                            Component.translatable("creative.dotea.group." + key).getString()));
+                    for (int i = 0; i < CreativeGrouping.COLUMNS; i++) {
+                        grouped.add(ItemStack.EMPTY);
+                    }
+                    lastKey = key;
+                }
+                grouped.add(stack);
+            }
+            collected = grouped;
+        }
+        this.menu.items.addAll(collected);
+        this.dawnoftimeextras$headers = headers;
+        this.scrollOffs = 0.0F;
         this.menu.scrollTo(0.0F);
     }
 }

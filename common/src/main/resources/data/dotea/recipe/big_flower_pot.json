@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:marble_big_flower_pot"
+    }
+  ],
+  "result": {
+    "id": "dotea:roman_stone_big_flower_pot",
+    "count": 1
+  }
+}

@@ -16,7 +16,7 @@ import java.util.EnumMap;
 import java.util.Map;
 import java.util.function.Predicate;
 
-public class EdgeBlock extends CorneringBlock {
+public class EdgeBlock extends CorneringBlock implements net.minecraft.world.level.block.SimpleWaterloggedBlock {
     public static final MapCodec<EdgeBlock> CODEC = simpleCodec(EdgeBlock::new);
 
     public static final EnumProperty<Half> HALF = BlockStateProperties.HALF;

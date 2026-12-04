@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dotea:pre_columbian_meander_small_frieze_template"
+    },
+    {
+      "item": "minecraft:magenta_dye"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_meander_small_frieze_template",
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": {
+        "rgb": 13061821,
+        "show_in_tooltip": false
+      }
+    }
+  }
+}

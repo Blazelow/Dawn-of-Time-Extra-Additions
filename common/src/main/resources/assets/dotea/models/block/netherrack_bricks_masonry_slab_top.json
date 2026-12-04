@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "bottom": "dotea:block/netherrack_bricks_masonry",
+    "top": "dotea:block/netherrack_bricks_masonry",
+    "side": "dotea:block/netherrack_bricks_masonry"
+  }
+}

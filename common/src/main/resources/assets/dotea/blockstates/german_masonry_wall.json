@@ -1,0 +1,1809 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "up": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dotea:block/stone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "low",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "low",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "north": "tall",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side_tall",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side_tall",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_bricks_masonry_wall_side_tall",
+        "y": 270,
+        "uvlock": true
+      }
+    }
+  ]
+}

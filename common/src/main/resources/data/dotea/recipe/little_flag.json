@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:white_little_flag"
+    }
+  ],
+  "result": {
+    "id": "dotea:noren_flag",
+    "count": 1
+  }
+}

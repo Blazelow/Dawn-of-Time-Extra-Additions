@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "dotea:block/dripstone_bricks_masonry",
+    "top": "dotea:block/dripstone_bricks_masonry",
+    "side": "dotea:block/dripstone_bricks_masonry"
+  }
+}

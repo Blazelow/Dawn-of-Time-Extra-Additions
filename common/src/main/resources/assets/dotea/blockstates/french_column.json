@@ -1,0 +1,250 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis_x": "true",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_axis_x"
+      }
+    },
+    {
+      "when": {
+        "axis_z": "true",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_axis_z"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "none",
+        "small_top": "true",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_lone_small"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "none",
+        "small_top": "false",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_lone"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "under",
+        "small_top": "true",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_top_small"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "under",
+        "small_top": "false",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_top"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "above",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_bottom"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "both",
+        "metal": "iron"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/iron_column_middle"
+      }
+    },
+    {
+      "when": {
+        "axis_x": "true",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_axis_x"
+      }
+    },
+    {
+      "when": {
+        "axis_z": "true",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_axis_z"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "none",
+        "small_top": "true",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_lone_small"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "none",
+        "small_top": "false",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_lone"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "under",
+        "small_top": "true",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_top_small"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "under",
+        "small_top": "false",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_top"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "above",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_bottom"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "both",
+        "metal": "gold"
+      },
+      "apply": {
+        "model": "dotea:block/gold_column_middle"
+      }
+    },
+    {
+      "when": {
+        "axis_x": "true",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_axis_x"
+      }
+    },
+    {
+      "when": {
+        "axis_z": "true",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_axis_z"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "none",
+        "small_top": "true",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_lone_small"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "none",
+        "small_top": "false",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_lone"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "under",
+        "small_top": "true",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_top_small"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "under",
+        "small_top": "false",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_top"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "above",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_bottom"
+      }
+    },
+    {
+      "when": {
+        "axis_y": "true",
+        "vertical_connection": "both",
+        "metal": "diamond"
+      },
+      "apply": {
+        "model": "dotea:block/diamond_column_middle"
+      }
+    }
+  ]
+}

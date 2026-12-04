@@ -1,0 +1,8 @@
+{
+    "parent": "block/slab",
+    "textures": {
+        "bottom": "dotea:block/painted_stone",
+        "top": "dotea:block/painted_stone",
+        "side": "dotea:block/painted_stone"
+    }
+}

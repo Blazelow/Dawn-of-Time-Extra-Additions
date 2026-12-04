@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:marble_coffer_slab"
+    }
+  ],
+  "result": {
+    "id": "dotea:roman_coffer_slab",
+    "count": 1
+  }
+}

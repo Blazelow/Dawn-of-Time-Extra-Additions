@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:stone_bricks_chimney"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_chimney",
+    "count": 1
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "parent": "dotea:item/ornate_quartz_roman_sided_column",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/ornate_quartz_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/ornate_stone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/ornate_limestone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/ornate_deepslate_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/ornate_tuff_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/ornate_granite_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/ornate_andesite_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/ornate_diorite_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/ornate_basalt_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/ornate_calcite_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/ornate_dripstone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/ornate_netherrack_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "dotea:item/ornate_blackstone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "dotea:item/ornate_end_stone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "dotea:item/ornate_prismarine_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "dotea:item/ornate_dark_prismarine_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "dotea:item/ornate_sandstone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "dotea:item/ornate_purpur_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "dotea:item/ornate_red_sandstone_roman_sided_column"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "dotea:item/ornate_marble_roman_sided_column"
+    }
+  ]
+}

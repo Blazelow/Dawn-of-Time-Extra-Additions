@@ -1,0 +1,3244 @@
+{
+  "variants": {
+    "facing=east,type=bottom,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=bottom,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=double,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,type=top,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=bottom,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=double,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,type=top,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner"
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer"
+    },
+    "facing=south,type=bottom,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom"
+    },
+    "facing=south,type=bottom,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom"
+    },
+    "facing=south,type=double,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner"
+    },
+    "facing=south,type=double,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=double,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer"
+    },
+    "facing=south,type=double,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full"
+    },
+    "facing=south,type=double,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full"
+    },
+    "facing=south,type=top,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner"
+    },
+    "facing=south,type=top,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,type=top,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer"
+    },
+    "facing=south,type=top,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top"
+    },
+    "facing=south,type=top,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner"
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer"
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=bottom,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner"
+    },
+    "facing=west,type=double,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer"
+    },
+    "facing=west,type=double,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=double,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner"
+    },
+    "facing=west,type=top,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer"
+    },
+    "facing=west,type=top,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,type=top,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=bottom,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom"
+    },
+    "wood=charred_spruce,facing=north,type=bottom,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=bottom,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=bottom,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=bottom,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer"
+    },
+    "wood=charred_spruce,facing=north,type=bottom,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=bottom,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=bottom,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=bottom,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,type=bottom,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=bottom,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer"
+    },
+    "wood=charred_spruce,facing=east,type=bottom,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=bottom,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner"
+    },
+    "wood=charred_spruce,facing=north,type=bottom,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=bottom,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=bottom,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=bottom,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,type=bottom,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=bottom,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner"
+    },
+    "wood=charred_spruce,facing=east,type=bottom,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_bottom_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=top,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top"
+    },
+    "wood=charred_spruce,facing=north,type=top,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=top,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=top,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=top,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer"
+    },
+    "wood=charred_spruce,facing=north,type=top,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=top,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=top,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=top,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,type=top,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=top,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer"
+    },
+    "wood=charred_spruce,facing=east,type=top,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=top,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner"
+    },
+    "wood=charred_spruce,facing=north,type=top,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=top,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=top,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=top,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,type=top,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=top,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner"
+    },
+    "wood=charred_spruce,facing=east,type=top,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_top_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=double,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full"
+    },
+    "wood=charred_spruce,facing=north,type=double,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=double,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=double,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=double,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer"
+    },
+    "wood=charred_spruce,facing=north,type=double,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=double,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=double,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=double,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,type=double,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=double,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer"
+    },
+    "wood=charred_spruce,facing=east,type=double,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=double,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner"
+    },
+    "wood=charred_spruce,facing=north,type=double,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=double,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,type=double,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,type=double,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,type=double,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,type=double,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner"
+    },
+    "wood=charred_spruce,facing=east,type=double,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_roof_support_full_inner",
+      "y": 180,
+      "uvlock": true
+    }
+  }
+}

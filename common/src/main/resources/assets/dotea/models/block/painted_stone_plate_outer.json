@@ -1,0 +1,7 @@
+{
+    "parent": "dawnoftimebuilder:block/general/plate_outer",
+    "textures": {
+        "top": "dotea:block/painted_stone",
+        "frieze": "dotea:block/painted_stone"
+    }
+}

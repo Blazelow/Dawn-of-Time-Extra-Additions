@@ -1,8 +1,0 @@
-{
-	"parent": "dawnoftimebuilder:block/general/small_plate_inner",
-	"textures": {
-		"side": "dawnoftimeextras:block/oak_boards",
-		"top": "dawnoftimeextras:block/oak_boards",
-		"frieze": "dawnoftimeextras:block/oak_boards"
-	}
-}

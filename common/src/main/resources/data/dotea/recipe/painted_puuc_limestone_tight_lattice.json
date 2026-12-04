@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:puuc_limestone_tight_lattice"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_puuc_limestone_tight_lattice",
+    "count": 1
+  }
+}

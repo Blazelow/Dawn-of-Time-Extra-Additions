@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:paper_decorated_window"
+    }
+  ],
+  "result": {
+    "id": "dotea:japanese_decorated_paper_window",
+    "count": 1
+  }
+}

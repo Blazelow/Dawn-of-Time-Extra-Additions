@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "dotea:block/oak_timber_frame"
+  }
+}

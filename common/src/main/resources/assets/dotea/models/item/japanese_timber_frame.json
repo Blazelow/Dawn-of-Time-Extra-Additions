@@ -1,0 +1,80 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "dotea:block/charred_spruce_timber_frame_icon"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:block/oak_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:block/spruce_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:block/birch_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:block/jungle_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:block/acacia_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:block/dark_oak_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:block/mangrove_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:block/cherry_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:block/bamboo_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:block/crimson_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:block/warped_timber_frame"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dawnoftimebuilder:item/charred_spruce_timber_frame"
+    }
+  ]
+}

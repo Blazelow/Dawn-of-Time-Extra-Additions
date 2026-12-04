@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:pre_columbian_plastered_stone_edge",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:pre_columbian_plastered_stone_edge",
+              "properties": [
+                "colour", "painted_white"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

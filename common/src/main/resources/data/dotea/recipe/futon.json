@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:light_gray_futon"
+    }
+  ],
+  "result": {
+    "id": "dotea:futon",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:black_wrought_iron_baluster"
+    }
+  ],
+  "result": {
+    "id": "dotea:french_wrought_iron_baluster",
+    "count": 1
+  }
+}

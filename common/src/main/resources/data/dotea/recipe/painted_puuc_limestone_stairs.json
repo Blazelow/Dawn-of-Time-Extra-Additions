@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:white_painted_puuc_limestone_stairs"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_white_painted_puuc_limestone_stairs",
+    "count": 1
+  }
+}

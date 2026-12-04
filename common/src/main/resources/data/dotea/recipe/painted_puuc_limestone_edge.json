@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:white_painted_puuc_limestone_edge"
+    }
+  ],
+  "result": {
+    "id": "dotea:pre_columbian_white_painted_puuc_limestone_edge",
+    "count": 1
+  }
+}

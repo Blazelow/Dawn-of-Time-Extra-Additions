@@ -1,0 +1,77 @@
+{
+  "parent": "dawnoftimebuilder:item/paper_door",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/oak_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/spruce_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/birch_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/jungle_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/acacia_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/dark_oak_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/mangrove_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/cherry_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/bamboo_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/crimson_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/warped_sliding_paper_door"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dawnoftimebuilder:item/paper_door"
+    }
+  ]
+}

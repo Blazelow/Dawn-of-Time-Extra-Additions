@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "vertical_connection=above,material=andesite": {
+      "model": "dotea:block/andesite_roman_column_bottom"
+    },
+    "vertical_connection=above,material=basalt": {
+      "model": "dotea:block/basalt_roman_column_bottom"
+    },
+    "vertical_connection=above,material=blackstone": {
+      "model": "dotea:block/blackstone_roman_column_bottom"
+    },
+    "vertical_connection=above,material=calcite": {
+      "model": "dotea:block/calcite_roman_column_bottom"
+    },
+    "vertical_connection=above,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_roman_column_bottom"
+    },
+    "vertical_connection=above,material=deepslate": {
+      "model": "dotea:block/deepslate_roman_column_bottom"
+    },
+    "vertical_connection=above,material=diorite": {
+      "model": "dotea:block/diorite_roman_column_bottom"
+    },
+    "vertical_connection=above,material=dripstone": {
+      "model": "dotea:block/dripstone_roman_column_bottom"
+    },
+    "vertical_connection=above,material=end_stone": {
+      "model": "dotea:block/end_stone_roman_column_bottom"
+    },
+    "vertical_connection=above,material=granite": {
+      "model": "dotea:block/granite_roman_column_bottom"
+    },
+    "vertical_connection=above,material=limestone": {
+      "model": "dotea:block/limestone_roman_column_bottom"
+    },
+    "vertical_connection=above,material=netherrack": {
+      "model": "dotea:block/netherrack_roman_column_bottom"
+    },
+    "vertical_connection=above,material=prismarine": {
+      "model": "dotea:block/prismarine_roman_column_bottom"
+    },
+    "vertical_connection=above,material=purpur": {
+      "model": "dotea:block/purpur_roman_column_bottom"
+    },
+    "vertical_connection=above,material=quartz": {
+      "model": "dotea:block/quartz_roman_column_bottom"
+    },
+    "vertical_connection=above,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_roman_column_bottom"
+    },
+    "vertical_connection=above,material=sandstone": {
+      "model": "dawnoftimebuilder:block/roman/sandstone_column_bottom"
+    },
+    "vertical_connection=above,material=stone": {
+      "model": "dotea:block/stone_roman_column_bottom"
+    },
+    "vertical_connection=above,material=tuff": {
+      "model": "dotea:block/tuff_roman_column_bottom"
+    },
+    "vertical_connection=both,material=andesite": {
+      "model": "dotea:block/andesite_roman_column_middle"
+    },
+    "vertical_connection=both,material=basalt": {
+      "model": "dotea:block/basalt_roman_column_middle"
+    },
+    "vertical_connection=both,material=blackstone": {
+      "model": "dotea:block/blackstone_roman_column_middle"
+    },
+    "vertical_connection=both,material=calcite": {
+      "model": "dotea:block/calcite_roman_column_middle"
+    },
+    "vertical_connection=both,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_roman_column_middle"
+    },
+    "vertical_connection=both,material=deepslate": {
+      "model": "dotea:block/deepslate_roman_column_middle"
+    },
+    "vertical_connection=both,material=diorite": {
+      "model": "dotea:block/diorite_roman_column_middle"
+    },
+    "vertical_connection=both,material=dripstone": {
+      "model": "dotea:block/dripstone_roman_column_middle"
+    },
+    "vertical_connection=both,material=end_stone": {
+      "model": "dotea:block/end_stone_roman_column_middle"
+    },
+    "vertical_connection=both,material=granite": {
+      "model": "dotea:block/granite_roman_column_middle"
+    },
+    "vertical_connection=both,material=limestone": {
+      "model": "dotea:block/limestone_roman_column_middle"
+    },
+    "vertical_connection=both,material=netherrack": {
+      "model": "dotea:block/netherrack_roman_column_middle"
+    },
+    "vertical_connection=both,material=prismarine": {
+      "model": "dotea:block/prismarine_roman_column_middle"
+    },
+    "vertical_connection=both,material=purpur": {
+      "model": "dotea:block/purpur_roman_column_middle"
+    },
+    "vertical_connection=both,material=quartz": {
+      "model": "dotea:block/quartz_roman_column_middle"
+    },
+    "vertical_connection=both,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_roman_column_middle"
+    },
+    "vertical_connection=both,material=sandstone": {
+      "model": "dawnoftimebuilder:block/roman/sandstone_column_middle"
+    },
+    "vertical_connection=both,material=stone": {
+      "model": "dotea:block/stone_roman_column_middle"
+    },
+    "vertical_connection=both,material=tuff": {
+      "model": "dotea:block/tuff_roman_column_middle"
+    },
+    "vertical_connection=none,material=andesite": {
+      "model": "dotea:block/andesite_roman_column_middle"
+    },
+    "vertical_connection=none,material=basalt": {
+      "model": "dotea:block/basalt_roman_column_middle"
+    },
+    "vertical_connection=none,material=blackstone": {
+      "model": "dotea:block/blackstone_roman_column_middle"
+    },
+    "vertical_connection=none,material=calcite": {
+      "model": "dotea:block/calcite_roman_column_middle"
+    },
+    "vertical_connection=none,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_roman_column_middle"
+    },
+    "vertical_connection=none,material=deepslate": {
+      "model": "dotea:block/deepslate_roman_column_middle"
+    },
+    "vertical_connection=none,material=diorite": {
+      "model": "dotea:block/diorite_roman_column_middle"
+    },
+    "vertical_connection=none,material=dripstone": {
+      "model": "dotea:block/dripstone_roman_column_middle"
+    },
+    "vertical_connection=none,material=end_stone": {
+      "model": "dotea:block/end_stone_roman_column_middle"
+    },
+    "vertical_connection=none,material=granite": {
+      "model": "dotea:block/granite_roman_column_middle"
+    },
+    "vertical_connection=none,material=limestone": {
+      "model": "dotea:block/limestone_roman_column_middle"
+    },
+    "vertical_connection=none,material=netherrack": {
+      "model": "dotea:block/netherrack_roman_column_middle"
+    },
+    "vertical_connection=none,material=prismarine": {
+      "model": "dotea:block/prismarine_roman_column_middle"
+    },
+    "vertical_connection=none,material=purpur": {
+      "model": "dotea:block/purpur_roman_column_middle"
+    },
+    "vertical_connection=none,material=quartz": {
+      "model": "dotea:block/quartz_roman_column_middle"
+    },
+    "vertical_connection=none,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_roman_column_middle"
+    },
+    "vertical_connection=none,material=sandstone": {
+      "model": "dawnoftimebuilder:block/roman/sandstone_column_middle"
+    },
+    "vertical_connection=none,material=stone": {
+      "model": "dotea:block/stone_roman_column_middle"
+    },
+    "vertical_connection=none,material=tuff": {
+      "model": "dotea:block/tuff_roman_column_middle"
+    },
+    "vertical_connection=under,material=andesite": {
+      "model": "dotea:block/andesite_roman_column_top"
+    },
+    "vertical_connection=under,material=basalt": {
+      "model": "dotea:block/basalt_roman_column_top"
+    },
+    "vertical_connection=under,material=blackstone": {
+      "model": "dotea:block/blackstone_roman_column_top"
+    },
+    "vertical_connection=under,material=calcite": {
+      "model": "dotea:block/calcite_roman_column_top"
+    },
+    "vertical_connection=under,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_roman_column_top"
+    },
+    "vertical_connection=under,material=deepslate": {
+      "model": "dotea:block/deepslate_roman_column_top"
+    },
+    "vertical_connection=under,material=diorite": {
+      "model": "dotea:block/diorite_roman_column_top"
+    },
+    "vertical_connection=under,material=dripstone": {
+      "model": "dotea:block/dripstone_roman_column_top"
+    },
+    "vertical_connection=under,material=end_stone": {
+      "model": "dotea:block/end_stone_roman_column_top"
+    },
+    "vertical_connection=under,material=granite": {
+      "model": "dotea:block/granite_roman_column_top"
+    },
+    "vertical_connection=under,material=limestone": {
+      "model": "dotea:block/limestone_roman_column_top"
+    },
+    "vertical_connection=under,material=netherrack": {
+      "model": "dotea:block/netherrack_roman_column_top"
+    },
+    "vertical_connection=under,material=prismarine": {
+      "model": "dotea:block/prismarine_roman_column_top"
+    },
+    "vertical_connection=under,material=purpur": {
+      "model": "dotea:block/purpur_roman_column_top"
+    },
+    "vertical_connection=under,material=quartz": {
+      "model": "dotea:block/quartz_roman_column_top"
+    },
+    "vertical_connection=under,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_roman_column_top"
+    },
+    "vertical_connection=under,material=sandstone": {
+      "model": "dawnoftimebuilder:block/roman/sandstone_column_top"
+    },
+    "vertical_connection=under,material=stone": {
+      "model": "dotea:block/stone_roman_column_top"
+    },
+    "vertical_connection=under,material=tuff": {
+      "model": "dotea:block/tuff_roman_column_top"
+    },
+    "material=marble,vertical_connection=under": {
+      "model": "dotea:block/marble_roman_column_top"
+    },
+    "material=marble,vertical_connection=both": {
+      "model": "dotea:block/marble_roman_column_middle"
+    },
+    "material=marble,vertical_connection=above": {
+      "model": "dotea:block/marble_roman_column_bottom"
+    },
+    "material=marble,vertical_connection=none": {
+      "model": "dotea:block/marble_roman_column_middle"
+    }
+  }
+}

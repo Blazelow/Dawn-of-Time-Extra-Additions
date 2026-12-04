@@ -1,0 +1,11 @@
+{
+  "parent": "dotea:block/painted_puuc_limestone_plate",
+  "overrides": [
+    {
+      "predicate": {
+        "dotea:unpainted": 1
+      },
+      "model": "dawnoftimebuilder:item/puuc_limestone_plate"
+    }
+  ]
+}

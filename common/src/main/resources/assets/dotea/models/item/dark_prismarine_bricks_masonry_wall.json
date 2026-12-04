@@ -1,0 +1,6 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "dotea:block/dark_prismarine_bricks_masonry"
+  }
+}

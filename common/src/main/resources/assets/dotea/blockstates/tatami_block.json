@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "pale_green=false": {
+      "model": "dotea:block/tatami_block"
+    },
+    "pale_green=true": {
+      "model": "dotea:block/pale_green_tatami_block"
+    }
+  }
+}

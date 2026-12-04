@@ -1,5 +1,14 @@
 package com.blazelow.dawnoftimeextras;
 
+import com.blazelow.dawnoftimeextras.painted.CrenelationColours;
+import com.blazelow.dawnoftimeextras.painted.CrenelationPaintingRecipe;
+import com.blazelow.dawnoftimeextras.painted.DyedBlockEntity;
+import com.blazelow.dawnoftimeextras.painted.PaintedCrenelationBlock;
+import com.blazelow.dawnoftimeextras.painted.PaintedFriezeBlock;
+import com.blazelow.dawnoftimeextras.painted.DyeablePaintedStoneBlock;
+import com.blazelow.dawnoftimeextras.painted.PaintedEdgeBlock;
+import com.blazelow.dawnoftimeextras.painted.PaintedStoneBlock;
+import com.blazelow.dawnoftimeextras.painted.PaintedStoneBlockEntity;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
@@ -54,7 +63,7 @@ import java.util.Map;
 import java.util.function.Supplier;
 
 public class DawnOfTimeExtras {
-    public static final String MOD_ID = "dawnoftimeextras";
+    public static final String MOD_ID = "dotea";
 
     private static final List<Block> CREATIVE_ORDER = new ArrayList<>();
 
@@ -68,6 +77,8 @@ public class DawnOfTimeExtras {
         }
     }
 
+    public static Block TRICKLE;
+    public static net.minecraft.world.entity.EntityType<SeatEntity> SEAT;
     public static final List<Block> WATER_TINTED = new ArrayList<>();
 
     public static final List<Block> WATER_TINTED_ICONS = new ArrayList<>();
@@ -75,38 +86,91 @@ public class DawnOfTimeExtras {
     public static final List<Block> CUTOUT = new ArrayList<>();
 
     private static final String[] CUTOUT_NAMES = {
-            "tatami_block", "pale_green_tatami_block", "_fireplace",
-            "_crenelation", "_little_flag", "_hanging_noren_flag", "_fancy_lantern", "_portcullis", "_bricks_arrowslit", "_bricks_machicolation", "_wrought_iron_fence", "_irori_fireplace",
-            "_wave_template", "_round_template", "_spiral_template", "_painted_lattice", "_serpent_sculpted_column",
-            "_fancy_fence", "_wrought_iron_baluster", "_painted_stone", "_painted_stone_slab",
+            "tatami_block", "_fireplace",
+            "_crenelation", "_little_flag", "_hanging_noren_flag", "_fancy_lantern", "french_fancy_lantern", "_portcullis", "german_portcullis", "french_wrought_iron_baluster", "_bricks_arrowslit", "_bricks_machicolation", "_wrought_iron_fence", "_irori_fireplace",
+            "_wave_template", "_round_template", "_spiral_template", "_double_ring_template", "_painted_lattice", "_serpent_sculpted_column",
+            "_fancy_fence", "_wrought_iron_baluster",
 
-            "_glass_pane", "_window", "_fancy_railing",
+            "_glass_pane", "_window", "_fancy_railing", "japanese_glass_pane", "japanese_window", "japanese_fancy_railing", "irori_fireplace",
 
             "_paper_lantern", "_cushion"};
 
     public static final Map<Block, String[]> TOOLTIPS = new LinkedHashMap<>();
 
+    public static final List<Block> PAINTED_STONES = new ArrayList<>();
+
+    public static final Map<Block, Integer> ORIGINAL_TINTS = new java.util.HashMap<>();
+
+    public static final Map<Block, Integer> ORIGINAL_ALT_TINTS = new java.util.HashMap<>();
+
+    private static final Map<String, int[]> ORIGINALS = Map.ofEntries(
+            Map.entry("pre_columbian_red_ornamented_plastered_stone_frieze", new int[]{0x6C1111}),
+            Map.entry("pre_columbian_green_ornamented_plastered_stone_frieze", new int[]{0x2C3915}),
+            Map.entry("pre_columbian_red_sculpted_plastered_stone_frieze", new int[]{0x610E0F}),
+            Map.entry("pre_columbian_green_sculpted_plastered_stone_frieze", new int[]{0x2D3B15}),
+            Map.entry("pre_columbian_red_plastered_stone_frieze", new int[]{0x631010}),
+            Map.entry("pre_columbian_green_plastered_stone_frieze", new int[]{0x2D3915}),
+            Map.entry("pre_columbian_red_chiseled_plastered_stone", new int[]{0x590F0F, 0xFFFFFF}),
+            Map.entry("pre_columbian_green_chiseled_plastered_stone", new int[]{0x273213, 0xFFFFFF}),
+            Map.entry("pre_columbian_red_ornamented_chiseled_plastered_stone", new int[]{0x671111, 0xFFFFFF}),
+            Map.entry("pre_columbian_green_ornamented_chiseled_plastered_stone", new int[]{0x2F3B16, 0xFFFFFF}),
+            Map.entry("pre_columbian_ornamented_chiseled_plastered_stone", new int[]{0xFFEA3C, 0xFFFFFF}),
+            Map.entry("pre_columbian_ornamented_plastered_stone", new int[]{0x5F0F0F, 0xFFFFFF}),
+            Map.entry("pre_columbian_feathered_serpent_sculpture", new int[]{0x293713, 0xFFFFFF}),
+            Map.entry("pre_columbian_serpent_sculpted_column", new int[]{0x2A3814, 0xFFFFFF}));
+
+    private static Block registerPool(String id, Block block) {
+        TOOLTIPS.put(block, new String[]{"tooltip.dotea.add_column"});
+        return register(ExtraAdditionsCategory.GERMAN, id, block);
+    }
+
+    private static void registerDyedCube(String id) {
+        Block cube = register(ExtraAdditionsCategory.PRE_COLOMBIAN, id,
+                new DyedPlasteredBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
+        DYED_BLOCKS.add(cube);
+        int[] originals = ORIGINALS.get(id);
+        CrenelationColours.setDefault(cube, new CrenelationColours(originals[0], 0xFFFFFF, originals[1], 0xFFFFFF));
+        TOOLTIPS.put(cube, TWO_PART_NOTE);
+    }
+
+    private static void original(String id) {
+        int[] colours = ORIGINALS.get(id);
+        Block block = DYEABLE_BLOCKS.get(DYEABLE_BLOCKS.size() - 1);
+        ORIGINAL_TINTS.put(block, colours[0]);
+        if (colours.length > 1) {
+            ORIGINAL_ALT_TINTS.put(block, colours[1]);
+        }
+    }
+
+    public static final List<Block> DYED_BLOCKS = new ArrayList<>();
+
     private static final String[] CONNECTING_NOTE = {
-            "tooltip.dawnoftimeextras.connected_texture_label",
-            "tooltip.dawnoftimeextras.connected_texture"};
+            "tooltip.dotea.connected_texture_label",
+            "tooltip.dotea.connected_texture"};
+
+    private static final String[] CROSS_NOTE = {
+            "tooltip.dotea.cross_connected_label",
+            "tooltip.dotea.cross_connected"};
+
+    private static final String[] TWO_PART_NOTE = {
+            "tooltip.dotea.paint_label",
+            "tooltip.dotea.paint_two"};
+
+    private static final String[] SCULPTED_NOTE = {
+            "tooltip.dotea.paint_label",
+            "tooltip.dotea.paint_sculpted"};
+
+    private static final String[] CRENELATION_NOTE = {
+            "tooltip.dotea.paint_label",
+            "tooltip.dotea.paint_crenelation"};
 
     private static final String[] COLUMN_NOTE = {
-            "tooltip.dawnoftimeextras.column_label",
-            "tooltip.dawnoftimeextras.column"};
+            "tooltip.dotea.column_label",
+            "tooltip.dotea.column"};
 
-    public static final Block TATAMI_BLOCK = new Block(tatami());
+    public static final Block TATAMI_BLOCK = new TatamiBlock(tatami());
 
-    public static final Block PALE_GREEN_TATAMI_BLOCK = new Block(tatami());
-
-    public static final Block CHARRED_SPRUCE_SIDED_COLUMN = new SidedColumnBlock(
-            BlockBehaviour.Properties.of()
-                    .mapColor(MapColor.TERRACOTTA_WHITE)
-                    .strength(2.0F, 3.0F)
-                    .sound(SoundType.WOOD)
-                    .noOcclusion()
-                    .ignitedByLava());
-
-    private static final String[] EXTRA_STONES = {"deepslate", "tuff", "granite", "andesite", "diorite", "basalt", "calcite", "dripstone", "netherrack", "blackstone", "end_stone", "prismarine", "obsidian", "dark_prismarine", "sandstone", "purpur", "red_sandstone"};
+    private static final String[] EXTRA_STONES = {"deepslate", "tuff", "granite", "andesite", "diorite", "basalt", "calcite", "dripstone", "netherrack", "blackstone", "end_stone", "prismarine", "dark_prismarine", "sandstone", "purpur", "red_sandstone"};
 
     private static String[] stones(String... base) {
         String[] all = Arrays.copyOf(base, base.length + EXTRA_STONES.length);
@@ -144,34 +208,25 @@ public class DawnOfTimeExtras {
             "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
             "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"};
 
-    private static final Map<String, MapColor> DYE_MAP_COLOURS = Map.ofEntries(
-            Map.entry("white", MapColor.SNOW),
-            Map.entry("orange", MapColor.COLOR_ORANGE),
-            Map.entry("magenta", MapColor.COLOR_MAGENTA),
-            Map.entry("light_blue", MapColor.COLOR_LIGHT_BLUE),
-            Map.entry("yellow", MapColor.COLOR_YELLOW),
-            Map.entry("lime", MapColor.COLOR_LIGHT_GREEN),
-            Map.entry("pink", MapColor.COLOR_PINK),
-            Map.entry("gray", MapColor.COLOR_GRAY),
-            Map.entry("light_gray", MapColor.COLOR_LIGHT_GRAY),
-            Map.entry("cyan", MapColor.COLOR_CYAN),
-            Map.entry("purple", MapColor.COLOR_PURPLE),
-            Map.entry("blue", MapColor.COLOR_BLUE),
-            Map.entry("brown", MapColor.COLOR_BROWN),
-            Map.entry("green", MapColor.COLOR_GREEN),
-            Map.entry("red", MapColor.COLOR_RED),
-            Map.entry("black", MapColor.COLOR_BLACK));
-
     private static final String[] WOODS = {
             "oak", "spruce", "birch", "jungle", "acacia", "dark_oak",
             "mangrove", "cherry", "bamboo", "crimson", "warped"};
 
-    public static final Block DOUBLE_FUTON = new DoubleFutonBlock(BlockBehaviour.Properties.of()
-            .mapColor(MapColor.COLOR_LIGHT_GRAY)
-            .strength(0.2F)
-            .sound(SoundType.WOOL)
-            .noOcclusion()
-            .ignitedByLava());
+    public static final List<Block> DYEABLE_BLOCKS = new ArrayList<>();
+
+    public static final List<Item> DYEABLE_TEMPLATE_ITEMS = new ArrayList<>();
+
+    private static Block PLASTERED_EDGE;
+
+    public static final List<String> TINTED_MODEL_IDS = new ArrayList<>();
+
+    public static final Map<String, String> LAYERED_MODEL_IDS = new LinkedHashMap<>();
+
+    private static final Map<String, String> LEGACY_FRIEZE_TEXTURES = Map.of(
+            "pre_columbian_green_ornamented_plastered_stone_frieze", "ornamented_plastered_stone_frieze_green",
+            "pre_columbian_red_ornamented_plastered_stone_frieze", "ornamented_plastered_stone_frieze_red",
+            "pre_columbian_green_plastered_stone_frieze", "plastered_stone_frieze_green",
+            "pre_columbian_red_plastered_stone_frieze", "plastered_stone_frieze_red");
 
     private static BlockBehaviour.Properties tatami() {
         return BlockBehaviour.Properties.of()
@@ -221,6 +276,31 @@ public class DawnOfTimeExtras {
         return properties.lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 15 : 0);
     }
 
+    private static void registerDyeable(Block block, String id) {
+        DYEABLE_BLOCKS.add(block);
+        TINTED_MODEL_IDS.add(id);
+        Integer tint = defaultTint(id);
+        if (tint != null) {
+            ORIGINAL_TINTS.put(block, tint);
+        }
+    }
+
+    private static Integer defaultTint(String id) {
+        if (id.startsWith("roman_smooth_terracotta")) {
+            return 0xFDFACD;
+        }
+        if (id.contains("puuc_limestone")) {
+            return 0xFFFFFF;
+        }
+        if (id.startsWith("pre_columbian_plastered_stone")) {
+            return id.endsWith("_column") || id.endsWith("_window") ? 0xFFFFFF : 0xF6F6F6;
+        }
+        if (id.startsWith("pre_columbian_painted_stone")) {
+            return 0xFFFFFF;
+        }
+        return null;
+    }
+
     private static BlockBehaviour.Properties solidStone(MapColor colour) {
         return BlockBehaviour.Properties.of()
                 .mapColor(colour)
@@ -248,236 +328,138 @@ public class DawnOfTimeExtras {
         register(ExtraAdditionsCategory.JAPANESE, "tatami_block_extendable",
                 new TatamiBlockExtendableBlock(tatami()));
 
-        register(ExtraAdditionsCategory.JAPANESE, "pale_green_tatami_block", PALE_GREEN_TATAMI_BLOCK);
-        register(ExtraAdditionsCategory.JAPANESE, "pale_green_tatami_block_extendable",
-                new TatamiBlockExtendableBlock(tatami()));
         for (String stone : stones("quartz", "stone")) {
-            register(ExtraAdditionsCategory.FRENCH, stone + "_baluster", new BalusterBlock(stone(STONE_COLOURS.get(stone))));
-        }
-        for (String stone : stones("quartz", "stone")) {
-            register(ExtraAdditionsCategory.FRENCH, stone + "_sided_column",
-                    new SidedColumnBlock(stone(STONE_COLOURS.get(stone))));
-        }
-        register(ExtraAdditionsCategory.FRENCH, "charred_spruce_sided_column", CHARRED_SPRUCE_SIDED_COLUMN);
-        for (String stone : stones("quartz", "stone", "limestone")) {
-            if (stone.equals("sandstone")) {
-                continue;
+            if (stone.equals("stone")) {
+                register(ExtraAdditionsCategory.FRENCH, "french_stone_baluster", new BalusterBlock(stone(STONE_COLOURS.get(stone))));
             }
-            MapColor colour = STONE_COLOURS.get(stone);
-            register(ExtraAdditionsCategory.ROMAN, stone + "_roman_column",
-                    new SandstoneColumnBlock(stone(colour)));
-            register(ExtraAdditionsCategory.ROMAN, stone + "_roman_sided_column",
-                    new ConnectedVerticalSidedBlock(stone(colour), VoxelShapes.SANDSTONE_SIDED_COLUMN_SHAPES));
         }
-        for (String wood : WOODS) {
-            if (wood.equals("birch")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.ROMAN, wood + "_fancy_fence",
-                    new org.dawnoftime.dawnoftime.block.templates.PlateBlock(wood(wood), VoxelShapes.THIN_PLATE_SHAPES));
-        }
-        register(ExtraAdditionsCategory.ROMAN, "charred_spruce_fancy_fence",
-                new org.dawnoftime.dawnoftime.block.templates.PlateBlock(
-                        wood("charred_spruce").mapColor(MapColor.TERRACOTTA_WHITE), VoxelShapes.THIN_PLATE_SHAPES));
-        for (String wood : WOODS) {
-            if (wood.equals("birch")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.ROMAN, wood + "_couch",
-                    new BirchCouchBlock(wood(wood), 13.0F, VoxelShapes.ROMAN_COUCH_SHAPES));
-            register(ExtraAdditionsCategory.ROMAN, wood + "_footstool",
-                    new BirchFootstoolBlock(wood(wood), 9.0F));
-        }
-        register(ExtraAdditionsCategory.ROMAN, "charred_spruce_couch",
-                new BirchCouchBlock(wood("charred_spruce").mapColor(MapColor.TERRACOTTA_WHITE),
-                        13.0F, VoxelShapes.ROMAN_COUCH_SHAPES));
-        register(ExtraAdditionsCategory.ROMAN, "charred_spruce_footstool",
-                new BirchFootstoolBlock(wood("charred_spruce").mapColor(MapColor.TERRACOTTA_WHITE), 9.0F));
-        for (String stone : stones("quartz", "stone", "limestone")) {
-            MapColor colour = STONE_COLOURS.get(stone);
-            register(ExtraAdditionsCategory.ROMAN, stone + "_fancy_fence",
-                    new org.dawnoftime.dawnoftime.block.templates.PlateBlock(stone(colour), VoxelShapes.THIN_PLATE_SHAPES));
-            register(ExtraAdditionsCategory.ROMAN, stone + "_coffer", new BlockDoT(solidStone(colour)));
-            register(ExtraAdditionsCategory.ROMAN, stone + "_coffer_slab", new SlabBlockDoT(solidStone(colour)));
-            if (!stone.equals("sandstone")) {
-                register(ExtraAdditionsCategory.ROMAN, stone + "_covered_wall",
-                        new CappedWallBlock(solidStone(colour).forceSolidOn()));
-            }
-            register(ExtraAdditionsCategory.ROMAN, stone + "_pillar", new BlockDoT(solidStone(colour)));
-            register(ExtraAdditionsCategory.ROMAN, stone + "_big_flower_pot",
-                    new WaterloggedBlock(solidStone(colour), VoxelShapes.MARBLE_BIG_FLOWER_POT_SHAPES));
-        }
-        for (String fence : new String[]{"gold_wrought_iron_fence", "diamond_wrought_iron_fence"}) {
-            register(ExtraAdditionsCategory.GERMAN, fence,
-                    new IronFenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
-        }
-        for (String fence : new String[]{"black_gold_wrought_iron_fence", "black_diamond_wrought_iron_fence"}) {
-            register(ExtraAdditionsCategory.FRENCH, fence,
-                    new IronFenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
-        }
-        String[] frescoColours = {"white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
-                "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"};
+        TOOLTIPS.put(register(ExtraAdditionsCategory.FRENCH, "french_sided_column",
+                new SidedColumnBlock(stone(STONE_COLOURS.get("stone")))), COLUMN_NOTE);
+        register(ExtraAdditionsCategory.ROMAN, "roman_window", new RomanWoodWindowBlock(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).strength(1.5F, 1.5F).noOcclusion()));
+        register(ExtraAdditionsCategory.ROMAN, "roman_sandstone_column", new StoneRomanColumnBlock(stone(MapColor.STONE)));
+        register(ExtraAdditionsCategory.ROMAN, "roman_sandstone_sided_column",
+                new StoneRomanSidedColumnBlock(stone(MapColor.STONE), VoxelShapes.SANDSTONE_SIDED_COLUMN_SHAPES, FenceMaterial.SANDSTONE));
+        register(ExtraAdditionsCategory.ROMAN, "roman_column", new OrnateRomanColumnBlock(stone(MapColor.STONE)));
+        register(ExtraAdditionsCategory.ROMAN, "roman_sided_column",
+                new StoneRomanSidedColumnBlock(stone(MapColor.STONE), VoxelShapes.MARBLE_SIDED_COLUMN_SHAPES, FenceMaterial.MARBLE));
+        register(ExtraAdditionsCategory.ROMAN, "roman_wood_fancy_fence",
+                new WoodFancyFenceBlock(wood("oak"), VoxelShapes.THIN_PLATE_SHAPES));
+        register(ExtraAdditionsCategory.ROMAN, "roman_stone_fancy_fence",
+                new StoneFancyFenceBlock(stone(MapColor.STONE), VoxelShapes.THIN_PLATE_SHAPES));
+        register(ExtraAdditionsCategory.ROMAN, "roman_couch",
+                new WoodCouchBlock(wood("oak"), 13.0F, VoxelShapes.ROMAN_COUCH_SHAPES));
+        register(ExtraAdditionsCategory.ROMAN, "roman_footstool", new WoodFootstoolBlock(wood("oak"), 9.0F));
+        register(ExtraAdditionsCategory.ROMAN, "roman_coffer", new StoneCofferBlock(solidStone(MapColor.STONE)));
+        register(ExtraAdditionsCategory.ROMAN, "roman_coffer_slab", new StoneCofferSlabBlock(solidStone(MapColor.STONE)));
+        register(ExtraAdditionsCategory.ROMAN, "roman_pillar", new StonePillarBlock(solidStone(MapColor.STONE)));
+        register(ExtraAdditionsCategory.ROMAN, "roman_stone_big_flower_pot",
+                new StoneBigFlowerPotBlock(solidStone(MapColor.STONE), VoxelShapes.MARBLE_BIG_FLOWER_POT_SHAPES));
+        Block dyeablePot = register(ExtraAdditionsCategory.ROMAN, "roman_big_flower_pot",
+                new DyeableBigFlowerPotBlock(solidStone(MapColor.TERRACOTTA_ORANGE), VoxelShapes.MARBLE_BIG_FLOWER_POT_SHAPES));
+        DYEABLE_BLOCKS.add(dyeablePot);
+        ORIGINAL_TINTS.put(dyeablePot, 0x9D5F44);
+        register(ExtraAdditionsCategory.FRENCH, "french_wrought_iron_fence",
+                new MetalWroughtFenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
         for (String design : new String[]{"red", "black"}) {
-            for (String colour : frescoColours) {
-                Block fresco = register(ExtraAdditionsCategory.ROMAN, colour + "_roman_fresco_" + design,
-                        new BlockDoT(solidStone(MapColor.SAND)));
-                TOOLTIPS.put(fresco, CONNECTING_NOTE);
-            }
+            Block fresco = register(ExtraAdditionsCategory.ROMAN, "roman_" + design + "_fresco",
+                    new DyeableFrescoBlock(solidStone(MapColor.SAND)));
+            DYEABLE_BLOCKS.add(fresco);
+            ORIGINAL_TINTS.put(fresco, design.equals("red") ? 0xA56649 : 0xC79570);
+            ORIGINAL_ALT_TINTS.put(fresco, design.equals("red") ? 0xA56649 : 0xAA8061);
+            TOOLTIPS.put(fresco, CONNECTING_NOTE);
         }
-        for (String colour : frescoColours) {
-            for (String mosaic : new String[]{"_mosaic_floor", "_mosaic_floor_delicate", "_mosaic_floor_rosette"}) {
-                Block floor = register(ExtraAdditionsCategory.ROMAN, colour + mosaic,
-                        new BlockDoT(solidStone(MapColor.SAND)));
-                if (!mosaic.endsWith("rosette")) {
-                    TOOLTIPS.put(floor, CONNECTING_NOTE);
-                }
-            }
+        {
+            BlockBehaviour.Properties smooth = BlockBehaviour.Properties.ofFullCopy(Blocks.TERRACOTTA);
+            Block smoothBase = register(ExtraAdditionsCategory.ROMAN, "roman_smooth_terracotta",
+                    new DyeablePlasteredBlock(smooth));
+            registerDyeable(smoothBase, "roman_smooth_terracotta");
+            registerDyeable(register(ExtraAdditionsCategory.ROMAN, "roman_smooth_terracotta_slab",
+                    new DyeablePlasteredSlab(smooth)), "roman_smooth_terracotta_slab");
+            registerDyeable(register(ExtraAdditionsCategory.ROMAN, "roman_smooth_terracotta_stairs",
+                    new DyeablePlasteredStairs(smoothBase.defaultBlockState(), smooth)), "roman_smooth_terracotta_stairs");
+            registerDyeable(register(ExtraAdditionsCategory.ROMAN, "roman_smooth_terracotta_wall",
+                    new DyeableWallBlock(smooth)), "roman_smooth_terracotta_wall");
+            registerDyeable(register(ExtraAdditionsCategory.ROMAN, "roman_smooth_terracotta_plate",
+                    new DyeablePlasteredPlate(smooth)), "roman_smooth_terracotta_plate");
+            registerDyeable(register(ExtraAdditionsCategory.ROMAN, "roman_smooth_terracotta_edge",
+                    new DyeablePlasteredEdge(smooth)), "roman_smooth_terracotta_edge");
         }
-        for (String colour : new String[]{"magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray",
-                "purple", "brown", "green", "red"}) {
-            registerItem(ExtraAdditionsCategory.ROMAN, "clay_tile_" + colour);
-        }
-        for (String colour : new String[]{"orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
-                "light_gray", "cyan", "purple", "blue", "brown", "green", "red"}) {
-            MapColor smoothColour = DYE_MAP_COLOURS.get(colour);
-            Block smooth = register(ExtraAdditionsCategory.ROMAN, "smooth_" + colour + "_terracotta",
-                    new Block(solidStone(smoothColour)));
-            register(ExtraAdditionsCategory.ROMAN, "smooth_" + colour + "_terracotta_slab",
-                    new SlabBlock(solidStone(smoothColour)));
-            register(ExtraAdditionsCategory.ROMAN, "smooth_" + colour + "_terracotta_stairs",
-                    new StairBlock(smooth.defaultBlockState(), solidStone(smoothColour)));
-            register(ExtraAdditionsCategory.ROMAN, "smooth_" + colour + "_terracotta_wall",
-                    new WallBlock(solidStone(smoothColour)));
-            register(ExtraAdditionsCategory.ROMAN, "smooth_" + colour + "_terracotta_plate",
-                    new PlateBlock(solidStone(smoothColour)));
-            register(ExtraAdditionsCategory.ROMAN, "smooth_" + colour + "_terracotta_edge",
-                    new EdgeBlock(solidStone(smoothColour)));
-        }
-        for (String metal : new String[]{"gold", "diamond"}) {
-            register(ExtraAdditionsCategory.FRENCH, metal + "_wrought_iron_baluster",
-                    new org.dawnoftime.dawnoftime.block.templates.PlateBlock(
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS), VoxelShapes.THIN_PLATE_SHAPES));
-        }
-        register(ExtraAdditionsCategory.FRENCH, "reinforced_diamond_wrought_iron_fence",
-                new ReinforcedIronFenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
-        register(ExtraAdditionsCategory.JAPANESE, "light_gray_double_futon", DOUBLE_FUTON);
-        for (String dye : DYES) {
-            register(ExtraAdditionsCategory.JAPANESE, dye + "_futon", new FutonBlock(futon()));
-            register(ExtraAdditionsCategory.JAPANESE, dye + "_double_futon", new DoubleFutonBlock(futon()));
-        }
+        register(ExtraAdditionsCategory.FRENCH, "french_wrought_iron_baluster",
+                new MetalBalusterBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
+        register(ExtraAdditionsCategory.FRENCH, "french_diamond_reinforced_wrought_iron_fence",
+                new ReinforcedDiamondFenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
+        Block futonBlock = register(ExtraAdditionsCategory.JAPANESE, "futon", new DyeableFutonBlock(futon()));
+        DYEABLE_BLOCKS.add(futonBlock);
+        ORIGINAL_TINTS.put(futonBlock, DyeableBlocks.rgb(DyeColor.LIGHT_GRAY));
         for (String stone : stones("stone", "quartz", "limestone")) {
 
             if (stone.equals("sandstone")) {
                 continue;
             }
-            register(ExtraAdditionsCategory.PERSIAN, stone + "_crenelation",
-                    new CrenelationBlock(stone(STONE_COLOURS.get(stone))));
+            if (stone.equals("stone")) {
+                register(ExtraAdditionsCategory.PERSIAN, "persian_crenelation",
+                        new PersianCrenelationBlock(stone(STONE_COLOURS.get(stone))));
+            }
         }
 
-        for (String stone : stones("quartz")) {
-            register(ExtraAdditionsCategory.GERMAN, "lattice_" + stone + "_bricks_window", new SidedWindowBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS), VoxelShapes.SIDED_WINDOW_SHAPES));
-        }
-        for (String wood : WOODS) {
-            register(ExtraAdditionsCategory.GERMAN, "lattice_" + wood + "_window", new SidedWindowBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS), VoxelShapes.SIDED_WINDOW_SHAPES));
-        }
-        register(ExtraAdditionsCategory.GERMAN, "lattice_charred_spruce_window", new SidedWindowBlock(
-                BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS), VoxelShapes.SIDED_WINDOW_SHAPES));
+        register(ExtraAdditionsCategory.GERMAN, "german_stone_lattice_window",
+                new StoneLatticeWindowBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS)));
+        register(ExtraAdditionsCategory.GERMAN, "german_wood_lattice_window",
+                new WoodLatticeWindowBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS)));
 
-        for (String material : new String[]{"gold", "diamond", "netherite"}) {
-            register(ExtraAdditionsCategory.FRENCH, material + "_fancy_lantern", new LanternBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).noOcclusion().lightLevel(state -> 15),
-                    VoxelShapes.IRON_FANCY_LANTERN_SHAPES));
-            register(ExtraAdditionsCategory.FRENCH, material + "_column", new IronColumnBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)));
-            register(ExtraAdditionsCategory.GERMAN, material + "_portcullis", new PortcullisBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_DOOR)));
-        }
+        register(ExtraAdditionsCategory.FRENCH, "french_fancy_lantern", new MetalLanternBlock(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).noOcclusion().lightLevel(state -> 15)));
+        TOOLTIPS.put(register(ExtraAdditionsCategory.FRENCH, "french_column", new MetalColumnBlock(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS))), new String[]{"tooltip.dotea.iron_column"});
+        Block portcullis = register(ExtraAdditionsCategory.GERMAN, "german_portcullis", new MetalPortcullisBlock(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_DOOR)));
+        TOOLTIPS.put(portcullis, new String[]{"tooltip.dotea.portcullis"});
 
-        for (String colour : new String[]{"white", "orange", "magenta", "light_blue", "yellow", "lime", "pink",
-                "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"}) {
-            register(ExtraAdditionsCategory.JAPANESE, colour + "_hanging_noren_flag", new HangingNorenFlagBlock(
-                    BlockBehaviour.Properties.of().mapColor(DyeColor.byName(colour, DyeColor.WHITE))
-                            .strength(0.3F).sound(SoundType.WOOL).noOcclusion().noCollission()));
-        }
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.JAPANESE, "noren_flag_extendable", new DyeableNorenFlagBlock(
+                BlockBehaviour.Properties.of().mapColor(DyeColor.WHITE)
+                        .strength(0.3F).sound(SoundType.WOOL).noOcclusion().noCollission())));
 
-        for (String colour : new String[]{"orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
-                "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"}) {
-            register(ExtraAdditionsCategory.JAPANESE, colour + "_little_flag", new LittleFlagBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL)
-                            .mapColor(DyeColor.byName(colour, DyeColor.WHITE)).noOcclusion()));
-        }
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.JAPANESE, "noren_flag", new DyeableLittleFlagBlock(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(DyeColor.WHITE).noOcclusion())));
 
         for (String colour : new String[]{"white", "orange", "magenta", "light_blue", "yellow", "lime", "pink",
                 "gray", "light_gray", "cyan", "purple", "brown", "green", "red", "black"}) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_wave_template",
+            register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_" + colour + "_wave_template",
                     new LatticeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).noOcclusion()).setBurnable());
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_round_template",
+            register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_" + colour + "_round_template",
                     new LatticeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).noOcclusion()).setBurnable());
-        }
-
-        for (String base : PAINTED_DYES) {
-            for (String round : PAINTED_DYES) {
-                if (base.equals("red") && round.equals("blue")) {
-                    continue;
-                }
-                register(ExtraAdditionsCategory.PRE_COLOMBIAN, base + "_painted_" + round + "_round",
-                        new Block(solidStone(DYE_MAP_COLOURS.get(base))));
-            }
-        }
-
-        for (String base : PAINTED_DYES) {
-            for (String spiral : PAINTED_DYES) {
-                if (base.equals("red") && spiral.equals("white")) {
-                    continue;
-                }
-                register(ExtraAdditionsCategory.PRE_COLOMBIAN, base + "_painted_" + spiral + "_spiral",
-                        new Block(solidStone(DYE_MAP_COLOURS.get(base))));
-            }
         }
 
         for (String colour : PAINTED_DYES) {
             if (colour.equals("white")) {
                 continue;
             }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_spiral_template",
+            register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_" + colour + "_spiral_template",
                     new LatticeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).noOcclusion()).setBurnable());
         }
 
-        for (String base : PAINTED_DYES) {
-            for (String glyph : PAINTED_DYES) {
-                if (base.equals("red") && glyph.equals("blue")) {
-                    continue;
-                }
-                register(ExtraAdditionsCategory.PRE_COLOMBIAN, base + "_painted_" + glyph + "_frieze_edge",
-                        new EdgeBlock(solidStone(DYE_MAP_COLOURS.get(base))));
-            }
+        for (String colour : PAINTED_DYES) {
+            register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_" + colour + "_double_ring_template",
+                    new LatticeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).noOcclusion()).setBurnable());
         }
 
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("white")) {
-                continue;
-            }
-            if (colour.equals("red")) {
-                continue;
-            }
-            Block puucBase = register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_puuc_limestone",
-                    new Block(solidStone(DYE_MAP_COLOURS.get(colour))));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_puuc_limestone_stairs",
-                    new StairBlock(puucBase.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_puuc_limestone_slab",
-                    new SlabBlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_puuc_limestone_plate",
-                    new PlateBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_puuc_limestone_edge",
-                    new EdgeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-
-        for (String colour : PAINTED_DYES) {
+        {
+            BlockBehaviour.Properties puuc = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS);
+            Block puucBase = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_white_painted_puuc_limestone",
+                    new DyeablePlasteredBlock(puuc));
+            registerDyeable(puucBase, "pre_columbian_white_painted_puuc_limestone");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_white_painted_puuc_limestone_stairs",
+                    new DyeablePlasteredStairs(puucBase.defaultBlockState(), puuc)), "pre_columbian_white_painted_puuc_limestone_stairs");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_white_painted_puuc_limestone_slab",
+                    new DyeablePlasteredSlab(puuc)), "pre_columbian_white_painted_puuc_limestone_slab");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_white_painted_puuc_limestone_plate",
+                    new DyeablePlasteredPlate(puuc)), "pre_columbian_white_painted_puuc_limestone_plate");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_white_painted_puuc_limestone_edge",
+                    new DyeablePlasteredEdge(puuc)), "pre_columbian_white_painted_puuc_limestone_edge");
             for (String piece : new String[]{"decorated", "tight_lattice", "crossed", "wave"}) {
-                register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_puuc_limestone_" + piece,
-                        new Block(solidStone(DYE_MAP_COLOURS.get(colour))));
+                String id = "pre_columbian_puuc_limestone_" + piece;
+                registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, id, new DyeablePlasteredBlock(puuc)), id);
             }
         }
 
@@ -485,475 +467,269 @@ public class DawnOfTimeExtras {
             if (colour.equals("white")) {
                 continue;
             }
-            if (colour.equals("red")) {
+            if (colour.equals("red") || colour.equals("blue")) {
                 continue;
             }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_lattice",
+            register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_" + colour + "_painted_lattice",
                     new LatticeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).noOcclusion()).setBurnable());
         }
 
-        for (String colour : new String[]{"white", "orange", "magenta", "light_blue", "yellow", "lime", "pink",
-                "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "black"}) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_ornamented_plastered_stone",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("green")) {
+        for (String id : new String[]{"pre_columbian_green_ornamented_plastered_stone_frieze", "pre_columbian_red_ornamented_plastered_stone_frieze",
+                "pre_columbian_green_sculpted_plastered_stone_frieze", "pre_columbian_red_sculpted_plastered_stone_frieze",
+                "pre_columbian_green_plastered_stone_frieze", "pre_columbian_red_plastered_stone_frieze"}) {
+            if (id.contains("_sculpted_")) {
+                Block frieze = register(ExtraAdditionsCategory.PRE_COLOMBIAN, id,
+                        new PaintedFriezeBlock(stone(MapColor.SNOW)));
+                DYED_BLOCKS.add(frieze);
+                int figure = ORIGINALS.get(id)[0];
+                CrenelationColours.setDefault(frieze, new CrenelationColours(figure, 0x101010, 0xFFFFFF, 0xFFFFFF));
+                TOOLTIPS.put(frieze, SCULPTED_NOTE);
                 continue;
             }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_ornamented_plastered_stone_frieze_green",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_sculpted_plastered_stone_frieze_green",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
+            Block layered = register(ExtraAdditionsCategory.PRE_COLOMBIAN, id,
+                    new PaintedFriezeBlock(stone(MapColor.SNOW)));
+            DYED_BLOCKS.add(layered);
+            CrenelationColours.setDefault(layered, new CrenelationColours(ORIGINALS.get(id)[0], 0xFFFFFF, 0xFFFFFF, 0xFFFFFF));
+            TOOLTIPS.put(layered, TWO_PART_NOTE);
+            LAYERED_MODEL_IDS.put(id, LEGACY_FRIEZE_TEXTURES.get(id));
         }
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_ornamented_plastered_stone_frieze_red",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_sculpted_plastered_stone_frieze_red",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
+        for (String kind : new String[]{"pre_columbian_meander_small_frieze", "pre_columbian_square_wave_small_frieze"}) {
+            int rgb = DyeableBlocks.rgb(kind.contains("meander") ? DyeColor.RED : DyeColor.GREEN);
+            Item template = Registry.register(BuiltInRegistries.ITEM,
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, kind + "_template"),
+                    new DyeableTemplateItem(new Item.Properties().component(net.minecraft.core.component.DataComponents.DYED_COLOR,
+                            new net.minecraft.world.item.component.DyedItemColor(rgb, false))));
+            CATEGORY_ITEMS.get(ExtraAdditionsCategory.PRE_COLOMBIAN).add(template);
+            DYEABLE_TEMPLATE_ITEMS.add(template);
         }
+        registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_chiseled_plastered_stone_frieze",
+                new DyeableCrenelationBlock(stone(MapColor.SNOW))), "pre_columbian_chiseled_plastered_stone_frieze");
 
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("green")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_small_plastered_stone_frieze_green",
-                    new EdgeBlock(solidStone(DYE_MAP_COLOURS.get(colour))));
-        }
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_small_plastered_stone_frieze_red",
-                    new EdgeBlock(solidStone(DYE_MAP_COLOURS.get(colour))));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("green")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_frieze_green",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
-        }
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_frieze_red",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("green")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN,
-                    colour + "_ornamented_chiseled_plastered_stone_green",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN,
-                    colour + "_ornamented_chiseled_plastered_stone_red",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN,
-                    colour + "_ornamented_chiseled_plastered_stone_gold",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-
-        for (String colour : new String[]{"white", "orange", "magenta", "light_blue", "yellow", "lime", "pink",
-                "gray", "light_gray", "cyan", "purple", "blue", "brown", "red", "black"}) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_feathered_serpent_sculpture",
-                    new WaterloggedHorizontalBlock(
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion(),
-                            VoxelShapes.FEATHERED_SERPENT_SCULPTURE_SHAPES));
-        }
-
-        for (String colour : new String[]{"white", "orange", "magenta", "light_blue", "yellow", "lime", "pink",
-                "gray", "light_gray", "cyan", "purple", "blue", "brown", "red", "black"}) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_serpent_sculpted_column",
-                    new ConnectedVerticalSidedBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS),
-                            VoxelShapes.SERPENT_SCULPTED_COLUMN_SHAPES));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_chiseled_plastered_stone_red",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("green")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_chiseled_plastered_stone_green",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("white")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_chiseled_plastered_stone_plain",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN,
-                    colour + "_chiseled_plastered_stone_frieze_plain",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
-        }
-
-        for (String colour : new String[]{"white", "orange", "magenta", "light_blue", "lime", "pink",
-                "gray", "light_gray", "cyan", "purple", "brown", "black"}) {
-            Block base = register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone",
-                    new BlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_column",
-                    new ConnectedVerticalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS),
-                            VoxelShapes.PLASTERED_STONE_COLUMN_SHAPES));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_edge",
-                    new EdgeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_plate",
-                    new PlateBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_slab",
-                    new SlabBlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_stairs",
-                    new StairBlock(base.defaultBlockState(),
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_plastered_stone_window",
-                    new WaterloggedHorizontalAxisBlock(
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion(),
-                            VoxelShapes.PLASTERED_STONE_WINDOW_SHAPES));
-        }
-
-        for (String stone : stones("quartz")) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, stone + "_plastered_window",
-                    new WaterloggedHorizontalAxisBlock(
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion(),
-                            VoxelShapes.PLASTERED_STONE_WINDOW_SHAPES));
-        }
-        for (String wood : WOODS) {
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, wood + "_plastered_window",
-                    new WaterloggedHorizontalAxisBlock(
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion(),
-                            VoxelShapes.PLASTERED_STONE_WINDOW_SHAPES));
-        }
-        register(ExtraAdditionsCategory.PRE_COLOMBIAN, "charred_spruce_plastered_window",
-                new WaterloggedHorizontalAxisBlock(
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_feathered_serpent_sculpture",
+                new DyeableSerpentSculptureBlock(
                         BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion(),
-                        VoxelShapes.PLASTERED_STONE_WINDOW_SHAPES));
-        for (String stone : stones("quartz", "limestone")) {
-            register(ExtraAdditionsCategory.FRENCH, stone + "_bricks_arrowslit", new StoneBricksArrowslitBlock(
-                    stone(STONE_COLOURS.get(stone)), VoxelShapes.STONE_BRICKS_ARROWSLIT_SHAPES));
-            register(ExtraAdditionsCategory.FRENCH, stone + "_bricks_machicolation", new StoneBricksMachicolationBlock(
-                    stone(STONE_COLOURS.get(stone)), VoxelShapes.STONE_BRICKS_MACHICOLATION_SHAPES));
-        }
-        for (String stone : stones("quartz", "stone", "limestone")) {
-            Block column = register(ExtraAdditionsCategory.PRE_COLOMBIAN, stone + "_column",
-                    new ColumnBlock(stone(STONE_COLOURS.get(stone))));
-            TOOLTIPS.put(column, COLUMN_NOTE);
-        }
+                        VoxelShapes.FEATHERED_SERPENT_SCULPTURE_SHAPES)));
+        original("pre_columbian_feathered_serpent_sculpture");
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_serpent_sculpted_column",
+                new DyeableSerpentColumnBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS),
+                        VoxelShapes.SERPENT_SCULPTED_COLUMN_SHAPES)));
+        original("pre_columbian_serpent_sculpted_column");
 
-        for (String stone : stones("quartz", "limestone")) {
-            MapColor colour = STONE_COLOURS.get(stone);
-            Block masonry = register(ExtraAdditionsCategory.GERMAN, stone + "_bricks_masonry", new Block(solidStone(colour)));
-
-            TOOLTIPS.put(masonry, CONNECTING_NOTE);
-            register(ExtraAdditionsCategory.GERMAN, stone + "_bricks_masonry_stairs",
-                    new StairBlock(masonry.defaultBlockState(), solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, stone + "_bricks_masonry_slab", new SlabBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, stone + "_bricks_masonry_wall", new WallBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, stone + "_bricks_masonry_plate", new PlateBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, stone + "_bricks_masonry_edge", new EdgeBlock(solidStone(colour)));
-        }
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_chiseled_plastered_stone",
+                new DyeablePlasteredBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS))));
+        registerDyedCube("pre_columbian_red_chiseled_plastered_stone");
+        registerDyedCube("pre_columbian_green_chiseled_plastered_stone");
+        registerDyedCube("pre_columbian_red_ornamented_chiseled_plastered_stone");
+        registerDyedCube("pre_columbian_green_ornamented_chiseled_plastered_stone");
+        registerDyedCube("pre_columbian_ornamented_chiseled_plastered_stone");
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_ornamented_plastered_stone",
+                new DyeablePlasteredBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS))));
+        original("pre_columbian_ornamented_plastered_stone");
 
         {
-            MapColor colour = STONE_COLOURS.get("limestone");
-            Block polished = register(ExtraAdditionsCategory.FRENCH, "polished_limestone", new Block(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_slab", new SlabBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_stairs",
-                    new StairBlock(polished.defaultBlockState(), solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_plate", new PlateBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_edge", new EdgeBlock(solidStone(colour)));
+            BlockBehaviour.Properties plaster = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS);
+            Block dyeableBase = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone",
+                    new DyeablePlasteredBlock(plaster));
+            registerDyeable(dyeableBase, "pre_columbian_plastered_stone");
+            Block paintColumn = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone_column",
+                    new PaintColumnBlock(plaster));
+            registerDyeable(paintColumn, "pre_columbian_plastered_stone_column");
+            TOOLTIPS.put(paintColumn, COLUMN_NOTE);
+            PLASTERED_EDGE = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone_edge",
+                    new PaintedEdgeBlock(plaster));
+            registerDyeable(PLASTERED_EDGE, "pre_columbian_plastered_stone_edge");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone_plate",
+                    new DyeablePlasteredPlate(plaster)), "pre_columbian_plastered_stone_plate");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone_slab",
+                    new DyeablePlasteredSlab(plaster)), "pre_columbian_plastered_stone_slab");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone_stairs",
+                    new DyeablePlasteredStairs(dyeableBase.defaultBlockState(), plaster)), "pre_columbian_plastered_stone_stairs");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_plastered_stone_window",
+                    new PaintWindowBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion(),
+                            VoxelShapes.PLASTERED_STONE_WINDOW_SHAPES)), "pre_columbian_plastered_stone_window");
         }
-        {
-            MapColor colour = STONE_COLOURS.get("limestone");
-            Block connecting = register(ExtraAdditionsCategory.FRENCH, "polished_limestone_connecting",
-                    new Block(solidStone(colour)));
-            TOOLTIPS.put(connecting, CONNECTING_NOTE);
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_connecting_slab", new SlabBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_connecting_stairs",
-                    new StairBlock(connecting.defaultBlockState(), solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_connecting_plate", new PlateBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "polished_limestone_connecting_edge", new EdgeBlock(solidStone(colour)));
-        }
+
+        MapColor defenceColour = STONE_COLOURS.get("stone");
+        register(ExtraAdditionsCategory.FRENCH, "french_arrowslit", new ArrowslitBlock(stone(defenceColour)));
+        register(ExtraAdditionsCategory.FRENCH, "french_machicolation", new MachicolationBlock(stone(defenceColour)));
 
         {
-            MapColor colour = STONE_COLOURS.get("limestone");
-            Block limestoneBricks = register(ExtraAdditionsCategory.FRENCH, "limestone_bricks",
-                    new Block(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "limestone_bricks_slab", new SlabBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "limestone_bricks_stairs",
-                    new StairBlock(limestoneBricks.defaultBlockState(), solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "limestone_bricks_wall", new WallBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "limestone_bricks_plate", new PlateBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.FRENCH, "limestone_bricks_edge", new EdgeBlock(solidStone(colour)));
+            MapColor colour = STONE_COLOURS.get("stone");
+            Block masonry = register(ExtraAdditionsCategory.GERMAN, "german_masonry", new MasonryBlock(solidStone(colour)));
+            TOOLTIPS.put(masonry, CROSS_NOTE);
+            register(ExtraAdditionsCategory.GERMAN, "german_masonry_stairs",
+                    new MasonryStairsBlock(masonry.defaultBlockState(), solidStone(colour)));
+            TOOLTIPS.put(register(ExtraAdditionsCategory.GERMAN, "german_masonry_slab", new MasonrySlabBlock(solidStone(colour))), CROSS_NOTE);
+            TOOLTIPS.put(register(ExtraAdditionsCategory.GERMAN, "german_masonry_wall", new MasonryWallBlock(solidStone(colour))), CROSS_NOTE);
+            TOOLTIPS.put(register(ExtraAdditionsCategory.GERMAN, "german_masonry_plate", new MasonryPlateBlock(solidStone(colour))), CROSS_NOTE);
+            register(ExtraAdditionsCategory.GERMAN, "german_masonry_edge", new MasonryEdgeBlock(solidStone(colour)));
         }
 
-        {
-            MapColor colour = STONE_COLOURS.get("limestone");
-            Block brickMasonry = register(ExtraAdditionsCategory.GERMAN, "limestone_brick_masonry",
-                    new Block(solidStone(colour)));
-            TOOLTIPS.put(brickMasonry, CONNECTING_NOTE);
-            register(ExtraAdditionsCategory.GERMAN, "limestone_brick_masonry_stairs",
-                    new StairBlock(brickMasonry.defaultBlockState(), solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, "limestone_brick_masonry_slab", new SlabBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, "limestone_brick_masonry_wall", new WallBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, "limestone_brick_masonry_plate", new PlateBlock(solidStone(colour)));
-            register(ExtraAdditionsCategory.GERMAN, "limestone_brick_masonry_edge", new EdgeBlock(solidStone(colour)));
-        }
+        register(ExtraAdditionsCategory.GERMAN, "german_chimney",
+                new ChimneyBlock(stone(STONE_COLOURS.get("stone"))));
 
-        for (String stone : stones("quartz", "limestone")) {
-            register(ExtraAdditionsCategory.GERMAN, stone + "_chimney", new ChimneyBlock(stone(STONE_COLOURS.get(stone))));
-        }
-        register(ExtraAdditionsCategory.GERMAN, "limestone_bricks_chimney",
-                new ChimneyBlock(stone(STONE_COLOURS.get("limestone"))));
+        register(ExtraAdditionsCategory.GERMAN, "german_fireplace",
+                new FireplaceBlock(hearth(stone(STONE_COLOURS.get("stone"))), FenceMaterial.STONE));
+        register(ExtraAdditionsCategory.FRENCH, "french_fireplace",
+                new FireplaceBlock(hearth(stone(STONE_COLOURS.get("limestone"))), FenceMaterial.LIMESTONE));
+        TOOLTIPS.put(register(ExtraAdditionsCategory.FRENCH, "french_gargoyle", new GargoyleBlock(stone(STONE_COLOURS.get("limestone")))),
+                new String[]{"tooltip.dotea.gargoyle.1", "tooltip.dotea.gargoyle.2"});
 
-        for (String stone : stones("quartz", "limestone")) {
-            register(ExtraAdditionsCategory.GERMAN, stone + "_german_fireplace",
-                    new FireplaceBlock(hearth(stone(STONE_COLOURS.get(stone)))));
+        MapColor basinColour = STONE_COLOURS.get("stone");
+        for (Block basinPiece : new Block[]{
+                registerPool("german_pool", new PoolBlock(stone(basinColour))),
+                registerPool("german_small_pool", new SmallPoolBlock(stone(basinColour))),
+                register(ExtraAdditionsCategory.GERMAN, "german_water_jet", new WaterJetBlock(stone(basinColour))),
+                register(ExtraAdditionsCategory.GERMAN, "german_faucet", new FaucetBlock(stone(basinColour)))}) {
+            WATER_TINTED.add(basinPiece);
+            WATER_TINTED_ICONS.add(basinPiece);
         }
-        register(ExtraAdditionsCategory.GERMAN, "obsidian_slab",
-                new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN)));
-        register(ExtraAdditionsCategory.GERMAN, "obsidian_stairs",
-                new StairBlock(Blocks.OBSIDIAN.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN)));
-        register(ExtraAdditionsCategory.GERMAN, "obsidian_wall",
-                new WallBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN).forceSolidOn()));
-        for (String stone : stones("quartz", "stone")) {
-            register(ExtraAdditionsCategory.FRENCH, stone + "_french_fireplace",
-                    new FireplaceBlock(hearth(stone(STONE_COLOURS.get(stone)))));
-        }
-        for (String stone : stones("stone", "quartz")) {
-            register(ExtraAdditionsCategory.FRENCH, stone + "_gargoyle", new GargoyleBlock(stone(STONE_COLOURS.get(stone))));
-        }
-
-        for (String basin : stones("quartz", "limestone")) {
-            MapColor colour = STONE_COLOURS.get(basin);
-            for (Block basinPiece : new Block[]{
-                    register(ExtraAdditionsCategory.GERMAN, basin + "_pool", new PoolBlock(stone(colour))),
-                    register(ExtraAdditionsCategory.GERMAN, basin + "_small_pool", new SmallPoolBlock(stone(colour))),
-                    register(ExtraAdditionsCategory.GERMAN, basin + "_water_jet", new WaterJetBlock(stone(colour)))}) {
-                WATER_TINTED.add(basinPiece);
-                WATER_TINTED_ICONS.add(basinPiece);
-            }
-            Block faucet = register(ExtraAdditionsCategory.GERMAN, basin + "_faucet", new FaucetBlock(stone(colour)));
-            WATER_TINTED.add(faucet);
-            WATER_TINTED_ICONS.add(faucet);
-        }
+        TRICKLE = Registry.register(BuiltInRegistries.BLOCK, ResourceLocation.fromNamespaceAndPath(MOD_ID, "water_flowing_trickle"),
+                new FlowingTrickleBlock(BlockBehaviour.Properties.of().noCollission().noOcclusion().replaceable()
+                        .noLootTable().sound(SoundType.EMPTY)));
+        WATER_TINTED.add(TRICKLE);
+        SEAT = Registry.register(BuiltInRegistries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath(MOD_ID, "seat"),
+                net.minecraft.world.entity.EntityType.Builder.<SeatEntity>of(SeatEntity::new, net.minecraft.world.entity.MobCategory.MISC)
+                        .sized(0.01F, 0.01F).noSave().noSummon().fireImmune().clientTrackingRange(8).updateInterval(20)
+                        .build("seat"));
+        TOOLTIPS.put(register(ExtraAdditionsCategory.JAPANESE, "japanese_timber_frame", new WoodTimberFrameBlock(wood("oak"))), CONNECTING_NOTE);
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_timber_frame_pillar", new WoodTimberFramePillarBlock(wood("oak")));
         for (String wood : WOODS) {
-            register(ExtraAdditionsCategory.GERMAN, wood + "_baluster", new BalusterBlock(wood(wood)));
-            register(ExtraAdditionsCategory.FRENCH, wood + "_sided_column", new SidedColumnBlock(wood(wood)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_irori_fireplace", new IroriFireplaceBlock(hearth(wood(wood))));
+            if (wood.equals("oak")) {
+                register(ExtraAdditionsCategory.GERMAN, "german_wood_baluster", new WoodBalusterBlock(wood(wood)));
+            }
+            
 
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_timber_frame", new Block(wood(wood)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_timber_frame_pillar", new RotatedPillarBlock(wood(wood)));
+                                                        }
 
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_glass_pane", new GlassPaneBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "irori_fireplace", new WoodIroriFireplaceBlock(hearth(wood("oak"))));
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_glass_pane", new WoodGlassPaneBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS)));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_fancy_railing", new FancyRailingBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_fancy_railing", new WoodFancyRailingBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F).noOcclusion()));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_railing", new CharredSpruceRailingBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_railing", new WoodRailingBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F).noOcclusion()));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_window", new TransparentBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_window", new WoodWindowBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS)));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_shutters", new ShuttersBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_shutters", new WoodShuttersBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F).noOcclusion()));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_tall_shutters", new TallShuttersBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_tall_shutters", new WoodTallShuttersBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F).noOcclusion()));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_paper_wall", new PaperWallBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_wall", new WoodPaperWallBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_paper_wall_squared", new PillarPaperWallBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_wall_squared", new WoodPaperWallSquaredBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_paper_wall_window", new PillarPaperWallBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_wall_window", new WoodPaperWallWindowBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F)));
-            Block flowery = register(ExtraAdditionsCategory.JAPANESE, wood + "_paper_wall_flowery", new VerticalPillarPaperWallBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_decorated_paper_window", new WoodPaperDecoratedWindowBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F).noOcclusion()));
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_wall_grid", new WoodPaperWallGridBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F)));
-            TOOLTIPS.put(flowery, new String[]{"tooltip.dawnoftimeextras.paper_wall_flowery"});
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_paper_wall_flat", new PillarPaperWallBlock(
+        Block flowery = register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_wall_flowery", new WoodPaperWallFloweryBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F)));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_sliding_paper_door", new PaperDoorBlock(
+        TOOLTIPS.put(flowery, new String[]{"tooltip.dotea.paper_wall_flowery"});
+        TOOLTIPS.put(register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_wall_flat", new WoodPaperWallFlatBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F))), CONNECTING_NOTE);
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_sliding_paper_door", new WoodSlidingPaperDoorBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(1.5F, 1.5F)));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_foundation_column", new FoundationBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_foundation_column", new WoodFoundationColumnBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_foundation_column_slab", new FoundationSlabBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_foundation_column_slab", new WoodFoundationColumnSlabBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-        }
-
-        String[] woodsExceptSpruce = {
-                "oak", "birch", "jungle", "acacia", "dark_oak",
-                "mangrove", "cherry", "bamboo", "crimson", "warped"};
-        for (String wood : woodsExceptSpruce) {
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_roof_support", new RoofSupportBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_roof_support", new WoodRoofSupportBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion()));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_paper_door", new PaperDoorBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_door", new WoodPaperDoorBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL)
                             .strength(1.5F, 1.5F)));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_foundation", new FoundationBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_foundation", new WoodFoundationBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-
-            Block boards = register(ExtraAdditionsCategory.JAPANESE, wood + "_boards", new BoardsBlock(
+        Block boards = register(ExtraAdditionsCategory.JAPANESE, "japanese_boards", new WoodBoardsBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD).strength(3.0F, 5.0F)));
-
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_boards_edge", new EdgeBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_boards_edge", new WoodBoardsEdgeBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_boards_slab", new BoardsSlabBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_boards_slab", new WoodBoardsSlabBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_boards_stairs", new BoardsStairsBlock(() -> boards,
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_boards_stairs", new WoodBoardsStairsBlock(() -> boards,
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)));
-            register(ExtraAdditionsCategory.JAPANESE, wood + "_boards_plate", new PlateBlock(
+        register(ExtraAdditionsCategory.JAPANESE, "japanese_boards_plate", new WoodBoardsPlateBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
                             .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
+
+        BlockBehaviour.Properties reinforcedProps = BlockBehaviour.Properties.of()
+                .mapColor(STONE_COLOURS.get("stone")).strength(2.0F, 6.0F).requiresCorrectToolForDrops()
+                .sound(SoundType.METAL).noOcclusion();
+        register(ExtraAdditionsCategory.FRENCH, "french_black_reinforced_wrought_iron_fence", new ReinforcedBlackFenceBlock(reinforcedProps));
+        register(ExtraAdditionsCategory.FRENCH, "french_golden_reinforced_wrought_iron_fence", new ReinforcedGoldenFenceBlock(reinforcedProps));
+
+        {
+            BlockBehaviour.Properties paintedProps = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS);
+            Block paintedBase = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_stone",
+                    new DyeablePaintedStoneBlock(paintedProps));
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_stone_stairs",
+                    new DyeablePlasteredStairs(paintedBase.defaultBlockState(), paintedProps)), "pre_columbian_painted_stone_stairs");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_stone_slab",
+                    new DyeablePlasteredSlab(paintedProps)), "pre_columbian_painted_stone_slab");
+            registerDyeable(register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_stone_plate",
+                    new DyeablePlasteredPlate(paintedProps)), "pre_columbian_painted_stone_plate");
+            Block paintedEdge = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_stone_edge",
+                    new PaintedEdgeBlock(paintedProps));
+            registerDyeable(paintedEdge, "pre_columbian_painted_stone_edge");
+            Block paintedRimmed = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_rimmed_stone",
+                    new DyeablePaintedStoneBlock(paintedProps));
+            for (Block block : new Block[]{paintedBase, paintedRimmed}) {
+                DYEABLE_BLOCKS.add(block);
+                ORIGINAL_TINTS.put(block, 0xFFFFFF);
+                PAINTED_STONES.add(block);
+            }
+            PaintedStoneBlockEntity.register(paintedBase, paintedRimmed, paintedEdge, PLASTERED_EDGE);
         }
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_foundation", new FoundationBlock(
+
+        CrenelationColours.register();
+        CrenelationPaintingRecipe.register();
+        Block paintedCrenelation = register(ExtraAdditionsCategory.PRE_COLOMBIAN, "pre_columbian_painted_crenelation",
+                new PaintedCrenelationBlock(stone(MapColor.SNOW)));
+        DYED_BLOCKS.add(paintedCrenelation);
+        TOOLTIPS.put(paintedCrenelation, CRENELATION_NOTE);
+        DyedBlockEntity.register(DYED_BLOCKS.toArray(new Block[0]));
+
+        Block lantern = register(ExtraAdditionsCategory.JAPANESE, "japanese_paper_lantern",
+                new DyeablePaperLanternBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL)
+                        .noOcclusion().noCollission().lightLevel(state -> 12)));
+        DYEABLE_BLOCKS.add(lantern);
+        ORIGINAL_TINTS.put(lantern, 0xD01616);
+
+        DYEABLE_BLOCKS.add(register(ExtraAdditionsCategory.JAPANESE, "japanese_cushion", new DyeableCushionBlock(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
-                        .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
+                        .mapColor(Blocks.WHITE_WOOL.defaultMapColor()).strength(2.0F, 6.0F).noOcclusion())));
 
-        Supplier<Block> charredSpruceBoards = () -> BuiltInRegistries.BLOCK.get(
-                ResourceLocation.fromNamespaceAndPath("dawnoftimebuilder", "charred_spruce_boards"));
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_boards_edge", new EdgeBlock(
-                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
-                        .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_boards_slab", new BoardsSlabBlock(
-                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
-                        .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_boards_stairs", new BoardsStairsBlock(charredSpruceBoards,
-                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)));
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_boards_plate", new PlateBlock(
-                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
-                        .mapColor(MapColor.COLOR_BLACK).strength(2.0F, 6.0F)));
+        new SignSet("japanese_timber_frame", BlockSetType.SPRUCE, MapColor.TERRACOTTA_WHITE, "charred_spruce", true);
+        new SignSet("red_painted_timber_frame", BlockSetType.ACACIA, MapColor.COLOR_RED, "red_painted", false);
 
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_paper_door", new PaperDoorBlock(
-                BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL)
-                        .strength(1.5F, 1.5F)));
-
-        register(ExtraAdditionsCategory.JAPANESE, "charred_spruce_irori_fireplace", new IroriFireplaceBlock(
-                hearth(wood("spruce").mapColor(MapColor.TERRACOTTA_WHITE))));
-        for (String metal : new String[]{"black", "golden", "diamond"}) {
-            for (String stone : stones("stone", "quartz")) {
-                register(ExtraAdditionsCategory.FRENCH, stone + "_reinforced_" + metal + "_wrought_iron_fence",
-                        new ReinforcedIronFenceBlock(BlockBehaviour.Properties.of()
-                                .mapColor(STONE_COLOURS.get(stone))
-                                .strength(2.0F, 6.0F)
-                                .requiresCorrectToolForDrops()
-                                .sound(SoundType.METAL)
-                                .noOcclusion()));
-            }
-            register(ExtraAdditionsCategory.FRENCH, "limestone_brick_reinforced_" + metal + "_wrought_iron_fence",
-                    new ReinforcedIronFenceBlock(BlockBehaviour.Properties.of()
-                            .mapColor(STONE_COLOURS.get("limestone"))
-                            .strength(2.0F, 6.0F)
-                            .requiresCorrectToolForDrops()
-                            .sound(SoundType.METAL)
-                            .noOcclusion()));
-        }
-
-        String[] paintedStoneGaps = {
-                "orange", "magenta", "light_blue", "lime", "pink", "gray",
-                "light_gray", "cyan", "purple", "brown", "black"};
-        for (String colour : paintedStoneGaps) {
-            Block paintedBase = register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_stone", new Block(solidStone(DYE_MAP_COLOURS.get(colour))));
-
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_stone_stairs",
-                    new StairBlock(paintedBase.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_stone_slab",
-                    new SlabBlockDoT(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_stone_plate",
-                    new PlateBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_stone_edge",
-                    new EdgeBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS)));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            register(ExtraAdditionsCategory.PRE_COLOMBIAN, colour + "_painted_crenelation",
-                    new CrenelationBlock(stone(DYE_MAP_COLOURS.get(colour))));
-        }
-
-        for (String base : PAINTED_DYES) {
-            for (String wave : PAINTED_DYES) {
-                if (base.equals("red") && wave.equals("blue")) {
-                    continue;
-                }
-                register(ExtraAdditionsCategory.PRE_COLOMBIAN, base + "_painted_" + wave + "_wave",
-                        new Block(solidStone(DYE_MAP_COLOURS.get(base))));
-            }
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("red")) {
-                continue;
-            }
-            Block wool = BuiltInRegistries.BLOCK.get(
-                    ResourceLocation.fromNamespaceAndPath("minecraft", colour + "_wool"));
-            register(ExtraAdditionsCategory.JAPANESE, colour + "_paper_lantern", new PaperLanternColourBlock(
-                    BlockBehaviour.Properties.ofFullCopy(wool)
-                            .noOcclusion().noCollission().lightLevel(state -> 12)));
-        }
-
-        for (String colour : PAINTED_DYES) {
-            if (colour.equals("white")) {
-                continue;
-            }
-            Block wool = BuiltInRegistries.BLOCK.get(
-                    ResourceLocation.fromNamespaceAndPath("minecraft", colour + "_wool"));
-            register(ExtraAdditionsCategory.JAPANESE, colour + "_cushion", new CushionBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
-                            .mapColor(wool.defaultMapColor()).strength(2.0F, 6.0F).noOcclusion()));
-        }
-
-        new SignSet("charred_spruce", BlockSetType.SPRUCE, MapColor.TERRACOTTA_WHITE);
-        new SignSet("red_painted_timber_frame", BlockSetType.ACACIA, MapColor.COLOR_RED);
-
-        new SignSet("oak_timber_frame", BlockSetType.OAK, Blocks.OAK_PLANKS.defaultMapColor());
-        new SignSet("spruce_timber_frame", BlockSetType.SPRUCE, Blocks.SPRUCE_PLANKS.defaultMapColor());
-        new SignSet("birch_timber_frame", BlockSetType.BIRCH, Blocks.BIRCH_PLANKS.defaultMapColor());
-        new SignSet("jungle_timber_frame", BlockSetType.JUNGLE, Blocks.JUNGLE_PLANKS.defaultMapColor());
-        new SignSet("acacia_timber_frame", BlockSetType.ACACIA, Blocks.ACACIA_PLANKS.defaultMapColor());
-        new SignSet("dark_oak_timber_frame", BlockSetType.DARK_OAK, Blocks.DARK_OAK_PLANKS.defaultMapColor());
-        new SignSet("mangrove_timber_frame", BlockSetType.MANGROVE, Blocks.MANGROVE_PLANKS.defaultMapColor());
-        new SignSet("cherry_timber_frame", BlockSetType.CHERRY, Blocks.CHERRY_PLANKS.defaultMapColor());
-        new SignSet("bamboo_timber_frame", BlockSetType.BAMBOO, Blocks.BAMBOO_PLANKS.defaultMapColor());
-        new SignSet("crimson_timber_frame", BlockSetType.CRIMSON, Blocks.CRIMSON_PLANKS.defaultMapColor());
-        new SignSet("warped_timber_frame", BlockSetType.WARPED, Blocks.WARPED_PLANKS.defaultMapColor());
+        new SignSet("oak_timber_frame", BlockSetType.OAK, Blocks.OAK_PLANKS.defaultMapColor(), "oak", false);
+        new SignSet("spruce_timber_frame", BlockSetType.SPRUCE, Blocks.SPRUCE_PLANKS.defaultMapColor(), "spruce", false);
+        new SignSet("birch_timber_frame", BlockSetType.BIRCH, Blocks.BIRCH_PLANKS.defaultMapColor(), "birch", false);
+        new SignSet("jungle_timber_frame", BlockSetType.JUNGLE, Blocks.JUNGLE_PLANKS.defaultMapColor(), "jungle", false);
+        new SignSet("acacia_timber_frame", BlockSetType.ACACIA, Blocks.ACACIA_PLANKS.defaultMapColor(), "acacia", false);
+        new SignSet("dark_oak_timber_frame", BlockSetType.DARK_OAK, Blocks.DARK_OAK_PLANKS.defaultMapColor(), "dark_oak", false);
+        new SignSet("mangrove_timber_frame", BlockSetType.MANGROVE, Blocks.MANGROVE_PLANKS.defaultMapColor(), "mangrove", false);
+        new SignSet("cherry_timber_frame", BlockSetType.CHERRY, Blocks.CHERRY_PLANKS.defaultMapColor(), "cherry", false);
+        new SignSet("bamboo_timber_frame", BlockSetType.BAMBOO, Blocks.BAMBOO_PLANKS.defaultMapColor(), "bamboo", false);
+        new SignSet("crimson_timber_frame", BlockSetType.CRIMSON, Blocks.CRIMSON_PLANKS.defaultMapColor(), "crimson", false);
+        new SignSet("warped_timber_frame", BlockSetType.WARPED, Blocks.WARPED_PLANKS.defaultMapColor(), "warped", false);
 
         for (SignSet set : SignSet.ALL) {
+            if (!set.isPrimary()) {
+                continue;
+            }
             CATEGORY_BLOCKS.get(ExtraAdditionsCategory.JAPANESE).add(set.sign);
             CATEGORY_BLOCKS.get(ExtraAdditionsCategory.JAPANESE).add(set.hangingSign);
         }

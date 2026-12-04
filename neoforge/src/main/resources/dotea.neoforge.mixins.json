@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.blazelow.dawnoftimeextras.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ExtraAdditionsCreativeMixin",
+    "CraftingPreviewMixin",
+    "SodiumWaterMixin",
+    "IrisWaterMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/blue_painted_puuc_limestone",
-        "top": "dawnoftimeextras:block/blue_painted_puuc_limestone",
-        "side": "dawnoftimeextras:block/blue_painted_puuc_limestone"
-    }
-}

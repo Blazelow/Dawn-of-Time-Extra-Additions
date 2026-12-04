@@ -1,0 +1,436 @@
+{
+  "variants": {
+    "metal=iron,axis=x,open=false,powered=false,vertical_connection=above": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike"
+    },
+    "metal=iron,axis=x,open=false,powered=true,vertical_connection=above": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike"
+    },
+    "metal=iron,axis=x,open=false,powered=false,vertical_connection=both": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=false,powered=true,vertical_connection=both": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=false,powered=false,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=false,powered=true,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=false,powered=false,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=false,powered=true,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=x,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=x,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=x,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=x,open=true,powered=false,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike"
+    },
+    "metal=iron,axis=x,open=true,powered=true,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike"
+    },
+    "metal=iron,axis=x,open=true,powered=false,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=x,open=true,powered=true,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle"
+    },
+    "metal=iron,axis=z,open=false,powered=false,vertical_connection=above": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=true,vertical_connection=above": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=false,vertical_connection=both": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=true,vertical_connection=both": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=false,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=true,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=false,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=false,powered=true,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=z,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=z,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=z,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=iron,axis=z,open=true,powered=false,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=true,powered=true,vertical_connection=under": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_spike",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=true,powered=false,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=iron,axis=z,open=true,powered=true,vertical_connection=none": {
+      "model": "dawnoftimebuilder:block/german/iron_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=x,open=false,powered=false,vertical_connection=above": {
+      "model": "dotea:block/gold_portcullis_spike"
+    },
+    "metal=gold,axis=x,open=false,powered=true,vertical_connection=above": {
+      "model": "dotea:block/gold_portcullis_spike"
+    },
+    "metal=gold,axis=x,open=false,powered=false,vertical_connection=both": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=false,powered=true,vertical_connection=both": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=false,powered=false,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=false,powered=true,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=false,powered=false,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=false,powered=true,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=x,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=x,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=x,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=x,open=true,powered=false,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_spike"
+    },
+    "metal=gold,axis=x,open=true,powered=true,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_spike"
+    },
+    "metal=gold,axis=x,open=true,powered=false,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=x,open=true,powered=true,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle"
+    },
+    "metal=gold,axis=z,open=false,powered=false,vertical_connection=above": {
+      "model": "dotea:block/gold_portcullis_spike",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=true,vertical_connection=above": {
+      "model": "dotea:block/gold_portcullis_spike",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=false,vertical_connection=both": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=true,vertical_connection=both": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=false,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=true,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=false,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=false,powered=true,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=z,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=z,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=z,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=gold,axis=z,open=true,powered=false,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_spike",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=true,powered=true,vertical_connection=under": {
+      "model": "dotea:block/gold_portcullis_spike",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=true,powered=false,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=gold,axis=z,open=true,powered=true,vertical_connection=none": {
+      "model": "dotea:block/gold_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=x,open=false,powered=false,vertical_connection=above": {
+      "model": "dotea:block/diamond_portcullis_spike"
+    },
+    "metal=diamond,axis=x,open=false,powered=true,vertical_connection=above": {
+      "model": "dotea:block/diamond_portcullis_spike"
+    },
+    "metal=diamond,axis=x,open=false,powered=false,vertical_connection=both": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=false,powered=true,vertical_connection=both": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=false,powered=false,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=false,powered=true,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=false,powered=false,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=false,powered=true,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=x,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=x,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=x,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=x,open=true,powered=false,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_spike"
+    },
+    "metal=diamond,axis=x,open=true,powered=true,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_spike"
+    },
+    "metal=diamond,axis=x,open=true,powered=false,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=x,open=true,powered=true,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle"
+    },
+    "metal=diamond,axis=z,open=false,powered=false,vertical_connection=above": {
+      "model": "dotea:block/diamond_portcullis_spike",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=true,vertical_connection=above": {
+      "model": "dotea:block/diamond_portcullis_spike",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=false,vertical_connection=both": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=true,vertical_connection=both": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=false,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=true,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=false,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=false,powered=true,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=z,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=z,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=z,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=diamond,axis=z,open=true,powered=false,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_spike",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=true,powered=true,vertical_connection=under": {
+      "model": "dotea:block/diamond_portcullis_spike",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=true,powered=false,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=diamond,axis=z,open=true,powered=true,vertical_connection=none": {
+      "model": "dotea:block/diamond_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=x,open=false,powered=false,vertical_connection=above": {
+      "model": "dotea:block/netherite_portcullis_spike"
+    },
+    "metal=netherite,axis=x,open=false,powered=true,vertical_connection=above": {
+      "model": "dotea:block/netherite_portcullis_spike"
+    },
+    "metal=netherite,axis=x,open=false,powered=false,vertical_connection=both": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=false,powered=true,vertical_connection=both": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=false,powered=false,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=false,powered=true,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=false,powered=false,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=false,powered=true,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=x,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=x,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=x,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=x,open=true,powered=false,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_spike"
+    },
+    "metal=netherite,axis=x,open=true,powered=true,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_spike"
+    },
+    "metal=netherite,axis=x,open=true,powered=false,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=x,open=true,powered=true,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle"
+    },
+    "metal=netherite,axis=z,open=false,powered=false,vertical_connection=above": {
+      "model": "dotea:block/netherite_portcullis_spike",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=true,vertical_connection=above": {
+      "model": "dotea:block/netherite_portcullis_spike",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=false,vertical_connection=both": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=true,vertical_connection=both": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=false,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=true,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=false,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=false,powered=true,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=true,powered=false,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=z,open=true,powered=true,vertical_connection=above": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=z,open=true,powered=false,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=z,open=true,powered=true,vertical_connection=both": {
+      "model": "block/air"
+    },
+    "metal=netherite,axis=z,open=true,powered=false,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_spike",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=true,powered=true,vertical_connection=under": {
+      "model": "dotea:block/netherite_portcullis_spike",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=true,powered=false,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    },
+    "metal=netherite,axis=z,open=true,powered=true,vertical_connection=none": {
+      "model": "dotea:block/netherite_portcullis_middle",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "dotea:block/warped_boards",
+        "side": "dotea:block/warped_boards"
+    }
+}

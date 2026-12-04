@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dotea:tatami_block"
+    }
+  ],
+  "result": {
+    "id": "dotea:tatami_block_extendable",
+    "count": 1
+  }
+}

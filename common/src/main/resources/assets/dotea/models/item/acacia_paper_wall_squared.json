@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "dotea:block/acacia_paper_wall_squared"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "dawnoftimebuilder:item/black_wrought_iron_fence",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dawnoftimebuilder:item/black_wrought_iron_fence"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/black_gold_wrought_iron_fence"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/black_diamond_wrought_iron_fence"
+    }
+  ]
+}

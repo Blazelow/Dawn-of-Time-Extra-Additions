@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:waxed_oak_baluster"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_wood_baluster",
+    "count": 1
+  }
+}

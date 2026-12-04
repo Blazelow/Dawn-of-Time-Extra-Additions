@@ -1,8 +1,0 @@
-{
-	"parent": "dawnoftimebuilder:block/general/small_plate_inner",
-	"textures": {
-		"side": "dawnoftimeextras:block/crimson_boards",
-		"top": "dawnoftimeextras:block/crimson_boards",
-		"frieze": "dawnoftimeextras:block/crimson_boards"
-	}
-}

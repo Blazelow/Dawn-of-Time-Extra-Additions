@@ -1,0 +1,1377 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "oak"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "oak"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "oak"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "oak"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/oak_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "spruce"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "spruce"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "spruce"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "spruce"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/spruce_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "birch"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "birch"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "birch"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "birch"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/birch_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "jungle"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "jungle"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "jungle"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "jungle"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/jungle_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "acacia"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "acacia"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "acacia"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "acacia"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/acacia_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "dark_oak"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "dark_oak"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "dark_oak"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "dark_oak"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/dark_oak_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "mangrove"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "mangrove"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "mangrove"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "mangrove"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/mangrove_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "cherry"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "cherry"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "cherry"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "cherry"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/cherry_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "bamboo"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "bamboo"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "bamboo"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "bamboo"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/bamboo_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "crimson"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "crimson"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "crimson"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "crimson"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/crimson_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_paper_wall_flat_noside",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": true,
+            "east": true,
+            "wood": "warped"
+          },
+          {
+            "east": true,
+            "south": true,
+            "wood": "warped"
+          },
+          {
+            "south": true,
+            "west": true,
+            "wood": "warped"
+          },
+          {
+            "west": true,
+            "north": true,
+            "wood": "warped"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "dotea:block/warped_paper_wall_pillar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false,
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/paper_wall_flat_noside",
+        "y": 270
+      }
+    }
+  ]
+}

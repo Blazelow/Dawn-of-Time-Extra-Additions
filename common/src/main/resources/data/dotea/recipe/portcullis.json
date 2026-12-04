@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:iron_portcullis"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_portcullis",
+    "count": 1
+  }
+}

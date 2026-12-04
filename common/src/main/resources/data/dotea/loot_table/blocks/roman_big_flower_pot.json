@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:roman_big_flower_pot",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:roman_big_flower_pot",
+              "properties": [
+                "colour"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

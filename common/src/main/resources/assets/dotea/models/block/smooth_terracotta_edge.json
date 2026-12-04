@@ -1,0 +1,7 @@
+{
+	"parent": "dawnoftimebuilder:block/general/small_plate",
+	"textures": {
+		"side": "dotea:block/smooth_terracotta",
+		"frieze": "dotea:block/smooth_terracotta"
+	}
+}

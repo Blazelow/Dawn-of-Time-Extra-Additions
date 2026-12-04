@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:lattice_waxed_oak_window"
+    }
+  ],
+  "result": {
+    "id": "dotea:german_wood_lattice_window",
+    "count": 1
+  }
+}

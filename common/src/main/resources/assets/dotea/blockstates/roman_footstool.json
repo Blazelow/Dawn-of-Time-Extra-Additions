@@ -1,0 +1,184 @@
+{
+  "variants": {
+    "facing=north,wood=oak": {
+      "model": "dotea:block/oak_footstool",
+      "y": 90
+    },
+    "facing=west,wood=oak": {
+      "model": "dotea:block/oak_footstool"
+    },
+    "facing=south,wood=oak": {
+      "model": "dotea:block/oak_footstool",
+      "y": 270
+    },
+    "facing=east,wood=oak": {
+      "model": "dotea:block/oak_footstool",
+      "y": 180
+    },
+    "facing=north,wood=spruce": {
+      "model": "dotea:block/spruce_footstool",
+      "y": 90
+    },
+    "facing=west,wood=spruce": {
+      "model": "dotea:block/spruce_footstool"
+    },
+    "facing=south,wood=spruce": {
+      "model": "dotea:block/spruce_footstool",
+      "y": 270
+    },
+    "facing=east,wood=spruce": {
+      "model": "dotea:block/spruce_footstool",
+      "y": 180
+    },
+    "facing=north,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_footstool",
+      "y": 90
+    },
+    "facing=west,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_footstool"
+    },
+    "facing=south,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_footstool",
+      "y": 270
+    },
+    "facing=east,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_footstool",
+      "y": 180
+    },
+    "facing=north,wood=jungle": {
+      "model": "dotea:block/jungle_footstool",
+      "y": 90
+    },
+    "facing=west,wood=jungle": {
+      "model": "dotea:block/jungle_footstool"
+    },
+    "facing=south,wood=jungle": {
+      "model": "dotea:block/jungle_footstool",
+      "y": 270
+    },
+    "facing=east,wood=jungle": {
+      "model": "dotea:block/jungle_footstool",
+      "y": 180
+    },
+    "facing=north,wood=acacia": {
+      "model": "dotea:block/acacia_footstool",
+      "y": 90
+    },
+    "facing=west,wood=acacia": {
+      "model": "dotea:block/acacia_footstool"
+    },
+    "facing=south,wood=acacia": {
+      "model": "dotea:block/acacia_footstool",
+      "y": 270
+    },
+    "facing=east,wood=acacia": {
+      "model": "dotea:block/acacia_footstool",
+      "y": 180
+    },
+    "facing=north,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_footstool",
+      "y": 90
+    },
+    "facing=west,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_footstool"
+    },
+    "facing=south,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_footstool",
+      "y": 270
+    },
+    "facing=east,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_footstool",
+      "y": 180
+    },
+    "facing=north,wood=mangrove": {
+      "model": "dotea:block/mangrove_footstool",
+      "y": 90
+    },
+    "facing=west,wood=mangrove": {
+      "model": "dotea:block/mangrove_footstool"
+    },
+    "facing=south,wood=mangrove": {
+      "model": "dotea:block/mangrove_footstool",
+      "y": 270
+    },
+    "facing=east,wood=mangrove": {
+      "model": "dotea:block/mangrove_footstool",
+      "y": 180
+    },
+    "facing=north,wood=cherry": {
+      "model": "dotea:block/cherry_footstool",
+      "y": 90
+    },
+    "facing=west,wood=cherry": {
+      "model": "dotea:block/cherry_footstool"
+    },
+    "facing=south,wood=cherry": {
+      "model": "dotea:block/cherry_footstool",
+      "y": 270
+    },
+    "facing=east,wood=cherry": {
+      "model": "dotea:block/cherry_footstool",
+      "y": 180
+    },
+    "facing=north,wood=bamboo": {
+      "model": "dotea:block/bamboo_footstool",
+      "y": 90
+    },
+    "facing=west,wood=bamboo": {
+      "model": "dotea:block/bamboo_footstool"
+    },
+    "facing=south,wood=bamboo": {
+      "model": "dotea:block/bamboo_footstool",
+      "y": 270
+    },
+    "facing=east,wood=bamboo": {
+      "model": "dotea:block/bamboo_footstool",
+      "y": 180
+    },
+    "facing=north,wood=crimson": {
+      "model": "dotea:block/crimson_footstool",
+      "y": 90
+    },
+    "facing=west,wood=crimson": {
+      "model": "dotea:block/crimson_footstool"
+    },
+    "facing=south,wood=crimson": {
+      "model": "dotea:block/crimson_footstool",
+      "y": 270
+    },
+    "facing=east,wood=crimson": {
+      "model": "dotea:block/crimson_footstool",
+      "y": 180
+    },
+    "facing=north,wood=warped": {
+      "model": "dotea:block/warped_footstool",
+      "y": 90
+    },
+    "facing=west,wood=warped": {
+      "model": "dotea:block/warped_footstool"
+    },
+    "facing=south,wood=warped": {
+      "model": "dotea:block/warped_footstool",
+      "y": 270
+    },
+    "facing=east,wood=warped": {
+      "model": "dotea:block/warped_footstool",
+      "y": 180
+    },
+    "facing=north,wood=charred_spruce": {
+      "model": "dotea:block/charred_spruce_footstool",
+      "y": 90
+    },
+    "facing=west,wood=charred_spruce": {
+      "model": "dotea:block/charred_spruce_footstool"
+    },
+    "facing=south,wood=charred_spruce": {
+      "model": "dotea:block/charred_spruce_footstool",
+      "y": 270
+    },
+    "facing=east,wood=charred_spruce": {
+      "model": "dotea:block/charred_spruce_footstool",
+      "y": 180
+    }
+  }
+}

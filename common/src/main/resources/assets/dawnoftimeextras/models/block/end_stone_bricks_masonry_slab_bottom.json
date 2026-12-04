@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "dawnoftimeextras:block/end_stone_bricks_masonry",
-    "top": "dawnoftimeextras:block/end_stone_bricks_masonry",
-    "side": "dawnoftimeextras:block/end_stone_bricks_masonry"
-  }
-}

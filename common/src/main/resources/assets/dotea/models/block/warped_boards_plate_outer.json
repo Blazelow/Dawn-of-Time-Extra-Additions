@@ -1,0 +1,7 @@
+{
+	"parent": "dawnoftimebuilder:block/general/plate_outer",
+	"textures": {
+		"top": "dotea:block/warped_boards",
+		"frieze": "dotea:block/warped_boards"
+	}
+}
