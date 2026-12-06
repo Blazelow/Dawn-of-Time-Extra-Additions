@@ -41,10 +41,9 @@ jobs:
           java: 17
           dependencies: |
             dawn-of-time(required)
-            dawn-of-time-beyond-vanilla(required)
             fabric-api(required)
-            fusion-connected-textures(optional)
-            indium(optional)
+            jade(optional)
+            jei(optional)
 
       - name: Publish Forge
         uses: Kir-Antipov/mc-publish@v3.3
@@ -60,5 +59,5 @@ jobs:
           java: 17
           dependencies: |
             dawn-of-time(required)
-            dawn-of-time-beyond-vanilla(required)
-            fusion-connected-textures(optional)
+            jade(optional)
+            jei(optional)

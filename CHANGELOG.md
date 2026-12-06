@@ -1,6 +1,6 @@
 **Dawn of Time: Extra Additions v1.0.4**
 
-**Minecraft 1.21.1, Fabric and NeoForge**
+**Minecraft 1.20.1, Fabric and Forge**
 
 &nbsp;
 
@@ -27,6 +27,8 @@
 - Jade and JEI support
 - You can now sit inside the pools
 - Added shader compatibility for the water
+- Right-clicking some metal blocks with a gold ingot, a diamond or a netherite ingot changes their metal, and their tooltip now says so
+- Roman frescos, big flower pots, futons and paper lanterns can now be painted white
 - Only Dawn of Time is needed now: Beyond Vanilla and Fusion are no longer dependencies
 
 &nbsp;
