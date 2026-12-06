@@ -18,6 +18,12 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.storage.loot.LootParams;
+import java.util.List;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -46,7 +52,8 @@ public class SidedColumnBlock extends Block {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any()
                 .setValue(FACING, Direction.NORTH)
-                .setValue(VERTICAL_CONNECTION, VerticalConnection.NONE));
+                .setValue(VERTICAL_CONNECTION, VerticalConnection.NONE)
+                .setValue(StoneFancyFenceBlock.MATERIAL, FenceMaterial.LIMESTONE));
     }
 
     @Override
@@ -56,7 +63,7 @@ public class SidedColumnBlock extends Block {
 
     @Override
     public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING, VERTICAL_CONNECTION);
+        builder.add(FACING, VERTICAL_CONNECTION, StoneFancyFenceBlock.MATERIAL);
     }
 
     @Override
@@ -95,6 +102,28 @@ public class SidedColumnBlock extends Block {
     }
 
     @Override
+    public ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state) {
+        return StoneSwap.stack(this, state, 1);
+    }
+
+    @Override
+    protected List<ItemStack> getDrops(BlockState state, LootParams.Builder builder) {
+        return List.of(StoneSwap.stack(this, state, 1));
+    }
+
+    @Override
+    protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+                                              Player player, InteractionHand hand, BlockHitResult hit) {
+        if (FenceMaterial.of(stack) != FenceMaterial.MARBLE) {
+            ItemInteractionResult result = StoneSwap.use(stack, state, level, pos, player, true);
+            if (result != null) {
+                return result;
+            }
+        }
+        return super.useItemOn(stack, state, level, pos, player, hand, hit);
+    }
+
+    @Override
     public InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos,
                                             Player player, BlockHitResult hit) {
         if (player.isSecondaryUseActive()) {
@@ -102,7 +131,8 @@ public class SidedColumnBlock extends Block {
                     state.getValue(VERTICAL_CONNECTION) != VerticalConnection.NONE, kin(state));
         }
         return ColumnGrowth.grow(this, level, pos, player,
-                this.defaultBlockState().setValue(FACING, state.getValue(FACING)), kin(state));
+                this.defaultBlockState().setValue(FACING, state.getValue(FACING))
+                        .setValue(StoneFancyFenceBlock.MATERIAL, state.getValue(StoneFancyFenceBlock.MATERIAL)), kin(state));
     }
 
     @Override

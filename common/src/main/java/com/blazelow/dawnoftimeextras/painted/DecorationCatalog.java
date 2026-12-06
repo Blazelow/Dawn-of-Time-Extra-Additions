@@ -94,7 +94,7 @@ public final class DecorationCatalog {
             entries.put(item, new Entry(item,
                     ResourceLocation.fromNamespaceAndPath("dawnoftimebuilder", "block/" + template[0]),
                     ResourceLocation.fromNamespaceAndPath(MOD_ID, "block/painted_shadow/dot_" + template[0]),
-                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "block/painted_relief/red_" + kind.id()),
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "block/painted_relief/dot_" + template[0]),
                     kind, template[2], item));
         }
         return Collections.unmodifiableMap(entries);
