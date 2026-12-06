@@ -20,26 +20,27 @@ import net.minecraftforge.client.model.BakedModelWrapper;
 import net.minecraftforge.client.model.data.ModelData;
 
 public class JetWaterModel extends BakedModelWrapper<BakedModel> {
-    private final TextureAtlasSprite water;
+    private TextureAtlasSprite water;
 
-    private JetWaterModel(BakedModel original, TextureAtlasSprite water) {
+    private JetWaterModel(BakedModel original) {
         super(original);
-        this.water = water;
     }
 
     public static void onModifyBakingResult(ModelEvent.ModifyBakingResult event) {
-        TextureAtlasSprite water = ModelKeys.sprite(new ResourceLocation("block/water_still"));
         for (Map.Entry<ResourceLocation, BakedModel> entry : new ArrayList<>(event.getModels().entrySet())) {
             ResourceLocation key = entry.getKey();
             if (key.getNamespace().equals(DawnOfTimeExtras.MOD_ID) && key.getPath().equals("german_water_jet")
                     && !ModelKeys.inventory(key)) {
-                event.getModels().put(key, new JetWaterModel(entry.getValue(), water));
+                event.getModels().put(key, new JetWaterModel(entry.getValue()));
             }
         }
     }
 
     @Override
     public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource rand, ModelData data, RenderType renderType) {
+        if (water == null) {
+            water = ModelKeys.sprite(new ResourceLocation("block/water_still"));
+        }
         return JetQuads.apply(super.getQuads(state, side, rand, data, renderType), water);
     }
 }

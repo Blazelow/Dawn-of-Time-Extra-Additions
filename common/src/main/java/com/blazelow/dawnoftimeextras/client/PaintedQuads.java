@@ -41,7 +41,7 @@ public final class PaintedQuads {
             TextureAtlasSprite pattern = sprites.apply(entry.texture());
             TextureAtlasSprite shadowSprite = sprites.apply(entry.shadow());
             TextureAtlasSprite reliefSprite = sprites.apply(entry.relief());
-            int shadowTint = entry.kind().dyeable() ? 0 : 1;
+            int shadowTint = entry.kind().dyeable() || (entry.shadow().getPath().contains("painted_shadow/dot_") || entry.shadow().getPath().endsWith("_round")) ? 0 : 1;
             Map<Direction, BakedQuad> shadow = SHADOW ? bakeFaces(shadowSprite, SHADOW_OFFSET, shadowTint) : Map.of();
             Map<Direction, BakedQuad> relief = bakeFaces(reliefSprite, RELIEF_OFFSET, -1);
             baked.put(entry.item(), new Decoration(bakeFaces(pattern, PATTERN_OFFSET, -1), shadow, relief,

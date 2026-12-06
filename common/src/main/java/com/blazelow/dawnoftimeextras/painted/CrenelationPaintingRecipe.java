@@ -1,5 +1,7 @@
 package com.blazelow.dawnoftimeextras.painted;
 
+import com.blazelow.dawnoftimeextras.Registrar;
+
 import com.blazelow.dawnoftimeextras.ItemData;
 
 import net.minecraft.core.RegistryAccess;
@@ -26,7 +28,7 @@ public class CrenelationPaintingRecipe extends CustomRecipe {
 
     public static RecipeSerializer<CrenelationPaintingRecipe> register() {
         if (serializer == null) {
-            serializer = Registry.register(BuiltInRegistries.RECIPE_SERIALIZER,
+            serializer = Registrar.register(BuiltInRegistries.RECIPE_SERIALIZER,
                     new ResourceLocation(DecorationCatalog.MOD_ID, "crenelation_painting"),
                     new SimpleCraftingRecipeSerializer<>(CrenelationPaintingRecipe::new));
         }

@@ -1,64 +1,1144 @@
 {
   "variants": {
-    "facing=east,vertical_connection=under": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_top",
+    "facing=north,vertical_connection=above,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_bottom",
       "y": 90
     },
-    "facing=east,vertical_connection=both": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle",
+    "facing=east,vertical_connection=under,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_top",
       "y": 90
     },
-    "facing=east,vertical_connection=above": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_bottom",
+    "facing=east,vertical_connection=both,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle",
       "y": 90
     },
-    "facing=east,vertical_connection=none": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle",
+    "facing=east,vertical_connection=none,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle",
       "y": 90
     },
-    "facing=south,vertical_connection=under": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_top",
+    "facing=south,vertical_connection=above,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_bottom",
       "y": 180
     },
-    "facing=south,vertical_connection=both": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle",
+    "facing=south,vertical_connection=under,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_top",
       "y": 180
     },
-    "facing=south,vertical_connection=above": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_bottom",
+    "facing=south,vertical_connection=both,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle",
       "y": 180
     },
-    "facing=south,vertical_connection=none": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle",
+    "facing=south,vertical_connection=none,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle",
       "y": 180
     },
-    "facing=west,vertical_connection=under": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_top",
+    "facing=west,vertical_connection=above,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_bottom",
       "y": 270
     },
-    "facing=west,vertical_connection=both": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle",
+    "facing=west,vertical_connection=under,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_top",
       "y": 270
     },
-    "facing=west,vertical_connection=above": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_bottom",
+    "facing=west,vertical_connection=both,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle",
       "y": 270
     },
-    "facing=west,vertical_connection=none": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle",
+    "facing=west,vertical_connection=none,material=quartz": {
+      "model": "dotea:block/quartz_french_sided_column_middle",
       "y": 270
     },
-    "facing=north,vertical_connection=under": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_top"
+    "facing=north,vertical_connection=above,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_bottom"
     },
-    "facing=north,vertical_connection=both": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle"
+    "facing=north,vertical_connection=under,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_top"
     },
-    "facing=north,vertical_connection=above": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_bottom"
+    "facing=north,vertical_connection=both,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle"
     },
-    "facing=north,vertical_connection=none": {
-      "model": "dawnoftimebuilder:block/french/limestone_sided_column_middle"
+    "facing=north,vertical_connection=none,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=stone": {
+      "model": "dotea:block/stone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=limestone": {
+      "model": "dotea:block/limestone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=deepslate": {
+      "model": "dotea:block/deepslate_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=tuff": {
+      "model": "dotea:block/tuff_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=granite": {
+      "model": "dotea:block/granite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=andesite": {
+      "model": "dotea:block/andesite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=diorite": {
+      "model": "dotea:block/diorite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=basalt": {
+      "model": "dotea:block/basalt_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=calcite": {
+      "model": "dotea:block/calcite_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=dripstone": {
+      "model": "dotea:block/dripstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=netherrack": {
+      "model": "dotea:block/netherrack_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=blackstone": {
+      "model": "dotea:block/blackstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=end_stone": {
+      "model": "dotea:block/end_stone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=prismarine": {
+      "model": "dotea:block/prismarine_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=dark_prismarine": {
+      "model": "dotea:block/dark_prismarine_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=sandstone": {
+      "model": "dotea:block/sandstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=purpur": {
+      "model": "dotea:block/purpur_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=north,vertical_connection=above,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_bottom"
+    },
+    "facing=north,vertical_connection=under,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_top"
+    },
+    "facing=north,vertical_connection=both,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle"
+    },
+    "facing=north,vertical_connection=none,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle"
+    },
+    "facing=east,vertical_connection=above,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_bottom",
+      "y": 90
+    },
+    "facing=east,vertical_connection=under,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_top",
+      "y": 90
+    },
+    "facing=east,vertical_connection=both,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=east,vertical_connection=none,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle",
+      "y": 90
+    },
+    "facing=south,vertical_connection=above,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_bottom",
+      "y": 180
+    },
+    "facing=south,vertical_connection=under,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_top",
+      "y": 180
+    },
+    "facing=south,vertical_connection=both,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=south,vertical_connection=none,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle",
+      "y": 180
+    },
+    "facing=west,vertical_connection=above,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_bottom",
+      "y": 270
+    },
+    "facing=west,vertical_connection=under,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_top",
+      "y": 270
+    },
+    "facing=west,vertical_connection=both,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle",
+      "y": 270
+    },
+    "facing=west,vertical_connection=none,material=red_sandstone": {
+      "model": "dotea:block/red_sandstone_french_sided_column_middle",
+      "y": 270
     }
   }
 }

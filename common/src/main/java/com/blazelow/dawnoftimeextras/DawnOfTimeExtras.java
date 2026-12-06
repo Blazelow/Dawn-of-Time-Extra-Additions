@@ -495,7 +495,7 @@ public class DawnOfTimeExtras {
         }
         for (String kind : new String[]{"pre_columbian_meander_small_frieze", "pre_columbian_square_wave_small_frieze"}) {
             int rgb = DyeableBlocks.rgb(kind.contains("meander") ? DyeColor.RED : DyeColor.GREEN);
-            Item template = Registry.register(BuiltInRegistries.ITEM,
+            Item template = Registrar.register(BuiltInRegistries.ITEM,
                     new ResourceLocation(MOD_ID, kind + "_template"),
                     new DyeableTemplateItem(new Item.Properties()));
             CATEGORY_ITEMS.get(ExtraAdditionsCategory.PRE_COLOMBIAN).add(template);
@@ -583,11 +583,11 @@ public class DawnOfTimeExtras {
             WATER_TINTED.add(basinPiece);
             WATER_TINTED_ICONS.add(basinPiece);
         }
-        TRICKLE = Registry.register(BuiltInRegistries.BLOCK, new ResourceLocation(MOD_ID, "water_flowing_trickle"),
+        TRICKLE = Registrar.register(BuiltInRegistries.BLOCK, new ResourceLocation(MOD_ID, "water_flowing_trickle"),
                 new FlowingTrickleBlock(BlockBehaviour.Properties.of().noCollission().noOcclusion().replaceable()
                         .noLootTable().sound(SoundType.EMPTY)));
         WATER_TINTED.add(TRICKLE);
-        SEAT = Registry.register(BuiltInRegistries.ENTITY_TYPE, new ResourceLocation(MOD_ID, "seat"),
+        SEAT = Registrar.register(BuiltInRegistries.ENTITY_TYPE, new ResourceLocation(MOD_ID, "seat"),
                 net.minecraft.world.entity.EntityType.Builder.<SeatEntity>of(SeatEntity::new, net.minecraft.world.entity.MobCategory.MISC)
                         .sized(0.01F, 0.01F).noSave().noSummon().fireImmune().clientTrackingRange(8).updateInterval(20)
                         .build("seat"));
@@ -732,7 +732,7 @@ public class DawnOfTimeExtras {
             CATEGORY_BLOCKS.get(ExtraAdditionsCategory.JAPANESE).add(set.hangingSign);
         }
 
-        TAB_ICON = Registry.register(BuiltInRegistries.ITEM,
+        TAB_ICON = Registrar.register(BuiltInRegistries.ITEM,
                 new ResourceLocation(MOD_ID, "creative_tab_icon"), new Item(new Item.Properties()));
     }
 
@@ -752,7 +752,7 @@ public class DawnOfTimeExtras {
     public static CreativeModeTab EXTRA_ADDITIONS_TAB;
 
     private static Item registerItem(ExtraAdditionsCategory category, String name) {
-        Item item = Registry.register(BuiltInRegistries.ITEM,
+        Item item = Registrar.register(BuiltInRegistries.ITEM,
                 new ResourceLocation(MOD_ID, name), new Item(new Item.Properties()));
         CATEGORY_ITEMS.get(category).add(item);
         return item;
@@ -760,8 +760,8 @@ public class DawnOfTimeExtras {
 
     private static Block register(ExtraAdditionsCategory category, String name, Block block) {
         ResourceLocation id = new ResourceLocation(MOD_ID, name);
-        Registry.register(BuiltInRegistries.BLOCK, id, block);
-        Registry.register(BuiltInRegistries.ITEM, id, new BlockItem(block, new Item.Properties()));
+        Registrar.register(BuiltInRegistries.BLOCK, id, block);
+        Registrar.register(BuiltInRegistries.ITEM, id, new BlockItem(block, new Item.Properties()));
         CREATIVE_ORDER.add(block);
         CATEGORY_BLOCKS.get(category).add(block);
         for (String cutout : CUTOUT_NAMES) {

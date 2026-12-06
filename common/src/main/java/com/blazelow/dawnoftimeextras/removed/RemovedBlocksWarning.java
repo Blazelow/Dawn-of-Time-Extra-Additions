@@ -13,7 +13,9 @@ import java.util.function.Supplier;
 public final class RemovedBlocksWarning {
     private static final String FILE_NAME = "dotea-seen-version.txt";
     private static final String HIDDEN = "|hidden";
+    private static final int SETTLE_TICKS = 40;
     private static boolean checked;
+    private static int settled;
     private static Path file;
 
     private RemovedBlocksWarning() {
@@ -24,7 +26,11 @@ public final class RemovedBlocksWarning {
             return;
         }
         Minecraft minecraft = Minecraft.getInstance();
-        if (!(minecraft.screen instanceof TitleScreen title)) {
+        if (minecraft.getOverlay() != null || !(minecraft.screen instanceof TitleScreen title)) {
+            settled = 0;
+            return;
+        }
+        if (++settled < SETTLE_TICKS) {
             return;
         }
         checked = true;

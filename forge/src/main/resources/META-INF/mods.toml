@@ -13,9 +13,6 @@ credits = "${mod_credits}"
 description = '''${mod_description}'''
 logoFile = "icon.png"
 
-[[mixins]]
-config = "dotea.forge.mixins.json"
-
 [[dependencies.${mod_id}]]
 modId = "forge"
 mandatory = true

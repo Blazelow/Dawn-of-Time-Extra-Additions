@@ -1,5 +1,7 @@
 package com.blazelow.dawnoftimeextras.painted;
 
+import com.blazelow.dawnoftimeextras.Registrar;
+
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -44,7 +46,7 @@ public class PaintedStoneBlockEntity extends BlockEntity {
     }
 
     public static BlockEntityType<PaintedStoneBlockEntity> register(Block... blocks) {
-        type = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+        type = Registrar.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
                 new ResourceLocation(DecorationCatalog.MOD_ID, "pre_columbian_painted_stone"),
                 BlockEntityType.Builder.of(PaintedStoneBlockEntity::create, blocks).build(null));
         return type;

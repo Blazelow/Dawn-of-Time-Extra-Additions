@@ -27,21 +27,28 @@ import java.util.List;
 import java.util.Map;
 
 public class PaintedStoneBakedModel extends BakedModelWrapper<BakedModel> {
-    final Map<ResourceLocation, Decoration> decorations;
+    final java.util.function.Supplier<Map<ResourceLocation, Decoration>> decorationSource;
+    private Map<ResourceLocation, Decoration> decorationsCache;
     private final boolean shaped;
 
-    PaintedStoneBakedModel(BakedModel original, Map<ResourceLocation, Decoration> decorations) {
+    PaintedStoneBakedModel(BakedModel original, java.util.function.Supplier<Map<ResourceLocation, Decoration>> decorations) {
         this(original, decorations, false);
     }
 
-    PaintedStoneBakedModel(BakedModel original, Map<ResourceLocation, Decoration> decorations, boolean shaped) {
+    PaintedStoneBakedModel(BakedModel original, java.util.function.Supplier<Map<ResourceLocation, Decoration>> decorations, boolean shaped) {
         super(original);
-        this.decorations = decorations;
+        this.decorationSource = decorations;
         this.shaped = shaped;
     }
 
     public static void onModifyBakingResult(ModelEvent.ModifyBakingResult event) {
-        Map<ResourceLocation, Decoration> shared = PaintedQuads.bake(texture -> ModelKeys.sprite(texture));
+        Map<ResourceLocation, Decoration>[] cache = new Map[1];
+        java.util.function.Supplier<Map<ResourceLocation, Decoration>> shared = () -> {
+            if (cache[0] == null) {
+                cache[0] = PaintedQuads.bake(texture -> ModelKeys.sprite(texture));
+            }
+            return cache[0];
+        };
         for (String id : PaintedQuads.SHAPED_BLOCK_IDS) {
             Block block = BuiltInRegistries.BLOCK.get(new ResourceLocation(DecorationCatalog.MOD_ID, id));
             for (BlockState state : block.getStateDefinition().getPossibleStates()) {
@@ -64,6 +71,13 @@ public class PaintedStoneBakedModel extends BakedModelWrapper<BakedModel> {
         }
     }
 
+    final Map<ResourceLocation, Decoration> decorations() {
+        if (decorationsCache == null) {
+            decorationsCache = decorationSource.get();
+        }
+        return decorationsCache;
+    }
+
     @Override
     public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource random, ModelData data, RenderType renderType) {
         List<BakedQuad> base = originalModel.getQuads(state, side, random);
@@ -75,10 +89,10 @@ public class PaintedStoneBakedModel extends BakedModelWrapper<BakedModel> {
             return base;
         }
         if (shaped) {
-            return PaintedQuads.shaped(decorations, base, faces);
+            return PaintedQuads.shaped(decorations(), base, faces);
         }
         ResourceLocation template = faces.get(side);
-        Decoration decoration = template == null ? null : decorations.get(template);
+        Decoration decoration = template == null ? null : decorations().get(template);
         if (decoration == null) {
             return base;
         }

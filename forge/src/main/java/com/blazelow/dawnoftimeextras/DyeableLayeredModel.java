@@ -25,17 +25,21 @@ import java.util.Map;
 
 public class DyeableLayeredModel extends BakedModelWrapper<BakedModel> {
     private final ResourceLocation source;
-    private final TextureAtlasSprite fabric;
-    private final TextureAtlasSprite frame;
-    private final TextureAtlasSprite gold;
+    private TextureAtlasSprite fabric;
+    private TextureAtlasSprite frame;
+    private TextureAtlasSprite gold;
 
-    DyeableLayeredModel(BakedModel original, ResourceLocation source, TextureAtlasSprite fabric, TextureAtlasSprite frame,
-                        TextureAtlasSprite gold) {
+    DyeableLayeredModel(BakedModel original, ResourceLocation source) {
         super(original);
         this.source = source;
-        this.fabric = fabric;
-        this.frame = frame;
-        this.gold = gold;
+    }
+
+    private void sprites() {
+        if (fabric == null) {
+            fabric = ModelKeys.sprite(source.withSuffix("_fabric"));
+            frame = ModelKeys.sprite(source.withSuffix("_frame"));
+            gold = DyeableQuads.optional(ModelKeys.sprite(source.withSuffix("_gold")));
+        }
     }
 
     public static void onModifyBakingResult(ModelEvent.ModifyBakingResult event) {
@@ -49,20 +53,19 @@ public class DyeableLayeredModel extends BakedModelWrapper<BakedModel> {
                 continue;
             }
             ResourceLocation base = new ResourceLocation(DawnOfTimeExtras.MOD_ID, "block/" + texture);
-            TextureAtlasSprite fabric = ModelKeys.sprite(base.withSuffix("_fabric"));
-            TextureAtlasSprite frame = ModelKeys.sprite(base.withSuffix("_frame"));
-            TextureAtlasSprite gold = DyeableQuads.optional(ModelKeys.sprite(base.withSuffix("_gold")));
-            event.getModels().put(key, new DyeableLayeredModel(entry.getValue(), base, fabric, frame, gold));
+            event.getModels().put(key, new DyeableLayeredModel(entry.getValue(), base));
         }
     }
 
     @Override
     public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource random) {
+        sprites();
         return DyeableQuads.layer(originalModel.getQuads(state, side, random), source, fabric, frame, gold);
     }
 
     @Override
     public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource random, ModelData data, RenderType renderType) {
+        sprites();
         return DyeableQuads.layer(originalModel.getQuads(state, side, random, data, renderType), source, fabric, frame, gold);
     }
 

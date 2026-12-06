@@ -1,5 +1,7 @@
 package com.blazelow.dawnoftimeextras.painted;
 
+import com.blazelow.dawnoftimeextras.Registrar;
+
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
@@ -23,7 +25,7 @@ public class DyedBlockEntity extends BlockEntity {
     }
 
     public static BlockEntityType<DyedBlockEntity> register(Block... blocks) {
-        type = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+        type = Registrar.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
                 new ResourceLocation(DecorationCatalog.MOD_ID, "dyed"),
                 BlockEntityType.Builder.of(DyedBlockEntity::new, blocks).build(null));
         return type;

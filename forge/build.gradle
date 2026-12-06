@@ -75,3 +75,9 @@ processResources {
         expand props
     }
 }
+
+jar {
+    manifest {
+        attributes 'MixinConfigs': 'dotea.forge.mixins.json'
+    }
+}

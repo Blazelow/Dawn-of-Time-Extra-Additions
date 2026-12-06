@@ -36,6 +36,7 @@ public class RemovedBlocksScreen extends Screen {
 
     @Override
     public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
+        renderBackground(graphics);
         super.render(graphics, mouseX, mouseY, partialTick);
         int top = Math.max(20, height / 2 - 60);
         graphics.drawCenteredString(font, title, width / 2, top, 0xFFFFFF);

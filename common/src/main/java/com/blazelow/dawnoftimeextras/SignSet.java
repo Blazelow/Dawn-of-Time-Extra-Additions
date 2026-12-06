@@ -157,13 +157,13 @@ public final class SignSet {
         register(name + "_wall_sign", wallSign);
         register(name + "_hanging_sign", hangingSign);
         register(name + "_wall_hanging_sign", wallHangingSign);
-        Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id(name + "_sign"), signEntity);
-        Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id(name + "_hanging_sign"), hangingSignEntity);
+        Registrar.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id(name + "_sign"), signEntity);
+        Registrar.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id(name + "_hanging_sign"), hangingSignEntity);
 
         if (primary) {
-            signItem = Registry.register(BuiltInRegistries.ITEM, id(name + "_sign"),
+            signItem = Registrar.register(BuiltInRegistries.ITEM, id(name + "_sign"),
                     new SignItem(new Item.Properties().stacksTo(16), sign, wallSign));
-            hangingSignItem = Registry.register(BuiltInRegistries.ITEM, id(name + "_hanging_sign"),
+            hangingSignItem = Registrar.register(BuiltInRegistries.ITEM, id(name + "_hanging_sign"),
                     new HangingSignItem(hangingSign, wallHangingSign, new Item.Properties().stacksTo(16)));
         }
         if (wood != null) {
@@ -247,7 +247,7 @@ public final class SignSet {
     }
 
     private static void register(String name, Block block) {
-        Registry.register(BuiltInRegistries.BLOCK, id(name), block);
+        Registrar.register(BuiltInRegistries.BLOCK, id(name), block);
     }
 
     private static ResourceLocation id(String name) {

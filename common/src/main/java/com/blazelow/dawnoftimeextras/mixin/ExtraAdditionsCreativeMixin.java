@@ -169,7 +169,7 @@ public abstract class ExtraAdditionsCreativeMixin
     }
 
     @Inject(method = "mouseScrolled", at = @At("HEAD"), cancellable = true)
-    private void dawnoftimeextras$mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY,
+    private void dawnoftimeextras$mouseScrolled(double mouseX, double mouseY, double scrollY,
                                                  CallbackInfoReturnable<Boolean> cir) {
         if (!this.dawnoftimeextras$tabSelected) {
             return;
