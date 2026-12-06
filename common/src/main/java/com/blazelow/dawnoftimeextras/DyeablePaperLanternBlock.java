@@ -20,7 +20,8 @@ public class DyeablePaperLanternBlock extends PaperLanternBlock {
 
     public DyeablePaperLanternBlock(BlockBehaviour.Properties properties) {
         super(properties);
-        this.registerDefaultState(this.defaultBlockState().setValue(DyeableBlocks.COLOUR, DyeColor.WHITE));
+        this.registerDefaultState(this.defaultBlockState().setValue(DyeableBlocks.COLOUR, DyeColor.WHITE)
+                .setValue(DyeableBlocks.PAINTED_WHITE, false));
     }
 
     @Override
@@ -39,6 +40,6 @@ public class DyeablePaperLanternBlock extends PaperLanternBlock {
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
-        builder.add(DyeableBlocks.COLOUR);
+        builder.add(DyeableBlocks.COLOUR, DyeableBlocks.PAINTED_WHITE);
     }
 }

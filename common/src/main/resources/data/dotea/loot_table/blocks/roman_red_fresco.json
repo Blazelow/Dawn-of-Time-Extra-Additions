@@ -12,7 +12,7 @@
               "function": "minecraft:copy_state",
               "block": "dotea:roman_red_fresco",
               "properties": [
-                "colour"
+                "colour", "painted_white"
               ]
             }
           ]

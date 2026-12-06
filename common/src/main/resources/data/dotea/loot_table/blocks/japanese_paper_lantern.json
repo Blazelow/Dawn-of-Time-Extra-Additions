@@ -13,7 +13,7 @@
               "function": "minecraft:copy_state",
               "block": "dotea:japanese_paper_lantern",
               "properties": [
-                "colour"
+                "colour", "painted_white"
               ]
             }
           ]

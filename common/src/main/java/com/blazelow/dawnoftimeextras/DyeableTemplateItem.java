@@ -17,6 +17,6 @@ public class DyeableTemplateItem extends Item {
     public Component getName(ItemStack stack) {
         DyeColor colour = DecorationCatalog.nearest(
                 stack.getOrDefault(DataComponents.DYED_COLOR, new DyedItemColor(0xFFFFFF, false)).rgb());
-        return Component.translatable("color.minecraft." + colour.getName()).append(" ").append(super.getName(stack));
+        return Component.translatable(getDescriptionId(stack), Component.translatable("color.minecraft." + colour.getName()));
     }
 }

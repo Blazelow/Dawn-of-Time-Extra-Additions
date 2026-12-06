@@ -12,7 +12,7 @@
               "function": "minecraft:copy_state",
               "block": "dotea:roman_big_flower_pot",
               "properties": [
-                "colour"
+                "colour", "painted_white"
               ]
             }
           ]

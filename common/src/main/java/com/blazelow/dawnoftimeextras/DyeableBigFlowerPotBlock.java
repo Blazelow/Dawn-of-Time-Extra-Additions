@@ -18,13 +18,14 @@ import org.dawnoftime.dawnoftime.block.templates.WaterloggedBlock;
 public class DyeableBigFlowerPotBlock extends WaterloggedBlock {
     public DyeableBigFlowerPotBlock(BlockBehaviour.Properties properties, VoxelShape[] shapes) {
         super(properties, shapes);
-        this.registerDefaultState(this.defaultBlockState().setValue(DyeableBlocks.COLOUR, DyeColor.WHITE));
+        this.registerDefaultState(this.defaultBlockState().setValue(DyeableBlocks.COLOUR, DyeColor.WHITE)
+                .setValue(DyeableBlocks.PAINTED_WHITE, false));
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
-        builder.add(DyeableBlocks.COLOUR);
+        builder.add(DyeableBlocks.COLOUR, DyeableBlocks.PAINTED_WHITE);
     }
 
     @Override

@@ -90,7 +90,9 @@ public final class ClientContent {
             java.util.Collection<net.minecraft.world.level.block.state.properties.Property<?>> props =
                     swapItem.getBlock().getStateDefinition().getProperties();
             String swapKey = props.contains(WoodCouchBlock.WOOD) ? "tooltip.dotea.swap_wood"
-                    : props.contains(StoneFancyFenceBlock.MATERIAL) ? "tooltip.dotea.swap_stone" : null;
+                    : props.contains(StoneFancyFenceBlock.MATERIAL) ? "tooltip.dotea.swap_stone"
+                    : props.contains(com.blazelow.dawnoftimeextras.MetalSwap.METAL) ? (swapItem.getBlock() instanceof com.blazelow.dawnoftimeextras.MetalPortcullisBlock
+                            ? "tooltip.dotea.swap_metal_portcullis" : "tooltip.dotea.swap_metal") : null;
             for (com.blazelow.dawnoftimeextras.SignSet set : com.blazelow.dawnoftimeextras.SignSet.ALL) {
                 if (set.isPrimary() && (swapItem.getBlock() == set.sign || swapItem.getBlock() == set.hangingSign)) {
                     swapKey = "tooltip.dotea.swap_wood";
