@@ -1,0 +1,8 @@
+{
+  "parent": "dotea:block/general/small_plate_outer",
+  "textures": {
+    "side": "dotea:block/tuff_bricks_masonry",
+    "top": "dotea:block/tuff_bricks_masonry",
+    "frieze": "dotea:block/tuff_bricks_masonry"
+  }
+}

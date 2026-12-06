@@ -1,0 +1,6 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "dotea:block/red_sandstone_bricks_masonry"
+  }
+}

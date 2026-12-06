@@ -13,10 +13,13 @@ credits = "${mod_credits}"
 description = '''${mod_description}'''
 logoFile = "icon.png"
 
+[[mixins]]
+config = "dotea.forge.mixins.json"
+
 [[dependencies.${mod_id}]]
 modId = "forge"
 mandatory = true
-versionRange = "[47.2.20,)"
+versionRange = "[47,)"
 ordering = "NONE"
 side = "BOTH"
 
@@ -33,17 +36,3 @@ mandatory = true
 versionRange = "[1.5.53,)"
 ordering = "AFTER"
 side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "dotbv"
-mandatory = true
-versionRange = "[0.1.1,)"
-ordering = "AFTER"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "fusion"
-mandatory = false
-versionRange = "[1.0.0,)"
-ordering = "AFTER"
-side = "CLIENT"

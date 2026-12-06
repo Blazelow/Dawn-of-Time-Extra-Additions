@@ -1,0 +1,77 @@
+{
+  "parent": "dawnoftimebuilder:item/waxed_oak_baluster",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/oak_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/spruce_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/birch_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/jungle_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/acacia_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/dark_oak_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/mangrove_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/cherry_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/bamboo_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/crimson_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/warped_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dawnoftimebuilder:item/waxed_oak_baluster"
+    }
+  ]
+}

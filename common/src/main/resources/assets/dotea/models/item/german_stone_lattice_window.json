@@ -1,0 +1,119 @@
+{
+  "parent": "dawnoftimebuilder:item/lattice_stone_bricks_window",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/lattice_quartz_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dawnoftimebuilder:item/lattice_stone_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/lattice_deepslate_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/lattice_tuff_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/lattice_granite_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/lattice_andesite_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/lattice_diorite_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/lattice_basalt_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/lattice_calcite_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/lattice_dripstone_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/lattice_netherrack_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "dotea:item/lattice_blackstone_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "dotea:item/lattice_end_stone_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "dotea:item/lattice_prismarine_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "dotea:item/lattice_dark_prismarine_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "dotea:item/lattice_sandstone_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "dotea:item/lattice_purpur_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "dotea:item/lattice_red_sandstone_bricks_window"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "dotea:item/lattice_quartz_bricks_window"
+    }
+  ]
+}

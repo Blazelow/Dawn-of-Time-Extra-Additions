@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "metal=iron,facing=down": {
+      "model": "dawnoftimebuilder:block/general/iron_fancy_lantern_up"
+    },
+    "metal=iron,facing=up": {
+      "model": "dawnoftimebuilder:block/general/iron_fancy_lantern_down"
+    },
+    "metal=iron,facing=west": {
+      "model": "dawnoftimebuilder:block/general/iron_fancy_lantern_side",
+      "y": 90
+    },
+    "metal=iron,facing=north": {
+      "model": "dawnoftimebuilder:block/general/iron_fancy_lantern_side",
+      "y": 180
+    },
+    "metal=iron,facing=south": {
+      "model": "dawnoftimebuilder:block/general/iron_fancy_lantern_side"
+    },
+    "metal=iron,facing=east": {
+      "model": "dawnoftimebuilder:block/general/iron_fancy_lantern_side",
+      "y": 270
+    },
+    "metal=gold,facing=down": {
+      "model": "dotea:block/gold_fancy_lantern_up"
+    },
+    "metal=gold,facing=up": {
+      "model": "dotea:block/gold_fancy_lantern_down"
+    },
+    "metal=gold,facing=west": {
+      "model": "dotea:block/gold_fancy_lantern_side",
+      "y": 90
+    },
+    "metal=gold,facing=north": {
+      "model": "dotea:block/gold_fancy_lantern_side",
+      "y": 180
+    },
+    "metal=gold,facing=south": {
+      "model": "dotea:block/gold_fancy_lantern_side"
+    },
+    "metal=gold,facing=east": {
+      "model": "dotea:block/gold_fancy_lantern_side",
+      "y": 270
+    },
+    "metal=diamond,facing=down": {
+      "model": "dotea:block/diamond_fancy_lantern_up"
+    },
+    "metal=diamond,facing=up": {
+      "model": "dotea:block/diamond_fancy_lantern_down"
+    },
+    "metal=diamond,facing=west": {
+      "model": "dotea:block/diamond_fancy_lantern_side",
+      "y": 90
+    },
+    "metal=diamond,facing=north": {
+      "model": "dotea:block/diamond_fancy_lantern_side",
+      "y": 180
+    },
+    "metal=diamond,facing=south": {
+      "model": "dotea:block/diamond_fancy_lantern_side"
+    },
+    "metal=diamond,facing=east": {
+      "model": "dotea:block/diamond_fancy_lantern_side",
+      "y": 270
+    }
+  }
+}

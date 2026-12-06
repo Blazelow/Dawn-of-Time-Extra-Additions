@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:serpent_sculpted_column"
+    }
+  ],
+  "result": {
+    "item": "dotea:pre_columbian_serpent_sculpted_column"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:white_cushion"
+    }
+  ],
+  "result": {
+    "item": "dotea:japanese_cushion"
+  }
+}

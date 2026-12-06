@@ -1,0 +1,8 @@
+{
+  "parent": "dotea:block/general/plate",
+  "textures": {
+    "side": "dotea:block/netherrack_bricks_masonry",
+    "top": "dotea:block/netherrack_bricks_masonry",
+    "frieze": "dotea:block/netherrack_bricks_masonry"
+  }
+}

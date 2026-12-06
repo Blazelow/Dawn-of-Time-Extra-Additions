@@ -1,0 +1,7 @@
+{
+	"parent": "dawnoftimebuilder:block/general/small_plate",
+	"textures": {
+		"side": "dotea:block/mangrove_boards",
+		"frieze": "dotea:block/mangrove_boards"
+	}
+}

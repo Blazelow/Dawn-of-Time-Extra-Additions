@@ -8,13 +8,17 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.StairsShape;
+import net.minecraft.world.level.material.FluidState;
+import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -24,12 +28,16 @@ import java.util.function.Predicate;
 public abstract class CorneringBlock extends Block {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final EnumProperty<StairsShape> SHAPE = BlockStateProperties.STAIRS_SHAPE;
+    public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
     protected CorneringBlock(BlockBehaviour.Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any()
                 .setValue(FACING, Direction.NORTH)
                 .setValue(SHAPE, StairsShape.STRAIGHT));
+        if (this instanceof SimpleWaterloggedBlock) {
+            this.registerDefaultState(this.defaultBlockState().setValue(WATERLOGGED, false));
+        }
     }
 
     protected abstract VoxelShape sideShape(BlockState state, Direction side);
@@ -39,6 +47,15 @@ public abstract class CorneringBlock extends Block {
     @Override
     public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(FACING, SHAPE);
+        if (this instanceof SimpleWaterloggedBlock) {
+            builder.add(WATERLOGGED);
+        }
+    }
+
+    @Override
+    public FluidState getFluidState(BlockState state) {
+        return state.hasProperty(WATERLOGGED) && state.getValue(WATERLOGGED)
+                ? Fluids.WATER.getSource(false) : super.getFluidState(state);
     }
 
     @Override
@@ -60,6 +77,9 @@ public abstract class CorneringBlock extends Block {
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
         BlockState state = this.defaultBlockState().setValue(FACING, facingFor(context));
+        if (state.hasProperty(WATERLOGGED)) {
+            state = state.setValue(WATERLOGGED, context.getLevel().getFluidState(context.getClickedPos()).getType() == Fluids.WATER);
+        }
         return state.setValue(SHAPE,
                 StairShapes.of(state, context.getLevel(), context.getClickedPos(), FACING, kin()));
     }
@@ -67,6 +87,9 @@ public abstract class CorneringBlock extends Block {
     @Override
     public BlockState updateShape(BlockState state, Direction direction, BlockState neighbourState,
                                   LevelAccessor level, BlockPos pos, BlockPos neighbourPos) {
+        if (state.hasProperty(WATERLOGGED) && state.getValue(WATERLOGGED)) {
+            level.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
+        }
         if (direction.getAxis().isHorizontal()) {
             return state.setValue(SHAPE, StairShapes.of(state, level, pos, FACING, kin()));
         }

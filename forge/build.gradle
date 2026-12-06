@@ -6,26 +6,21 @@ base {
     archivesName = "dawn-of-time-extra-additions-forge-${minecraft_version}"
 }
 
-java {
-    toolchain.languageVersion = JavaLanguageVersion.of(17)
-}
-
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = 17
+    options.release = Integer.parseInt(java_version)
 }
 
 repositories {
     mavenCentral()
     maven { url = 'https://maven.minecraftforge.net/' }
-    maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
     exclusiveContent {
         forRepository { maven { url = 'https://api.modrinth.com/maven' } }
         filter { includeGroup 'maven.modrinth' }
     }
+    flatDir { dirs '../libs' }
 }
 
-// The shared code and resources live in ../common and are compiled straight into this jar.
 sourceSets {
     main {
         java.srcDir '../common/src/main/java'
@@ -51,21 +46,15 @@ legacyForge {
 }
 
 mixin {
-    add sourceSets.main, 'dawnoftimeextras.refmap.json'
-    config 'dawnoftimeextras.mixins.json'
+    add sourceSets.main, "dotea.refmap.json"
+    config "dotea.forge.mixins.json"
 }
 
 dependencies {
-    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
-
-    // Dawn Of Time, to compile against; a hard dependency at runtime, never bundled.
-    modCompileOnly "maven.modrinth:dawn-of-time:${dot_forge_version}"
-}
-
-jar {
-    manifest.attributes([
-            "MixinConfigs": "dawnoftimeextras.mixins.json"
-    ])
+    annotationProcessor "org.spongepowered:mixin:0.8.5:processor"
+    modCompileOnly name: 'dawnoftime-forge-1.20.1-1.5.53'
+    modCompileOnly "maven.modrinth:jade:xJQHCmWJ"
+    modCompileOnly "maven.modrinth:jei:ujE6Mlsq"
 }
 
 processResources {
@@ -77,6 +66,7 @@ processResources {
             mod_license      : mod_license,
             mod_credits      : mod_credits,
             mod_description  : mod_description,
+            repo_url         : repo_url,
             minecraft_version: minecraft_version,
             forge_version    : forge_version
     ]

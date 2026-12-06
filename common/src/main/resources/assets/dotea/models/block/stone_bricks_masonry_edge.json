@@ -1,0 +1,7 @@
+{
+	"parent": "dotea:block/general/small_plate",
+	"textures": {
+		"side": "dotea:block/stone_bricks_masonry",
+		"frieze": "dotea:block/stone_bricks_masonry"
+	}
+}

@@ -1,0 +1,870 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_faucet_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "activated": "true"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_faucet"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "activated": "true",
+        "water_end": "straight|splash"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "activated": "true",
+        "water_end": "fade"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail_fade"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_faucet_north",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "activated": "true"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_faucet",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "activated": "true",
+        "water_end": "straight|splash"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "activated": "true",
+        "water_end": "fade"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail_fade",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_faucet_north",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "activated": "true"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_faucet",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "activated": "true",
+        "water_end": "straight|splash"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "activated": "true",
+        "water_end": "fade"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail_fade",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_faucet_north",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "activated": "true"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_faucet",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "activated": "true",
+        "water_end": "straight|splash"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "activated": "true",
+        "water_end": "fade"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_trickle_north_tail_fade",
+        "y": 270
+      }
+    }
+  ]
+}

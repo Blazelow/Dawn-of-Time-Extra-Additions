@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:marble_sided_column"
+    }
+  ],
+  "result": {
+    "item": "dotea:roman_sided_column"
+  }
+}

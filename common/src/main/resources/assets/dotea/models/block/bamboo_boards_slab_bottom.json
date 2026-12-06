@@ -1,0 +1,8 @@
+{
+    "parent": "block/slab",
+    "textures": {
+        "bottom": "dotea:block/bamboo_boards",
+        "top": "dotea:block/bamboo_boards",
+        "side": "dotea:block/bamboo_boards"
+    }
+}

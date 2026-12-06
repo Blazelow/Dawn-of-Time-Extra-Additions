@@ -1,0 +1,1348 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "oak"
+      },
+      "apply": {
+        "model": "dotea:block/oak_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "spruce"
+      },
+      "apply": {
+        "model": "dotea:block/spruce_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "birch"
+      },
+      "apply": {
+        "model": "dotea:block/birch_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "jungle"
+      },
+      "apply": {
+        "model": "dotea:block/jungle_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "acacia"
+      },
+      "apply": {
+        "model": "dotea:block/acacia_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "dark_oak"
+      },
+      "apply": {
+        "model": "dotea:block/dark_oak_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "mangrove"
+      },
+      "apply": {
+        "model": "dotea:block/mangrove_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "cherry"
+      },
+      "apply": {
+        "model": "dotea:block/cherry_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "bamboo"
+      },
+      "apply": {
+        "model": "dotea:block/bamboo_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "crimson"
+      },
+      "apply": {
+        "model": "dotea:block/crimson_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "warped"
+      },
+      "apply": {
+        "model": "dotea:block/warped_fancy_railing_hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "false",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "false",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_side"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "false",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "false",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "false",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "hanging": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_lone"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "hanging": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_hanging"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "hanging": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "hanging": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "hanging": "true",
+        "wood": "charred_spruce"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/japanese/charred_spruce_fancy_railing_hanging",
+        "y": 270
+      }
+    }
+  ]
+}

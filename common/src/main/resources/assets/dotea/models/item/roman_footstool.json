@@ -1,0 +1,77 @@
+{
+  "parent": "dawnoftimebuilder:item/birch_footstool",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/oak_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/spruce_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dawnoftimebuilder:item/birch_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/jungle_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/acacia_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/dark_oak_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/mangrove_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/cherry_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/bamboo_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/crimson_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/warped_footstool"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dotea:item/charred_spruce_footstool"
+    }
+  ]
+}

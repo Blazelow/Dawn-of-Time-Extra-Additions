@@ -1,0 +1,229 @@
+{
+  "variants": {
+    "metal=iron,facing=east,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster"
+    },
+    "metal=iron,facing=north,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer"
+    },
+    "metal=iron,facing=north,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer",
+      "y": 180
+    },
+    "metal=iron,facing=west,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer"
+    },
+    "metal=iron,facing=south,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer",
+      "y": 270
+    },
+    "metal=iron,facing=north,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_outer",
+      "y": 90
+    },
+    "metal=iron,facing=east,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner"
+    },
+    "metal=iron,facing=north,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner",
+      "y": 180
+    },
+    "metal=iron,facing=west,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner"
+    },
+    "metal=iron,facing=south,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner",
+      "y": 270
+    },
+    "metal=iron,facing=north,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_baluster_inner",
+      "y": 90
+    },
+    "metal=gold,facing=east,shape=straight": {
+      "model": "dotea:block/gold_wrought_iron_baluster",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=straight": {
+      "model": "dotea:block/gold_wrought_iron_baluster",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=straight": {
+      "model": "dotea:block/gold_wrought_iron_baluster"
+    },
+    "metal=gold,facing=north,shape=straight": {
+      "model": "dotea:block/gold_wrought_iron_baluster",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=outer_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=outer_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=outer_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer"
+    },
+    "metal=gold,facing=north,shape=outer_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=outer_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer",
+      "y": 180
+    },
+    "metal=gold,facing=west,shape=outer_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer"
+    },
+    "metal=gold,facing=south,shape=outer_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer",
+      "y": 270
+    },
+    "metal=gold,facing=north,shape=outer_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_outer",
+      "y": 90
+    },
+    "metal=gold,facing=east,shape=inner_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=inner_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=inner_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner"
+    },
+    "metal=gold,facing=north,shape=inner_right": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=inner_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner",
+      "y": 180
+    },
+    "metal=gold,facing=west,shape=inner_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner"
+    },
+    "metal=gold,facing=south,shape=inner_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner",
+      "y": 270
+    },
+    "metal=gold,facing=north,shape=inner_left": {
+      "model": "dotea:block/gold_wrought_iron_baluster_inner",
+      "y": 90
+    },
+    "metal=diamond,facing=east,shape=straight": {
+      "model": "dotea:block/diamond_wrought_iron_baluster",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=straight": {
+      "model": "dotea:block/diamond_wrought_iron_baluster",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=straight": {
+      "model": "dotea:block/diamond_wrought_iron_baluster"
+    },
+    "metal=diamond,facing=north,shape=straight": {
+      "model": "dotea:block/diamond_wrought_iron_baluster",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=outer_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=outer_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=outer_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer"
+    },
+    "metal=diamond,facing=north,shape=outer_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=outer_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer",
+      "y": 180
+    },
+    "metal=diamond,facing=west,shape=outer_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer"
+    },
+    "metal=diamond,facing=south,shape=outer_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer",
+      "y": 270
+    },
+    "metal=diamond,facing=north,shape=outer_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_outer",
+      "y": 90
+    },
+    "metal=diamond,facing=east,shape=inner_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=inner_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=inner_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner"
+    },
+    "metal=diamond,facing=north,shape=inner_right": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=inner_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner",
+      "y": 180
+    },
+    "metal=diamond,facing=west,shape=inner_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner"
+    },
+    "metal=diamond,facing=south,shape=inner_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner",
+      "y": 270
+    },
+    "metal=diamond,facing=north,shape=inner_left": {
+      "model": "dotea:block/diamond_wrought_iron_baluster_inner",
+      "y": 90
+    }
+  }
+}

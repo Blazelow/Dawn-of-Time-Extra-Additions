@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "iii",
+    "idi",
+    "  i"
+  ],
+  "key": {
+    "i": {
+      "item": "dawnoftimebuilder:white_painted_stone"
+    },
+    "d": {
+      "item": "minecraft:orange_dye"
+    }
+  },
+  "result": {
+    "item": "dotea:pre_columbian_orange_wave_template",
+    "count": 6
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "variants": {
+    "facing=south,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/spruce_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=east,shape=straight,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence",
+      "y": 270
+    },
+    "facing=west,shape=straight,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence",
+      "y": 90
+    },
+    "facing=south,shape=straight,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence"
+    },
+    "facing=north,shape=straight,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=west,shape=outer_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=south,shape=outer_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer"
+    },
+    "facing=north,shape=outer_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=west,shape=outer_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer"
+    },
+    "facing=south,shape=outer_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=north,shape=outer_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=east,shape=inner_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=west,shape=inner_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=south,shape=inner_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner"
+    },
+    "facing=north,shape=inner_right,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=west,shape=inner_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner"
+    },
+    "facing=south,shape=inner_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=north,shape=inner_left,wood=birch": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=south,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence"
+    },
+    "facing=south,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=south,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner"
+    },
+    "facing=south,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=south,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer"
+    },
+    "facing=west,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence",
+      "y": 90
+    },
+    "facing=west,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner"
+    },
+    "facing=west,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=west,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer"
+    },
+    "facing=west,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence",
+      "y": 180
+    },
+    "facing=north,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=north,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=north,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=north,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence",
+      "y": 270
+    },
+    "facing=east,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=east,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=east,shape=straight,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence",
+      "y": 270
+    },
+    "facing=west,shape=straight,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence",
+      "y": 90
+    },
+    "facing=south,shape=straight,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence"
+    },
+    "facing=north,shape=straight,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence",
+      "y": 180
+    },
+    "facing=east,shape=outer_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=west,shape=outer_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=south,shape=outer_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer"
+    },
+    "facing=north,shape=outer_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=east,shape=outer_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 180
+    },
+    "facing=west,shape=outer_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer"
+    },
+    "facing=south,shape=outer_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 270
+    },
+    "facing=north,shape=outer_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_outer",
+      "y": 90
+    },
+    "facing=east,shape=inner_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=west,shape=inner_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 90
+    },
+    "facing=south,shape=inner_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner"
+    },
+    "facing=north,shape=inner_right,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=east,shape=inner_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 180
+    },
+    "facing=west,shape=inner_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner"
+    },
+    "facing=south,shape=inner_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 270
+    },
+    "facing=north,shape=inner_left,wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/roman/birch_fancy_fence_inner",
+      "y": 90
+    }
+  }
+}

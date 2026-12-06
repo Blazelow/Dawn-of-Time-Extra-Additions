@@ -1,0 +1,11 @@
+{
+    "variants": {
+        "": [
+            { "model": "dotea:block/plastered_stone_1" },
+			{ "model": "dotea:block/plastered_stone_2" },
+			{ "model": "dotea:block/plastered_stone_3" },
+			{ "model": "dotea:block/plastered_stone_4" },
+			{ "model": "dotea:block/plastered_stone_5" }
+        ]
+    }
+}

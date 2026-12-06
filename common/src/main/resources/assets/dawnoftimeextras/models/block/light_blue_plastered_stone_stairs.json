@@ -1,8 +1,0 @@
-{
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/light_blue_plastered_stone",
-        "top": "dawnoftimeextras:block/light_blue_plastered_stone",
-        "side": "dawnoftimeextras:block/light_blue_plastered_stone"
-    }
-}

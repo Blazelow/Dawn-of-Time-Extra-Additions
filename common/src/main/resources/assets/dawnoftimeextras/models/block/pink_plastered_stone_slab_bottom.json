@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/pink_plastered_stone",
-        "top": "dawnoftimeextras:block/pink_plastered_stone",
-        "side": "dawnoftimeextras:block/pink_plastered_stone_slab"
-    }
-}

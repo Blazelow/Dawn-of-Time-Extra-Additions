@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "dawnoftimeextras:block/diorite_bricks_masonry",
-    "top": "dawnoftimeextras:block/diorite_bricks_masonry",
-    "side": "dawnoftimeextras:block/diorite_bricks_masonry"
-  }
-}

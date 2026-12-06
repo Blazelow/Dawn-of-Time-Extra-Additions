@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "dotea:block/prismarine_bricks_masonry",
+    "top": "dotea:block/prismarine_bricks_masonry",
+    "side": "dotea:block/prismarine_bricks_masonry"
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "parent": "block/stairs",
+    "textures": {
+        "bottom": "dotea:block/acacia_boards",
+        "top": "dotea:block/acacia_boards",
+        "side": "dotea:block/acacia_boards"
+    }
+}

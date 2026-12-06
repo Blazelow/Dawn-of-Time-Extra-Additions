@@ -1,8 +1,0 @@
-{
-    "parent": "block/outer_stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/jungle_boards",
-        "top": "dawnoftimeextras:block/jungle_boards",
-        "side": "dawnoftimeextras:block/jungle_boards"
-    }
-}

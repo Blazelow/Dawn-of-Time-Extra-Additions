@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:pre_columbian_plastered_stone_window",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:pre_columbian_plastered_stone_window",
+              "properties": [
+                "colour", "painted_white",
+                "material"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

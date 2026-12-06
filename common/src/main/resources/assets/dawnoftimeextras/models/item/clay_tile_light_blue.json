@@ -1,6 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "dawnoftimeextras:item/clay_tile_light_blue"
-  }
-}

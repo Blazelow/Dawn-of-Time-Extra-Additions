@@ -1,0 +1,130 @@
+{
+  "variants": {
+    "material=plastered,axis=x": {
+      "model": "dawnoftimebuilder:block/precolumbian/plastered_stone_window"
+    },
+    "material=plastered,axis=z": {
+      "model": "dawnoftimebuilder:block/precolumbian/plastered_stone_window",
+      "y": 90
+    },
+    "material=quartz,axis=x": {
+      "model": "dotea:block/quartz_plastered_window"
+    },
+    "material=quartz,axis=z": {
+      "model": "dotea:block/quartz_plastered_window",
+      "y": 90
+    },
+    "material=deepslate,axis=x": {
+      "model": "dotea:block/deepslate_plastered_window"
+    },
+    "material=deepslate,axis=z": {
+      "model": "dotea:block/deepslate_plastered_window",
+      "y": 90
+    },
+    "material=tuff,axis=x": {
+      "model": "dotea:block/tuff_plastered_window"
+    },
+    "material=tuff,axis=z": {
+      "model": "dotea:block/tuff_plastered_window",
+      "y": 90
+    },
+    "material=granite,axis=x": {
+      "model": "dotea:block/granite_plastered_window"
+    },
+    "material=granite,axis=z": {
+      "model": "dotea:block/granite_plastered_window",
+      "y": 90
+    },
+    "material=andesite,axis=x": {
+      "model": "dotea:block/andesite_plastered_window"
+    },
+    "material=andesite,axis=z": {
+      "model": "dotea:block/andesite_plastered_window",
+      "y": 90
+    },
+    "material=diorite,axis=x": {
+      "model": "dotea:block/diorite_plastered_window"
+    },
+    "material=diorite,axis=z": {
+      "model": "dotea:block/diorite_plastered_window",
+      "y": 90
+    },
+    "material=basalt,axis=x": {
+      "model": "dotea:block/basalt_plastered_window"
+    },
+    "material=basalt,axis=z": {
+      "model": "dotea:block/basalt_plastered_window",
+      "y": 90
+    },
+    "material=calcite,axis=x": {
+      "model": "dotea:block/calcite_plastered_window"
+    },
+    "material=calcite,axis=z": {
+      "model": "dotea:block/calcite_plastered_window",
+      "y": 90
+    },
+    "material=dripstone,axis=x": {
+      "model": "dotea:block/dripstone_plastered_window"
+    },
+    "material=dripstone,axis=z": {
+      "model": "dotea:block/dripstone_plastered_window",
+      "y": 90
+    },
+    "material=netherrack,axis=x": {
+      "model": "dotea:block/netherrack_plastered_window"
+    },
+    "material=netherrack,axis=z": {
+      "model": "dotea:block/netherrack_plastered_window",
+      "y": 90
+    },
+    "material=blackstone,axis=x": {
+      "model": "dotea:block/blackstone_plastered_window"
+    },
+    "material=blackstone,axis=z": {
+      "model": "dotea:block/blackstone_plastered_window",
+      "y": 90
+    },
+    "material=end_stone,axis=x": {
+      "model": "dotea:block/end_stone_plastered_window"
+    },
+    "material=end_stone,axis=z": {
+      "model": "dotea:block/end_stone_plastered_window",
+      "y": 90
+    },
+    "material=prismarine,axis=x": {
+      "model": "dotea:block/prismarine_plastered_window"
+    },
+    "material=prismarine,axis=z": {
+      "model": "dotea:block/prismarine_plastered_window",
+      "y": 90
+    },
+    "material=dark_prismarine,axis=x": {
+      "model": "dotea:block/dark_prismarine_plastered_window"
+    },
+    "material=dark_prismarine,axis=z": {
+      "model": "dotea:block/dark_prismarine_plastered_window",
+      "y": 90
+    },
+    "material=sandstone,axis=x": {
+      "model": "dotea:block/sandstone_plastered_window"
+    },
+    "material=sandstone,axis=z": {
+      "model": "dotea:block/sandstone_plastered_window",
+      "y": 90
+    },
+    "material=purpur,axis=x": {
+      "model": "dotea:block/purpur_plastered_window"
+    },
+    "material=purpur,axis=z": {
+      "model": "dotea:block/purpur_plastered_window",
+      "y": 90
+    },
+    "material=red_sandstone,axis=x": {
+      "model": "dotea:block/red_sandstone_plastered_window"
+    },
+    "material=red_sandstone,axis=z": {
+      "model": "dotea:block/red_sandstone_plastered_window",
+      "y": 90
+    }
+  }
+}

@@ -1,7 +1,20 @@
 package com.blazelow.dawnoftimeextras;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.HangingSignItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.SignItem;
@@ -22,6 +35,8 @@ import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.List;
 
 @SuppressWarnings({"unchecked", "rawtypes"})
@@ -29,7 +44,15 @@ public final class SignSet {
 
     public static final List<SignSet> ALL = new ArrayList<>();
 
-    public final WoodType woodType;
+    private static final ResourceLocation RED_PAINTED = new ResourceLocation("dawnoftimebuilder", "red_painted_timber_frame");
+
+    private static final Map<String, SignSet> BY_WOOD = new HashMap<>();
+
+    private final String wood;
+    private final boolean primary;
+    private Item signItem;
+    private Item hangingSignItem;
+
     public final Block sign;
     public final Block wallSign;
     public final Block hangingSign;
@@ -39,28 +62,78 @@ public final class SignSet {
     public final BlockEntityType<SetHangingSignBlockEntity> hangingSignEntity;
 
     public SignSet(String name, BlockSetType setType, MapColor colour) {
-        this.woodType = WoodType.register(
+        this(name, setType, colour, null, true);
+    }
+
+    public SignSet(String name, BlockSetType setType, MapColor colour, String wood, boolean primary) {
+        this.wood = wood;
+        this.primary = primary;
+        WoodType woodType = WoodType.register(
                 new WoodType(DawnOfTimeExtras.MOD_ID + ":" + name, setType));
 
         this.sign = new StandingSignBlock(properties(colour), woodType) {
+            protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+                                                      Player player, InteractionHand hand, BlockHitResult hit) {
+                ItemInteractionResult swapped = swap(SignSet.this, 0, stack, state, level, pos, player);
+                return swapped != null ? swapped : ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+            }
+
+            @Override
+            public ItemStack getCloneItemStack(net.minecraft.world.level.BlockGetter level, BlockPos pos, BlockState state) {
+                return pick(SignSet.this, 0);
+            }
+
             @Override
             public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
                 return new SetSignBlockEntity(signEntity, pos, state);
             }
         };
         this.wallSign = new WallSignBlock(properties(colour).dropsLike(this.sign), woodType) {
+            protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+                                                      Player player, InteractionHand hand, BlockHitResult hit) {
+                ItemInteractionResult swapped = swap(SignSet.this, 1, stack, state, level, pos, player);
+                return swapped != null ? swapped : ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+            }
+
+            @Override
+            public ItemStack getCloneItemStack(net.minecraft.world.level.BlockGetter level, BlockPos pos, BlockState state) {
+                return pick(SignSet.this, 1);
+            }
+
             @Override
             public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
                 return new SetSignBlockEntity(signEntity, pos, state);
             }
         };
         this.hangingSign = new CeilingHangingSignBlock(properties(colour), woodType) {
+            protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+                                                      Player player, InteractionHand hand, BlockHitResult hit) {
+                ItemInteractionResult swapped = swap(SignSet.this, 2, stack, state, level, pos, player);
+                return swapped != null ? swapped : ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+            }
+
+            @Override
+            public ItemStack getCloneItemStack(net.minecraft.world.level.BlockGetter level, BlockPos pos, BlockState state) {
+                return pick(SignSet.this, 2);
+            }
+
             @Override
             public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
                 return new SetHangingSignBlockEntity(hangingSignEntity, pos, state);
             }
         };
         this.wallHangingSign = new WallHangingSignBlock(properties(colour).dropsLike(this.hangingSign), woodType) {
+            protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+                                                      Player player, InteractionHand hand, BlockHitResult hit) {
+                ItemInteractionResult swapped = swap(SignSet.this, 3, stack, state, level, pos, player);
+                return swapped != null ? swapped : ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+            }
+
+            @Override
+            public ItemStack getCloneItemStack(net.minecraft.world.level.BlockGetter level, BlockPos pos, BlockState state) {
+                return pick(SignSet.this, 3);
+            }
+
             @Override
             public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
                 return new SetHangingSignBlockEntity(hangingSignEntity, pos, state);
@@ -84,15 +157,82 @@ public final class SignSet {
         register(name + "_wall_sign", wallSign);
         register(name + "_hanging_sign", hangingSign);
         register(name + "_wall_hanging_sign", wallHangingSign);
-        DawnOfTimeExtras.BLOCK_ENTITIES.put(id(name + "_sign"), signEntity);
-        DawnOfTimeExtras.BLOCK_ENTITIES.put(id(name + "_hanging_sign"), hangingSignEntity);
+        Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id(name + "_sign"), signEntity);
+        Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id(name + "_hanging_sign"), hangingSignEntity);
 
-        DawnOfTimeExtras.ITEMS.put(id(name + "_sign"),
-                new SignItem(new Item.Properties().stacksTo(16), sign, wallSign));
-        DawnOfTimeExtras.ITEMS.put(id(name + "_hanging_sign"),
-                new HangingSignItem(hangingSign, wallHangingSign, new Item.Properties().stacksTo(16)));
+        if (primary) {
+            signItem = Registry.register(BuiltInRegistries.ITEM, id(name + "_sign"),
+                    new SignItem(new Item.Properties().stacksTo(16), sign, wallSign));
+            hangingSignItem = Registry.register(BuiltInRegistries.ITEM, id(name + "_hanging_sign"),
+                    new HangingSignItem(hangingSign, wallHangingSign, new Item.Properties().stacksTo(16)));
+        }
+        if (wood != null) {
+            BY_WOOD.put(wood, this);
+        }
 
         ALL.add(this);
+    }
+
+    public boolean isPrimary() {
+        return primary;
+    }
+
+    private Block block(int kind) {
+        return switch (kind) {
+            case 0 -> sign;
+            case 1 -> wallSign;
+            case 2 -> hangingSign;
+            default -> wallHangingSign;
+        };
+    }
+
+    private static ItemStack pick(SignSet from, int kind) {
+        SignSet owner = from.primary || from.wood == null ? from : BY_WOOD.get("charred_spruce");
+        return new ItemStack(kind < 2 ? owner.signItem : owner.hangingSignItem);
+    }
+
+    private static ItemInteractionResult swap(SignSet from, int kind, ItemStack stack, BlockState state, Level level,
+                                              BlockPos pos, Player player) {
+        if (from.wood == null || stack.isEmpty()) {
+            return null;
+        }
+        String key;
+        if (BuiltInRegistries.ITEM.getKey(stack.getItem()).equals(RED_PAINTED)) {
+            key = "red_painted";
+        } else {
+            CouchWood wood = CouchWood.of(stack);
+            if (wood == null) {
+                return null;
+            }
+            key = wood.getSerializedName();
+        }
+        SignSet to = BY_WOOD.get(key);
+        if (to == null || to == from) {
+            return null;
+        }
+        if (level.isClientSide()) {
+            return ItemInteractionResult.SUCCESS;
+        }
+        BlockState next = to.block(kind).defaultBlockState();
+        for (Property property : state.getProperties()) {
+            if (next.hasProperty(property)) {
+                next = next.setValue(property, state.getValue(property));
+            }
+        }
+        BlockEntity old = level.getBlockEntity(pos);
+        CompoundTag data = old == null ? null : old.saveWithoutMetadata();
+        level.setBlock(pos, next, 3);
+        BlockEntity fresh = level.getBlockEntity(pos);
+        if (data != null && fresh != null) {
+            fresh.load(data);
+            fresh.setChanged();
+            level.sendBlockUpdated(pos, next, next, 3);
+        }
+        level.playSound(null, pos, state.getSoundType().getPlaceSound(), SoundSource.BLOCKS, 1.0F, 1.0F);
+        if (!player.getAbilities().instabuild) {
+            stack.shrink(1);
+        }
+        return ItemInteractionResult.SUCCESS;
     }
 
     private static BlockBehaviour.Properties properties(MapColor colour) {
@@ -107,7 +247,7 @@ public final class SignSet {
     }
 
     private static void register(String name, Block block) {
-        DawnOfTimeExtras.BLOCKS.put(id(name), block);
+        Registry.register(BuiltInRegistries.BLOCK, id(name), block);
     }
 
     private static ResourceLocation id(String name) {
@@ -134,5 +274,6 @@ public final class SignSet {
         public int getMaxTextLineWidth() {
             return 60;
         }
+
     }
 }

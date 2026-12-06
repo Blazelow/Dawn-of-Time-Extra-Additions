@@ -1,0 +1,23 @@
+{
+  "parent": "dawnoftimebuilder:item/black_wrought_iron_baluster",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dawnoftimebuilder:item/black_wrought_iron_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/gold_wrought_iron_baluster"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/diamond_wrought_iron_baluster"
+    }
+  ]
+}

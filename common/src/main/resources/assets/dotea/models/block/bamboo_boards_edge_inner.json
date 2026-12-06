@@ -1,0 +1,8 @@
+{
+	"parent": "dawnoftimebuilder:block/general/small_plate_inner",
+	"textures": {
+		"side": "dotea:block/bamboo_boards",
+		"top": "dotea:block/bamboo_boards",
+		"frieze": "dotea:block/bamboo_boards"
+	}
+}

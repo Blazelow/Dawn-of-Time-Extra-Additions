@@ -1,0 +1,77 @@
+{
+  "parent": "dawnoftimebuilder:item/charred_spruce_foundation_slab",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "dotea:item/oak_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "dotea:item/spruce_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "dotea:item/birch_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "dotea:item/jungle_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "dotea:item/acacia_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "dotea:item/dark_oak_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "dotea:item/mangrove_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "dotea:item/cherry_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "dotea:item/bamboo_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "dotea:item/crimson_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "dotea:item/warped_foundation_column_slab"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "dawnoftimebuilder:item/charred_spruce_foundation_slab"
+    }
+  ]
+}

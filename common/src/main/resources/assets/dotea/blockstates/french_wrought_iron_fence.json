@@ -1,0 +1,454 @@
+{
+  "variants": {
+    "metal=iron,facing=east,shape=straight,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=straight,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=straight,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up"
+    },
+    "metal=iron,facing=north,shape=straight,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=outer_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=outer_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=outer_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer"
+    },
+    "metal=iron,facing=north,shape=outer_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=outer_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer",
+      "y": 180
+    },
+    "metal=iron,facing=west,shape=outer_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer"
+    },
+    "metal=iron,facing=south,shape=outer_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer",
+      "y": 270
+    },
+    "metal=iron,facing=north,shape=outer_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_outer",
+      "y": 90
+    },
+    "metal=iron,facing=east,shape=inner_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=inner_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=inner_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner"
+    },
+    "metal=iron,facing=north,shape=inner_right,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=inner_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner",
+      "y": 180
+    },
+    "metal=iron,facing=west,shape=inner_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner"
+    },
+    "metal=iron,facing=south,shape=inner_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner",
+      "y": 270
+    },
+    "metal=iron,facing=north,shape=inner_left,up=true": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_up_inner",
+      "y": 90
+    },
+    "metal=iron,facing=east,shape=straight,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=straight,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=straight,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full"
+    },
+    "metal=iron,facing=north,shape=straight,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=outer_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=outer_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=outer_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer"
+    },
+    "metal=iron,facing=north,shape=outer_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=outer_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer",
+      "y": 180
+    },
+    "metal=iron,facing=west,shape=outer_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer"
+    },
+    "metal=iron,facing=south,shape=outer_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer",
+      "y": 270
+    },
+    "metal=iron,facing=north,shape=outer_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_outer",
+      "y": 90
+    },
+    "metal=iron,facing=east,shape=inner_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner",
+      "y": 270
+    },
+    "metal=iron,facing=west,shape=inner_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner",
+      "y": 90
+    },
+    "metal=iron,facing=south,shape=inner_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner"
+    },
+    "metal=iron,facing=north,shape=inner_right,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner",
+      "y": 180
+    },
+    "metal=iron,facing=east,shape=inner_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner",
+      "y": 180
+    },
+    "metal=iron,facing=west,shape=inner_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner"
+    },
+    "metal=iron,facing=south,shape=inner_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner",
+      "y": 270
+    },
+    "metal=iron,facing=north,shape=inner_left,up=false": {
+      "model": "dawnoftimebuilder:block/french/black_wrought_iron_fence_full_inner",
+      "y": 90
+    },
+    "metal=gold,facing=east,shape=straight,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=straight,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=straight,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up"
+    },
+    "metal=gold,facing=north,shape=straight,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=outer_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=outer_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=outer_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer"
+    },
+    "metal=gold,facing=north,shape=outer_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=outer_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer",
+      "y": 180
+    },
+    "metal=gold,facing=west,shape=outer_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer"
+    },
+    "metal=gold,facing=south,shape=outer_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer",
+      "y": 270
+    },
+    "metal=gold,facing=north,shape=outer_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_outer",
+      "y": 90
+    },
+    "metal=gold,facing=east,shape=inner_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=inner_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=inner_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner"
+    },
+    "metal=gold,facing=north,shape=inner_right,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=inner_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner",
+      "y": 180
+    },
+    "metal=gold,facing=west,shape=inner_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner"
+    },
+    "metal=gold,facing=south,shape=inner_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner",
+      "y": 270
+    },
+    "metal=gold,facing=north,shape=inner_left,up=true": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_up_inner",
+      "y": 90
+    },
+    "metal=gold,facing=east,shape=straight,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=straight,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=straight,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full"
+    },
+    "metal=gold,facing=north,shape=straight,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=outer_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=outer_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=outer_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer"
+    },
+    "metal=gold,facing=north,shape=outer_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=outer_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer",
+      "y": 180
+    },
+    "metal=gold,facing=west,shape=outer_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer"
+    },
+    "metal=gold,facing=south,shape=outer_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer",
+      "y": 270
+    },
+    "metal=gold,facing=north,shape=outer_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_outer",
+      "y": 90
+    },
+    "metal=gold,facing=east,shape=inner_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner",
+      "y": 270
+    },
+    "metal=gold,facing=west,shape=inner_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner",
+      "y": 90
+    },
+    "metal=gold,facing=south,shape=inner_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner"
+    },
+    "metal=gold,facing=north,shape=inner_right,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner",
+      "y": 180
+    },
+    "metal=gold,facing=east,shape=inner_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner",
+      "y": 180
+    },
+    "metal=gold,facing=west,shape=inner_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner"
+    },
+    "metal=gold,facing=south,shape=inner_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner",
+      "y": 270
+    },
+    "metal=gold,facing=north,shape=inner_left,up=false": {
+      "model": "dotea:block/black_gold_wrought_iron_fence_full_inner",
+      "y": 90
+    },
+    "metal=diamond,facing=east,shape=straight,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=straight,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=straight,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up"
+    },
+    "metal=diamond,facing=north,shape=straight,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=outer_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=outer_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=outer_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer"
+    },
+    "metal=diamond,facing=north,shape=outer_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=outer_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer",
+      "y": 180
+    },
+    "metal=diamond,facing=west,shape=outer_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer"
+    },
+    "metal=diamond,facing=south,shape=outer_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer",
+      "y": 270
+    },
+    "metal=diamond,facing=north,shape=outer_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_outer",
+      "y": 90
+    },
+    "metal=diamond,facing=east,shape=inner_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=inner_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=inner_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner"
+    },
+    "metal=diamond,facing=north,shape=inner_right,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=inner_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner",
+      "y": 180
+    },
+    "metal=diamond,facing=west,shape=inner_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner"
+    },
+    "metal=diamond,facing=south,shape=inner_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner",
+      "y": 270
+    },
+    "metal=diamond,facing=north,shape=inner_left,up=true": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_up_inner",
+      "y": 90
+    },
+    "metal=diamond,facing=east,shape=straight,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=straight,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=straight,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full"
+    },
+    "metal=diamond,facing=north,shape=straight,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=outer_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=outer_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=outer_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer"
+    },
+    "metal=diamond,facing=north,shape=outer_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=outer_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer",
+      "y": 180
+    },
+    "metal=diamond,facing=west,shape=outer_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer"
+    },
+    "metal=diamond,facing=south,shape=outer_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer",
+      "y": 270
+    },
+    "metal=diamond,facing=north,shape=outer_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_outer",
+      "y": 90
+    },
+    "metal=diamond,facing=east,shape=inner_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner",
+      "y": 270
+    },
+    "metal=diamond,facing=west,shape=inner_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner",
+      "y": 90
+    },
+    "metal=diamond,facing=south,shape=inner_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner"
+    },
+    "metal=diamond,facing=north,shape=inner_right,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner",
+      "y": 180
+    },
+    "metal=diamond,facing=east,shape=inner_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner",
+      "y": 180
+    },
+    "metal=diamond,facing=west,shape=inner_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner"
+    },
+    "metal=diamond,facing=south,shape=inner_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner",
+      "y": 270
+    },
+    "metal=diamond,facing=north,shape=inner_left,up=false": {
+      "model": "dotea:block/black_diamond_wrought_iron_fence_full_inner",
+      "y": 90
+    }
+  }
+}

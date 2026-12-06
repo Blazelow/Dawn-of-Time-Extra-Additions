@@ -7,38 +7,44 @@
   "authors": [
     "${mod_author}"
   ],
+  "contributors": [
+    "${mod_credits}"
+  ],
   "license": "${mod_license}",
   "contact": {
-    "homepage": "https://github.com/Blazelow/Dawn-of-Time-Extra-Additions",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/dawn-of-time-extra-additions",
     "sources": "https://github.com/Blazelow/Dawn-of-Time-Extra-Additions",
     "issues": "https://github.com/Blazelow/Dawn-of-Time-Extra-Additions/issues"
   },
   "environment": "*",
   "icon": "icon.png",
-  "accessWidener": "dawnoftimeextras.accesswidener",
+  "accessWidener": "dotea.accesswidener",
   "mixins": [
-    "dawnoftimeextras.mixins.json"
+    "dotea.fabric.mixins.json"
   ],
   "entrypoints": {
     "main": [
       "com.blazelow.dawnoftimeextras.DawnOfTimeExtrasFabric"
     ],
     "client": [
-      "com.blazelow.dawnoftimeextras.DawnOfTimeExtrasClient"
+      "com.blazelow.dawnoftimeextras.DawnOfTimeExtrasFabricClient"
+    ],
+    "jei_mod_plugin": [
+      "com.blazelow.dawnoftimeextras.jei.DawnOfTimeExtrasJei"
+    ],
+    "jade": [
+      "com.blazelow.dawnoftimeextras.painted.jade.PaintedStoneJadePlugin"
     ]
   },
   "depends": {
     "fabricloader": ">=${fabric_loader_version}",
-    "minecraft": "1.20.1",
+    "minecraft": "~${minecraft_version}",
     "java": ">=17",
     "fabric-api": "*",
-    "dawnoftimebuilder": ">=1.5.53",
-    "dotbv": ">=0.1.1"
-  },
-  "recommends": {
-    "indium": "*"
+    "dawnoftimebuilder": ">=1.5.53"
   },
   "suggests": {
-    "fusion": "*"
+    "jei": "*",
+    "jade": "*"
   }
 }

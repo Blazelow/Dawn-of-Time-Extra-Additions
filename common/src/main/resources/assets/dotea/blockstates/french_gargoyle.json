@@ -1,0 +1,304 @@
+{
+  "variants": {
+    "material=limestone,facing=north": {
+      "model": "dawnoftimebuilder:block/french/limestone_gargoyle",
+      "y": 180
+    },
+    "material=limestone,facing=west": {
+      "model": "dawnoftimebuilder:block/french/limestone_gargoyle",
+      "y": 90
+    },
+    "material=limestone,facing=south": {
+      "model": "dawnoftimebuilder:block/french/limestone_gargoyle"
+    },
+    "material=limestone,facing=east": {
+      "model": "dawnoftimebuilder:block/french/limestone_gargoyle",
+      "y": 270
+    },
+    "material=andesite,facing=south": {
+      "model": "dotea:block/andesite_gargoyle"
+    },
+    "material=andesite,facing=west": {
+      "model": "dotea:block/andesite_gargoyle",
+      "y": 90
+    },
+    "material=andesite,facing=north": {
+      "model": "dotea:block/andesite_gargoyle",
+      "y": 180
+    },
+    "material=andesite,facing=east": {
+      "model": "dotea:block/andesite_gargoyle",
+      "y": 270
+    },
+    "material=basalt,facing=south": {
+      "model": "dotea:block/basalt_gargoyle"
+    },
+    "material=basalt,facing=west": {
+      "model": "dotea:block/basalt_gargoyle",
+      "y": 90
+    },
+    "material=basalt,facing=north": {
+      "model": "dotea:block/basalt_gargoyle",
+      "y": 180
+    },
+    "material=basalt,facing=east": {
+      "model": "dotea:block/basalt_gargoyle",
+      "y": 270
+    },
+    "material=blackstone,facing=south": {
+      "model": "dotea:block/blackstone_gargoyle"
+    },
+    "material=blackstone,facing=west": {
+      "model": "dotea:block/blackstone_gargoyle",
+      "y": 90
+    },
+    "material=blackstone,facing=north": {
+      "model": "dotea:block/blackstone_gargoyle",
+      "y": 180
+    },
+    "material=blackstone,facing=east": {
+      "model": "dotea:block/blackstone_gargoyle",
+      "y": 270
+    },
+    "material=calcite,facing=south": {
+      "model": "dotea:block/calcite_gargoyle"
+    },
+    "material=calcite,facing=west": {
+      "model": "dotea:block/calcite_gargoyle",
+      "y": 90
+    },
+    "material=calcite,facing=north": {
+      "model": "dotea:block/calcite_gargoyle",
+      "y": 180
+    },
+    "material=calcite,facing=east": {
+      "model": "dotea:block/calcite_gargoyle",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=south": {
+      "model": "dotea:block/dark_prismarine_gargoyle"
+    },
+    "material=dark_prismarine,facing=west": {
+      "model": "dotea:block/dark_prismarine_gargoyle",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=north": {
+      "model": "dotea:block/dark_prismarine_gargoyle",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=east": {
+      "model": "dotea:block/dark_prismarine_gargoyle",
+      "y": 270
+    },
+    "material=deepslate,facing=south": {
+      "model": "dotea:block/deepslate_gargoyle"
+    },
+    "material=deepslate,facing=west": {
+      "model": "dotea:block/deepslate_gargoyle",
+      "y": 90
+    },
+    "material=deepslate,facing=north": {
+      "model": "dotea:block/deepslate_gargoyle",
+      "y": 180
+    },
+    "material=deepslate,facing=east": {
+      "model": "dotea:block/deepslate_gargoyle",
+      "y": 270
+    },
+    "material=diorite,facing=south": {
+      "model": "dotea:block/diorite_gargoyle"
+    },
+    "material=diorite,facing=west": {
+      "model": "dotea:block/diorite_gargoyle",
+      "y": 90
+    },
+    "material=diorite,facing=north": {
+      "model": "dotea:block/diorite_gargoyle",
+      "y": 180
+    },
+    "material=diorite,facing=east": {
+      "model": "dotea:block/diorite_gargoyle",
+      "y": 270
+    },
+    "material=dripstone,facing=south": {
+      "model": "dotea:block/dripstone_gargoyle"
+    },
+    "material=dripstone,facing=west": {
+      "model": "dotea:block/dripstone_gargoyle",
+      "y": 90
+    },
+    "material=dripstone,facing=north": {
+      "model": "dotea:block/dripstone_gargoyle",
+      "y": 180
+    },
+    "material=dripstone,facing=east": {
+      "model": "dotea:block/dripstone_gargoyle",
+      "y": 270
+    },
+    "material=end_stone,facing=south": {
+      "model": "dotea:block/end_stone_gargoyle"
+    },
+    "material=end_stone,facing=west": {
+      "model": "dotea:block/end_stone_gargoyle",
+      "y": 90
+    },
+    "material=end_stone,facing=north": {
+      "model": "dotea:block/end_stone_gargoyle",
+      "y": 180
+    },
+    "material=end_stone,facing=east": {
+      "model": "dotea:block/end_stone_gargoyle",
+      "y": 270
+    },
+    "material=granite,facing=south": {
+      "model": "dotea:block/granite_gargoyle"
+    },
+    "material=granite,facing=west": {
+      "model": "dotea:block/granite_gargoyle",
+      "y": 90
+    },
+    "material=granite,facing=north": {
+      "model": "dotea:block/granite_gargoyle",
+      "y": 180
+    },
+    "material=granite,facing=east": {
+      "model": "dotea:block/granite_gargoyle",
+      "y": 270
+    },
+    "material=netherrack,facing=south": {
+      "model": "dotea:block/netherrack_gargoyle"
+    },
+    "material=netherrack,facing=west": {
+      "model": "dotea:block/netherrack_gargoyle",
+      "y": 90
+    },
+    "material=netherrack,facing=north": {
+      "model": "dotea:block/netherrack_gargoyle",
+      "y": 180
+    },
+    "material=netherrack,facing=east": {
+      "model": "dotea:block/netherrack_gargoyle",
+      "y": 270
+    },
+    "material=prismarine,facing=south": {
+      "model": "dotea:block/prismarine_gargoyle"
+    },
+    "material=prismarine,facing=west": {
+      "model": "dotea:block/prismarine_gargoyle",
+      "y": 90
+    },
+    "material=prismarine,facing=north": {
+      "model": "dotea:block/prismarine_gargoyle",
+      "y": 180
+    },
+    "material=prismarine,facing=east": {
+      "model": "dotea:block/prismarine_gargoyle",
+      "y": 270
+    },
+    "material=purpur,facing=south": {
+      "model": "dotea:block/purpur_gargoyle"
+    },
+    "material=purpur,facing=west": {
+      "model": "dotea:block/purpur_gargoyle",
+      "y": 90
+    },
+    "material=purpur,facing=north": {
+      "model": "dotea:block/purpur_gargoyle",
+      "y": 180
+    },
+    "material=purpur,facing=east": {
+      "model": "dotea:block/purpur_gargoyle",
+      "y": 270
+    },
+    "material=quartz,facing=south": {
+      "model": "dotea:block/quartz_gargoyle"
+    },
+    "material=quartz,facing=west": {
+      "model": "dotea:block/quartz_gargoyle",
+      "y": 90
+    },
+    "material=quartz,facing=north": {
+      "model": "dotea:block/quartz_gargoyle",
+      "y": 180
+    },
+    "material=quartz,facing=east": {
+      "model": "dotea:block/quartz_gargoyle",
+      "y": 270
+    },
+    "material=red_sandstone,facing=south": {
+      "model": "dotea:block/red_sandstone_gargoyle"
+    },
+    "material=red_sandstone,facing=west": {
+      "model": "dotea:block/red_sandstone_gargoyle",
+      "y": 90
+    },
+    "material=red_sandstone,facing=north": {
+      "model": "dotea:block/red_sandstone_gargoyle",
+      "y": 180
+    },
+    "material=red_sandstone,facing=east": {
+      "model": "dotea:block/red_sandstone_gargoyle",
+      "y": 270
+    },
+    "material=sandstone,facing=south": {
+      "model": "dotea:block/sandstone_gargoyle"
+    },
+    "material=sandstone,facing=west": {
+      "model": "dotea:block/sandstone_gargoyle",
+      "y": 90
+    },
+    "material=sandstone,facing=north": {
+      "model": "dotea:block/sandstone_gargoyle",
+      "y": 180
+    },
+    "material=sandstone,facing=east": {
+      "model": "dotea:block/sandstone_gargoyle",
+      "y": 270
+    },
+    "material=stone,facing=south": {
+      "model": "dotea:block/stone_gargoyle"
+    },
+    "material=stone,facing=west": {
+      "model": "dotea:block/stone_gargoyle",
+      "y": 90
+    },
+    "material=stone,facing=north": {
+      "model": "dotea:block/stone_gargoyle",
+      "y": 180
+    },
+    "material=stone,facing=east": {
+      "model": "dotea:block/stone_gargoyle",
+      "y": 270
+    },
+    "material=tuff,facing=south": {
+      "model": "dotea:block/tuff_gargoyle"
+    },
+    "material=tuff,facing=west": {
+      "model": "dotea:block/tuff_gargoyle",
+      "y": 90
+    },
+    "material=tuff,facing=north": {
+      "model": "dotea:block/tuff_gargoyle",
+      "y": 180
+    },
+    "material=tuff,facing=east": {
+      "model": "dotea:block/tuff_gargoyle",
+      "y": 270
+    },
+    "material=marble,facing=south": {
+      "model": "dotea:block/quartz_gargoyle"
+    },
+    "material=marble,facing=west": {
+      "model": "dotea:block/quartz_gargoyle",
+      "y": 90
+    },
+    "material=marble,facing=north": {
+      "model": "dotea:block/quartz_gargoyle",
+      "y": 180
+    },
+    "material=marble,facing=east": {
+      "model": "dotea:block/quartz_gargoyle",
+      "y": 270
+    }
+  }
+}

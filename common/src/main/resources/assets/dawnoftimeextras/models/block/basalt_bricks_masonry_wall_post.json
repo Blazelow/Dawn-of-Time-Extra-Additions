@@ -1,6 +1,0 @@
-{
-  "parent": "block/template_wall_post",
-  "textures": {
-    "wall": "dawnoftimeextras:block/basalt_bricks_masonry"
-  }
-}

@@ -11,6 +11,7 @@ import java.util.Map;
 import java.util.function.Predicate;
 
 public class PlateBlock extends CorneringBlock {
+
     private static final Map<Direction, VoxelShape> SHAPES = new EnumMap<>(Direction.class);
 
     static {
@@ -25,6 +26,7 @@ public class PlateBlock extends CorneringBlock {
     public PlateBlock(BlockBehaviour.Properties properties) {
         super(properties);
     }
+
 
     @Override
     protected VoxelShape sideShape(BlockState state, Direction side) {

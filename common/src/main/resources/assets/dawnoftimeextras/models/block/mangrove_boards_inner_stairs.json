@@ -1,8 +1,0 @@
-{
-    "parent": "block/inner_stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/mangrove_boards",
-        "top": "dawnoftimeextras:block/mangrove_boards",
-        "side": "dawnoftimeextras:block/mangrove_boards"
-    }
-}

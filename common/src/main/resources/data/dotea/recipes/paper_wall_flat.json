@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:paper_wall_flat"
+    }
+  ],
+  "result": {
+    "item": "dotea:japanese_paper_wall_flat"
+  }
+}

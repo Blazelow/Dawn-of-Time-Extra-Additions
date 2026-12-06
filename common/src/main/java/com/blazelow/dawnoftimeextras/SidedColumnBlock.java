@@ -1,8 +1,8 @@
 package com.blazelow.dawnoftimeextras;
 
+import net.minecraft.world.InteractionHand;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -27,6 +27,7 @@ import java.util.Map;
 import java.util.function.Predicate;
 
 public class SidedColumnBlock extends Block {
+
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final EnumProperty<VerticalConnection> VERTICAL_CONNECTION =
             EnumProperty.create("vertical_connection", VerticalConnection.class);
@@ -46,6 +47,7 @@ public class SidedColumnBlock extends Block {
                 .setValue(FACING, Direction.NORTH)
                 .setValue(VERTICAL_CONNECTION, VerticalConnection.NONE));
     }
+
 
     @Override
     public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
@@ -87,9 +89,8 @@ public class SidedColumnBlock extends Block {
         return neighbour -> joins(state, neighbour);
     }
 
-    @Override
-    public InteractionResult use(BlockState state, Level level, BlockPos pos,
-                                 Player player, InteractionHand hand, BlockHitResult hit) {
+    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos,
+                                            Player player, BlockHitResult hit) {
         if (player.isSecondaryUseActive()) {
             return ColumnGrowth.shrink(level, pos, player,
                     state.getValue(VERTICAL_CONNECTION) != VerticalConnection.NONE, kin(state));
@@ -106,5 +107,14 @@ public class SidedColumnBlock extends Block {
     @Override
     public BlockState mirror(BlockState state, Mirror mirror) {
         return state.rotate(mirror.getRotation(state.getValue(FACING)));
+    }
+
+    @Override
+    public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+        InteractionResult plain = useWithoutItem(state, level, pos, player, hit);
+        if (plain != InteractionResult.PASS) {
+            return plain;
+        }
+        return super.use(state, level, pos, player, hand, hit);
     }
 }

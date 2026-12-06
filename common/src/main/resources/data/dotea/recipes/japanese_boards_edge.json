@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:charred_spruce_boards_edge"
+    }
+  ],
+  "result": {
+    "item": "dotea:japanese_boards_edge"
+  }
+}

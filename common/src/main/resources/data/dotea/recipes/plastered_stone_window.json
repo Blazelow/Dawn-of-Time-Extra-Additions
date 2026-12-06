@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:plastered_stone_window"
+    }
+  ],
+  "result": {
+    "item": "dotea:pre_columbian_plastered_stone_window"
+  }
+}

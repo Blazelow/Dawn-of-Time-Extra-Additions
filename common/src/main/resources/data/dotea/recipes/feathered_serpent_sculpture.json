@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:feathered_serpent_sculpture"
+    }
+  ],
+  "result": {
+    "item": "dotea:pre_columbian_feathered_serpent_sculpture"
+  }
+}

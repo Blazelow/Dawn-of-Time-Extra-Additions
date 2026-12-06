@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "wood=acacia": {
+      "model": "dotea:block/acacia_window"
+    },
+    "wood=bamboo": {
+      "model": "dotea:block/bamboo_window"
+    },
+    "wood=birch": {
+      "model": "dotea:block/birch_window"
+    },
+    "wood=cherry": {
+      "model": "dotea:block/cherry_window"
+    },
+    "wood=crimson": {
+      "model": "dotea:block/crimson_window"
+    },
+    "wood=dark_oak": {
+      "model": "dotea:block/dark_oak_window"
+    },
+    "wood=jungle": {
+      "model": "dotea:block/jungle_window"
+    },
+    "wood=mangrove": {
+      "model": "dotea:block/mangrove_window"
+    },
+    "wood=oak": {
+      "model": "dotea:block/oak_window"
+    },
+    "wood=spruce": {
+      "model": "dotea:block/spruce_window"
+    },
+    "wood=warped": {
+      "model": "dotea:block/warped_window"
+    },
+    "wood=charred_spruce": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_window"
+    }
+  }
+}

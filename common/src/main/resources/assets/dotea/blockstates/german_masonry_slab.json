@@ -1,0 +1,175 @@
+{
+  "variants": {
+    "material=stone,type=bottom": {
+      "model": "dotea:block/stone_bricks_masonry_slab_bottom"
+    },
+    "material=stone,type=top": {
+      "model": "dotea:block/stone_bricks_masonry_slab_top"
+    },
+    "material=stone,type=double": {
+      "model": "dotea:block/stone_bricks_masonry"
+    },
+    "material=andesite,type=bottom": {
+      "model": "dotea:block/andesite_bricks_masonry_slab_bottom"
+    },
+    "material=andesite,type=top": {
+      "model": "dotea:block/andesite_bricks_masonry_slab_top"
+    },
+    "material=andesite,type=double": {
+      "model": "dotea:block/andesite_bricks_masonry"
+    },
+    "material=basalt,type=bottom": {
+      "model": "dotea:block/basalt_bricks_masonry_slab_bottom"
+    },
+    "material=basalt,type=top": {
+      "model": "dotea:block/basalt_bricks_masonry_slab_top"
+    },
+    "material=basalt,type=double": {
+      "model": "dotea:block/basalt_bricks_masonry"
+    },
+    "material=blackstone,type=bottom": {
+      "model": "dotea:block/blackstone_bricks_masonry_slab_bottom"
+    },
+    "material=blackstone,type=top": {
+      "model": "dotea:block/blackstone_bricks_masonry_slab_top"
+    },
+    "material=blackstone,type=double": {
+      "model": "dotea:block/blackstone_bricks_masonry"
+    },
+    "material=calcite,type=bottom": {
+      "model": "dotea:block/calcite_bricks_masonry_slab_bottom"
+    },
+    "material=calcite,type=top": {
+      "model": "dotea:block/calcite_bricks_masonry_slab_top"
+    },
+    "material=calcite,type=double": {
+      "model": "dotea:block/calcite_bricks_masonry"
+    },
+    "material=dark_prismarine,type=bottom": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_slab_bottom"
+    },
+    "material=dark_prismarine,type=top": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_slab_top"
+    },
+    "material=dark_prismarine,type=double": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry"
+    },
+    "material=deepslate,type=bottom": {
+      "model": "dotea:block/deepslate_bricks_masonry_slab_bottom"
+    },
+    "material=deepslate,type=top": {
+      "model": "dotea:block/deepslate_bricks_masonry_slab_top"
+    },
+    "material=deepslate,type=double": {
+      "model": "dotea:block/deepslate_bricks_masonry"
+    },
+    "material=diorite,type=bottom": {
+      "model": "dotea:block/diorite_bricks_masonry_slab_bottom"
+    },
+    "material=diorite,type=top": {
+      "model": "dotea:block/diorite_bricks_masonry_slab_top"
+    },
+    "material=diorite,type=double": {
+      "model": "dotea:block/diorite_bricks_masonry"
+    },
+    "material=dripstone,type=bottom": {
+      "model": "dotea:block/dripstone_bricks_masonry_slab_bottom"
+    },
+    "material=dripstone,type=top": {
+      "model": "dotea:block/dripstone_bricks_masonry_slab_top"
+    },
+    "material=dripstone,type=double": {
+      "model": "dotea:block/dripstone_bricks_masonry"
+    },
+    "material=end_stone,type=bottom": {
+      "model": "dotea:block/end_stone_bricks_masonry_slab_bottom"
+    },
+    "material=end_stone,type=top": {
+      "model": "dotea:block/end_stone_bricks_masonry_slab_top"
+    },
+    "material=end_stone,type=double": {
+      "model": "dotea:block/end_stone_bricks_masonry"
+    },
+    "material=granite,type=bottom": {
+      "model": "dotea:block/granite_bricks_masonry_slab_bottom"
+    },
+    "material=granite,type=top": {
+      "model": "dotea:block/granite_bricks_masonry_slab_top"
+    },
+    "material=granite,type=double": {
+      "model": "dotea:block/granite_bricks_masonry"
+    },
+    "material=limestone,type=bottom": {
+      "model": "dotea:block/limestone_bricks_masonry_slab_bottom"
+    },
+    "material=limestone,type=top": {
+      "model": "dotea:block/limestone_bricks_masonry_slab_top"
+    },
+    "material=limestone,type=double": {
+      "model": "dotea:block/limestone_bricks_masonry"
+    },
+    "material=netherrack,type=bottom": {
+      "model": "dotea:block/netherrack_bricks_masonry_slab_bottom"
+    },
+    "material=netherrack,type=top": {
+      "model": "dotea:block/netherrack_bricks_masonry_slab_top"
+    },
+    "material=netherrack,type=double": {
+      "model": "dotea:block/netherrack_bricks_masonry"
+    },
+    "material=prismarine,type=bottom": {
+      "model": "dotea:block/prismarine_bricks_masonry_slab_bottom"
+    },
+    "material=prismarine,type=top": {
+      "model": "dotea:block/prismarine_bricks_masonry_slab_top"
+    },
+    "material=prismarine,type=double": {
+      "model": "dotea:block/prismarine_bricks_masonry"
+    },
+    "material=purpur,type=bottom": {
+      "model": "dotea:block/purpur_bricks_masonry_slab_bottom"
+    },
+    "material=purpur,type=top": {
+      "model": "dotea:block/purpur_bricks_masonry_slab_top"
+    },
+    "material=purpur,type=double": {
+      "model": "dotea:block/purpur_bricks_masonry"
+    },
+    "material=quartz,type=bottom": {
+      "model": "dotea:block/quartz_bricks_masonry_slab_bottom"
+    },
+    "material=quartz,type=top": {
+      "model": "dotea:block/quartz_bricks_masonry_slab_top"
+    },
+    "material=quartz,type=double": {
+      "model": "dotea:block/quartz_bricks_masonry"
+    },
+    "material=red_sandstone,type=bottom": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_slab_bottom"
+    },
+    "material=red_sandstone,type=top": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_slab_top"
+    },
+    "material=red_sandstone,type=double": {
+      "model": "dotea:block/red_sandstone_bricks_masonry"
+    },
+    "material=sandstone,type=bottom": {
+      "model": "dotea:block/sandstone_bricks_masonry_slab_bottom"
+    },
+    "material=sandstone,type=top": {
+      "model": "dotea:block/sandstone_bricks_masonry_slab_top"
+    },
+    "material=sandstone,type=double": {
+      "model": "dotea:block/sandstone_bricks_masonry"
+    },
+    "material=tuff,type=bottom": {
+      "model": "dotea:block/tuff_bricks_masonry_slab_bottom"
+    },
+    "material=tuff,type=top": {
+      "model": "dotea:block/tuff_bricks_masonry_slab_top"
+    },
+    "material=tuff,type=double": {
+      "model": "dotea:block/tuff_bricks_masonry"
+    }
+  }
+}

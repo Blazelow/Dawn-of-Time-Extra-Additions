@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "dotea:block/tuff_bricks_masonry",
+    "top": "dotea:block/tuff_bricks_masonry",
+    "side": "dotea:block/tuff_bricks_masonry"
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "block/stairs",
-  "textures": {
-    "bottom": "dawnoftimeextras:block/red_sandstone_bricks_masonry",
-    "top": "dawnoftimeextras:block/red_sandstone_bricks_masonry",
-    "side": "dawnoftimeextras:block/red_sandstone_bricks_masonry"
-  }
-}

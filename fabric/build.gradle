@@ -7,12 +7,12 @@ base {
 }
 
 java {
-    toolchain.languageVersion = JavaLanguageVersion.of(17)
 }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = 17
+    options.compilerArgs << '-Xmaxerrs' << '5000'
+    options.release = Integer.parseInt(java_version)
 }
 
 repositories {
@@ -32,7 +32,10 @@ sourceSets {
 }
 
 loom {
-    accessWidenerPath = file("src/main/resources/dawnoftimeextras.accesswidener")
+    def widener = file("src/main/resources/${mod_id}.accesswidener")
+    if (widener.exists()) {
+        accessWidenerPath = widener
+    }
 
     runs {
         client {
@@ -49,8 +52,10 @@ dependencies {
     modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
 
-    modCompileOnly "maven.modrinth:dawn-of-time:${dot_fabric_version}"
-    compileOnly "com.google.code.findbugs:jsr305:3.0.2"
+    modCompileOnly files("../${libs_dot_fabric}")
+    modCompileOnly "maven.modrinth:jade:ahavHbAT"
+    modCompileOnly "maven.modrinth:jei:jJOr2rUn"
+    compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
 }
 
 processResources {
@@ -62,6 +67,7 @@ processResources {
             mod_license          : mod_license,
             mod_credits          : mod_credits,
             mod_description      : mod_description,
+            repo_url             : repo_url,
             minecraft_version    : minecraft_version,
             fabric_loader_version: fabric_loader_version
     ]

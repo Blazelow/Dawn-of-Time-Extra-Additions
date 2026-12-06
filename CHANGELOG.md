@@ -1,46 +1,37 @@
-**Dawn of Time: Extra Additions v1.0.3**
+**Dawn of Time: Extra Additions v1.0.4**
 
-**Minecraft 1.20.1:**
-
-- Extra Additions is now available for 1.20.1, on Forge and Fabric
+**Minecraft 1.21.1, Fabric and NeoForge**
 
 &nbsp;
 
-**🏛️ Roman:**
+**🧱 New blocks:**
 
-- Added a Roman category to the creative tab
-- Roman Column, Sided Column, Fancy Fence, Coffer, Pillar, Covered Wall and Big Flower Pot in every stone material
-- Couch and Footstool, and Fancy Fence, in every wood
-- Roman Frescos, Mosaic Floors and Smooth Terracotta in all dye colours
-- 11 new Clay Tile colours: magenta, light blue, yellow, lime, pink, gray, light gray, purple, brown, green and red
-
-&nbsp;
-
-**⚜️ French:**
-
-- Limestone Bricks: wall, stairs, slab, plate, edge, arrowslit and machicolation
-- Reinforced fences in diamond, including Limestone Brick and Dawn of Time's own footing
-- Black Wrought Iron Fence and Baluster in gold and diamond
+- Painted Rimmed Stone
+- Roman Window
+- Japanese Decorated Paper Window and Japanese Paper Wall Grid
+- Double Ring, Meander Small Frieze and Square Wave Small Frieze templates
 
 &nbsp;
 
-**🏰 German:**
+**🎨 Painting:**
 
-- Limestone Bricks Chimney and Limestone Brick Masonry
-- Wrought Iron Fence in gold and diamond
-
-&nbsp;
-
-**⛩️ Japanese:**
-
-- Timber Frames, their Pillars and Signs are now recoloured from Dawn of Time's spruce timber frame (from 1.20.1) instead of the charred spruce one
-- Flowery Paper Walls connect vertically with themselves, like Dawn of Time's 1.20.1 version
+- Painted Stone can now be painted: apply a template to each face
+- Painted Crenelation, Plastered Stone Friezes and Chiseled Plastered Stone can be painted with several dyes at once in the crafting table, with a 3D preview of the result
 
 &nbsp;
 
-**🛠️ Fixes:**
+**🔁 Changes:**
 
-- Reinforced Wrought Iron Fences now connect at corners and stack like Dawn of Time's own
-- Fixed the water in pools, faucets and water jets rendering solid or unevenly with shaders on NeoForge and Fabric (Fabric 1.20.1 with Sodium needs Indium)
-- Fixed a crash when stacking Reinforced Wrought Iron Fences vertically
-- Fixed 19 broken crafting recipes
+- The per-wood, per-stone and per-colour versions are now single blocks that change material or colour in place
+- Connected textures are now built into the mod
+- Jade and JEI support
+- You can now sit inside the pools
+- Added shader compatibility for the water
+- Only Dawn of Time is needed now: Beyond Vanilla and Fusion are no longer dependencies
+
+&nbsp;
+
+**⚠️ Warning:**
+
+- Many blocks from 1.0.3 will disappear from existing worlds: blocks were removed or merged, block ids were renamed and the mod id is now `dotea`. Back up your world before updating
+- A warning on the title screen reminds you to make backups after updating

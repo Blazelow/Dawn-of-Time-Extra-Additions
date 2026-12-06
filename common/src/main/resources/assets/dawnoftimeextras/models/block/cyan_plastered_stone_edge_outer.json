@@ -1,7 +1,0 @@
-{
-	"parent": "dawnoftimebuilder:block/general/small_plate_outer",
-	"textures": {
-		"top": "dawnoftimeextras:block/cyan_plastered_stone",
-		"frieze": "dawnoftimeextras:block/cyan_plastered_stone"
-	}
-}

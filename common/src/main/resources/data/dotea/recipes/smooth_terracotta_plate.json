@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:smooth_white_terracotta_plate"
+    }
+  ],
+  "result": {
+    "item": "dotea:roman_smooth_terracotta_plate"
+  }
+}

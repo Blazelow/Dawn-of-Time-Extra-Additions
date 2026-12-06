@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_column",
-  "textures": {
-    "end": "dawnoftimeextras:block/end_stone_pillar_top",
-    "side": "dawnoftimeextras:block/end_stone_pillar"
-  }
-}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "dawnoftimebuilder:reinforced_golden_wrought_iron_fence"
+    }
+  ],
+  "result": {
+    "item": "dotea:french_diamond_reinforced_wrought_iron_fence"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:stone_bricks_pool"
+    }
+  ],
+  "result": {
+    "item": "dotea:german_pool"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:limestone_baluster"
+    }
+  ],
+  "result": {
+    "item": "dotea:french_stone_baluster"
+  }
+}

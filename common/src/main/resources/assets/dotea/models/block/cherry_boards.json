@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "dotea:block/cherry_boards",
+        "side": "dotea:block/cherry_boards"
+    }
+}

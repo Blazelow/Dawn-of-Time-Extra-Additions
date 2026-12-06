@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/smooth_blue_terracotta",
-        "top": "dawnoftimeextras:block/smooth_blue_terracotta",
-        "side": "dawnoftimeextras:block/smooth_blue_terracotta"
-    }
-}

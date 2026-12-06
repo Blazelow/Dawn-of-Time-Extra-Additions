@@ -1,8 +1,0 @@
-{
-    "render_type": "minecraft:cutout",
-    "parent": "block/template_glass_pane_side",
-    "textures": {
-        "edge": "dawnoftimeextras:block/acacia_glass",
-        "pane": "dawnoftimeextras:block/acacia_glass"
-    }
-}

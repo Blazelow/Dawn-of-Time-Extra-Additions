@@ -32,6 +32,7 @@ public class HangingNorenFlagBlock extends Block {
                 .setValue(NEG, false).setValue(POS, false));
     }
 
+
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(AXIS, ABOVE, BELOW, NEG, POS);

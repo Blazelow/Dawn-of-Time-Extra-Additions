@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:roman_fresco_red"
+    }
+  ],
+  "result": {
+    "item": "dotea:roman_red_fresco"
+  }
+}

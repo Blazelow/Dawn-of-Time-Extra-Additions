@@ -1,8 +1,8 @@
 package com.blazelow.dawnoftimeextras;
 
+import net.minecraft.world.InteractionHand;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -21,6 +21,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import java.util.function.Predicate;
 
 public class ColumnBlock extends Block {
+
     public static final EnumProperty<VerticalConnection> VERTICAL_CONNECTION =
             EnumProperty.create("vertical_connection", VerticalConnection.class);
 
@@ -34,6 +35,7 @@ public class ColumnBlock extends Block {
         this.registerDefaultState(this.stateDefinition.any()
                 .setValue(VERTICAL_CONNECTION, VerticalConnection.NONE));
     }
+
 
     @Override
     public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
@@ -65,13 +67,21 @@ public class ColumnBlock extends Block {
                                      kin.test(level.getBlockState(pos.below())));
     }
 
-    @Override
-    public InteractionResult use(BlockState state, Level level, BlockPos pos,
-                                 Player player, InteractionHand hand, BlockHitResult hit) {
+    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos,
+                                            Player player, BlockHitResult hit) {
         if (player.isSecondaryUseActive()) {
             return ColumnGrowth.shrink(level, pos, player,
                     state.getValue(VERTICAL_CONNECTION) != VerticalConnection.NONE, kin);
         }
         return ColumnGrowth.grow(this, level, pos, player, this.defaultBlockState(), kin);
+    }
+
+    @Override
+    public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+        InteractionResult plain = useWithoutItem(state, level, pos, player, hit);
+        if (plain != InteractionResult.PASS) {
+            return plain;
+        }
+        return super.use(state, level, pos, player, hand, hit);
     }
 }

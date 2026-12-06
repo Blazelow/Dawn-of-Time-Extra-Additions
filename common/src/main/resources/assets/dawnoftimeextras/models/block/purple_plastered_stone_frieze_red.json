@@ -1,8 +1,0 @@
-{
-	"parent": "dawnoftimebuilder:block/general/plate",
-	"textures": {
-		"side": "dawnoftimebuilder:block/plastered_stone",
-		"top": "dawnoftimebuilder:block/plastered_stone_slab",
-		"frieze": "dawnoftimeextras:block/purple_plastered_stone_frieze_red"
-	}
-}

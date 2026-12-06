@@ -1,0 +1,3899 @@
+{
+  "variants": {
+    "material=stone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs"
+    },
+    "material=stone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs"
+    },
+    "material=stone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs"
+    },
+    "material=stone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs"
+    },
+    "material=stone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs"
+    },
+    "material=stone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/stone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=stone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=stone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs"
+    },
+    "material=andesite,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs"
+    },
+    "material=andesite,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs"
+    },
+    "material=andesite,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs"
+    },
+    "material=andesite,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs"
+    },
+    "material=andesite,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/andesite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/andesite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=andesite,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=andesite,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/andesite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs"
+    },
+    "material=basalt,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs"
+    },
+    "material=basalt,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs"
+    },
+    "material=basalt,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs"
+    },
+    "material=basalt,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs"
+    },
+    "material=basalt,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/basalt_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/basalt_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=basalt,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=basalt,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/basalt_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs"
+    },
+    "material=blackstone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs"
+    },
+    "material=blackstone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs"
+    },
+    "material=blackstone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs"
+    },
+    "material=blackstone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs"
+    },
+    "material=blackstone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/blackstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=blackstone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=blackstone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/blackstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs"
+    },
+    "material=calcite,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs"
+    },
+    "material=calcite,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs"
+    },
+    "material=calcite,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs"
+    },
+    "material=calcite,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs"
+    },
+    "material=calcite,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/calcite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/calcite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=calcite,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=calcite,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/calcite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs"
+    },
+    "material=dark_prismarine,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs"
+    },
+    "material=dark_prismarine,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs"
+    },
+    "material=dark_prismarine,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs"
+    },
+    "material=dark_prismarine,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs"
+    },
+    "material=dark_prismarine,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dark_prismarine,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs"
+    },
+    "material=deepslate,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs"
+    },
+    "material=deepslate,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs"
+    },
+    "material=deepslate,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs"
+    },
+    "material=deepslate,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs"
+    },
+    "material=deepslate,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/deepslate_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=deepslate,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=deepslate,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/deepslate_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs"
+    },
+    "material=diorite,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs"
+    },
+    "material=diorite,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs"
+    },
+    "material=diorite,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs"
+    },
+    "material=diorite,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs"
+    },
+    "material=diorite,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/diorite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/diorite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=diorite,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=diorite,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/diorite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs"
+    },
+    "material=dripstone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs"
+    },
+    "material=dripstone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs"
+    },
+    "material=dripstone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs"
+    },
+    "material=dripstone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs"
+    },
+    "material=dripstone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/dripstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=dripstone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=dripstone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/dripstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs"
+    },
+    "material=end_stone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs"
+    },
+    "material=end_stone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs"
+    },
+    "material=end_stone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs"
+    },
+    "material=end_stone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs"
+    },
+    "material=end_stone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/end_stone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=end_stone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=end_stone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/end_stone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs"
+    },
+    "material=granite,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs"
+    },
+    "material=granite,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs"
+    },
+    "material=granite,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs"
+    },
+    "material=granite,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs"
+    },
+    "material=granite,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/granite_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/granite_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=granite,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=granite,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/granite_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs"
+    },
+    "material=limestone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs"
+    },
+    "material=limestone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs"
+    },
+    "material=limestone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs"
+    },
+    "material=limestone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs"
+    },
+    "material=limestone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/limestone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/limestone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=limestone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=limestone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/limestone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs"
+    },
+    "material=netherrack,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs"
+    },
+    "material=netherrack,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs"
+    },
+    "material=netherrack,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs"
+    },
+    "material=netherrack,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs"
+    },
+    "material=netherrack,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/netherrack_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=netherrack,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=netherrack,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/netherrack_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs"
+    },
+    "material=prismarine,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs"
+    },
+    "material=prismarine,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs"
+    },
+    "material=prismarine,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs"
+    },
+    "material=prismarine,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs"
+    },
+    "material=prismarine,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/prismarine_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=prismarine,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=prismarine,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/prismarine_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs"
+    },
+    "material=purpur,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs"
+    },
+    "material=purpur,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs"
+    },
+    "material=purpur,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs"
+    },
+    "material=purpur,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs"
+    },
+    "material=purpur,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/purpur_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/purpur_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=purpur,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=purpur,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/purpur_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs"
+    },
+    "material=quartz,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs"
+    },
+    "material=quartz,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs"
+    },
+    "material=quartz,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs"
+    },
+    "material=quartz,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs"
+    },
+    "material=quartz,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/quartz_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/quartz_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=quartz,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=quartz,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/quartz_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs"
+    },
+    "material=red_sandstone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs"
+    },
+    "material=red_sandstone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs"
+    },
+    "material=red_sandstone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs"
+    },
+    "material=red_sandstone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs"
+    },
+    "material=red_sandstone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=red_sandstone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs"
+    },
+    "material=sandstone,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs"
+    },
+    "material=sandstone,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs"
+    },
+    "material=sandstone,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs"
+    },
+    "material=sandstone,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs"
+    },
+    "material=sandstone,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/sandstone_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=sandstone,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=sandstone,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/sandstone_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=bottom,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs"
+    },
+    "material=tuff,facing=west,half=bottom,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=bottom,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=bottom,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=bottom,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs"
+    },
+    "material=tuff,facing=west,half=bottom,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=bottom,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=bottom,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=bottom,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=bottom,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=bottom,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs"
+    },
+    "material=tuff,facing=north,half=bottom,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=bottom,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs"
+    },
+    "material=tuff,facing=west,half=bottom,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=bottom,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=bottom,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=bottom,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=bottom,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=bottom,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs"
+    },
+    "material=tuff,facing=north,half=bottom,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=top,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=top,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=top,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=top,shape=straight": {
+      "model": "dotea:block/tuff_bricks_masonry_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=top,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=top,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=top,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=top,shape=outer_right": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=top,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=top,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=top,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=top,shape=outer_left": {
+      "model": "dotea:block/tuff_bricks_masonry_outer_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=top,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=top,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=top,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=top,shape=inner_right": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=east,half=top,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=west,half=top,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 180,
+      "uvlock": true
+    },
+    "material=tuff,facing=south,half=top,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 90,
+      "uvlock": true
+    },
+    "material=tuff,facing=north,half=top,shape=inner_left": {
+      "model": "dotea:block/tuff_bricks_masonry_inner_stairs",
+      "x": 180,
+      "y": 270,
+      "uvlock": true
+    }
+  }
+}

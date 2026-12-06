@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:marble_fancy_fence"
+    }
+  ],
+  "result": {
+    "item": "dotea:roman_stone_fancy_fence"
+  }
+}

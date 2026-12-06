@@ -79,7 +79,7 @@ public class ExtraAdditionsCategoryButton extends Button {
         ExtraAdditionsCategory[] values = ExtraAdditionsCategory.values();
         Component[] tooltips = new Component[values.length];
         for (int i = 0; i < values.length; i++) {
-            tooltips[i] = Component.translatable("gui.dawnoftimebuilder." + values[i].dotName);
+            tooltips[i] = Component.translatable("gui.dotea.category." + values[i].dotName);
         }
         return tooltips;
     }

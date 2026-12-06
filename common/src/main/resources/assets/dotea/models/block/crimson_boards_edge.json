@@ -1,0 +1,7 @@
+{
+	"parent": "dawnoftimebuilder:block/general/small_plate",
+	"textures": {
+		"side": "dotea:block/crimson_boards",
+		"frieze": "dotea:block/crimson_boards"
+	}
+}

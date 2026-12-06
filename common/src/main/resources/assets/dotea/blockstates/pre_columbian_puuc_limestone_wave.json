@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "colour=white,painted_white=false": {"model": "dotea:block/puuc_original/painted_puuc_limestone_wave"},
+    "colour=white,painted_white=true": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=orange": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=magenta": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=light_blue": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=yellow": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=lime": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=pink": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=gray": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=light_gray": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=cyan": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=purple": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=blue": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=brown": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=green": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=red": {"model": "dotea:block/painted_puuc_limestone_wave"},
+    "colour=black": {"model": "dotea:block/painted_puuc_limestone_wave"}
+  }
+}

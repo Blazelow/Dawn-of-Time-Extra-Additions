@@ -1,0 +1,3842 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "up": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_up_trickle"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_down_trickle"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_bottom_trickle"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_top_trickle"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_bottom_trickle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_top_trickle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_bottom_trickle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_top_trickle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_bottom_trickle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/german/stone_bricks_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "stone"
+      },
+      "apply": {
+        "model": "dawnoftimebuilder:block/general/water/water_jet_north_top_trickle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/andesite_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "andesite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/basalt_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "basalt"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/blackstone_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "blackstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/calcite_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "calcite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/dark_prismarine_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "dark_prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/deepslate_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "deepslate"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/diorite_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "diorite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/dripstone_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "dripstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/end_stone_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "end_stone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/granite_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "granite"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/limestone_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "limestone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/netherrack_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "netherrack"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/prismarine_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "prismarine"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/purpur_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "purpur"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/quartz_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "quartz"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/red_sandstone_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "red_sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/sandstone_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "sandstone"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_down"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "bottom",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "north_state": "top",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top"
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "bottom",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east_state": "top",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "bottom",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south_state": "top",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "bottom",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/tuff_water_jet_north_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west_state": "top",
+        "activated": "true",
+        "material": "tuff"
+      },
+      "apply": {
+        "model": "dotea:block/water/jet_north_top",
+        "y": 270
+      }
+    }
+  ]
+}

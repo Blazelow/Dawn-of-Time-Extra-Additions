@@ -1,0 +1,1204 @@
+{
+  "variants": {
+    "material=stone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=stone,facing=north,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side"
+    },
+    "material=stone,facing=north,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top"
+    },
+    "material=stone,facing=north,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side"
+    },
+    "material=stone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=stone,facing=east,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=stone,facing=east,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=stone,facing=east,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=stone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=stone,facing=south,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=stone,facing=south,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=stone,facing=south,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=stone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=stone,facing=west,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=stone,facing=west,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=stone,facing=west,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=limestone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=limestone,facing=north,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side"
+    },
+    "material=limestone,facing=north,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top"
+    },
+    "material=limestone,facing=north,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side"
+    },
+    "material=limestone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=limestone,facing=east,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=limestone,facing=east,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=limestone,facing=east,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=limestone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=limestone,facing=south,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=limestone,facing=south,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=limestone,facing=south,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=limestone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=limestone,facing=west,attached=true,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=limestone,facing=west,attached=false,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=limestone,facing=west,attached=true,up=true": {
+      "model": "dawnoftimebuilder:block/german/lattice_stone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=andesite,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=andesite,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_bottom_side"
+    },
+    "material=andesite,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top"
+    },
+    "material=andesite,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top_side"
+    },
+    "material=andesite,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=andesite,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=andesite,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top",
+      "y": 90
+    },
+    "material=andesite,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=andesite,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=andesite,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=andesite,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top",
+      "y": 180
+    },
+    "material=andesite,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=andesite,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=andesite,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=andesite,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top",
+      "y": 270
+    },
+    "material=andesite,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_andesite_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=basalt,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=basalt,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_bottom_side"
+    },
+    "material=basalt,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top"
+    },
+    "material=basalt,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top_side"
+    },
+    "material=basalt,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=basalt,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=basalt,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top",
+      "y": 90
+    },
+    "material=basalt,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=basalt,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=basalt,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=basalt,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top",
+      "y": 180
+    },
+    "material=basalt,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=basalt,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=basalt,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=basalt,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top",
+      "y": 270
+    },
+    "material=basalt,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_basalt_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=blackstone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=blackstone,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_bottom_side"
+    },
+    "material=blackstone,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top"
+    },
+    "material=blackstone,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top_side"
+    },
+    "material=blackstone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=blackstone,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=blackstone,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=blackstone,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=blackstone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=blackstone,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=blackstone,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=blackstone,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=blackstone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=blackstone,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=blackstone,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=blackstone,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_blackstone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=calcite,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=calcite,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_bottom_side"
+    },
+    "material=calcite,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top"
+    },
+    "material=calcite,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top_side"
+    },
+    "material=calcite,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=calcite,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=calcite,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top",
+      "y": 90
+    },
+    "material=calcite,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=calcite,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=calcite,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=calcite,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top",
+      "y": 180
+    },
+    "material=calcite,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=calcite,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=calcite,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=calcite,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top",
+      "y": 270
+    },
+    "material=calcite,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_calcite_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=dark_prismarine,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_bottom_side"
+    },
+    "material=dark_prismarine,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top"
+    },
+    "material=dark_prismarine,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top_side"
+    },
+    "material=dark_prismarine,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_dark_prismarine_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=deepslate,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=deepslate,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_bottom_side"
+    },
+    "material=deepslate,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top"
+    },
+    "material=deepslate,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top_side"
+    },
+    "material=deepslate,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=deepslate,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=deepslate,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top",
+      "y": 90
+    },
+    "material=deepslate,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=deepslate,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=deepslate,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=deepslate,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top",
+      "y": 180
+    },
+    "material=deepslate,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=deepslate,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=deepslate,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=deepslate,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top",
+      "y": 270
+    },
+    "material=deepslate,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_deepslate_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=diorite,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=diorite,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_bottom_side"
+    },
+    "material=diorite,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top"
+    },
+    "material=diorite,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top_side"
+    },
+    "material=diorite,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=diorite,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=diorite,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top",
+      "y": 90
+    },
+    "material=diorite,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=diorite,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=diorite,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=diorite,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top",
+      "y": 180
+    },
+    "material=diorite,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=diorite,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=diorite,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=diorite,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top",
+      "y": 270
+    },
+    "material=diorite,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_diorite_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=dripstone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=dripstone,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_bottom_side"
+    },
+    "material=dripstone,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top"
+    },
+    "material=dripstone,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top_side"
+    },
+    "material=dripstone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=dripstone,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=dripstone,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=dripstone,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=dripstone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=dripstone,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=dripstone,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=dripstone,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=dripstone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=dripstone,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=dripstone,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=dripstone,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_dripstone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=end_stone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=end_stone,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_bottom_side"
+    },
+    "material=end_stone,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top"
+    },
+    "material=end_stone,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top_side"
+    },
+    "material=end_stone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=end_stone,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=end_stone,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=end_stone,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=end_stone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=end_stone,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=end_stone,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=end_stone,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=end_stone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=end_stone,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=end_stone,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=end_stone,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_end_stone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=granite,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=granite,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_bottom_side"
+    },
+    "material=granite,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top"
+    },
+    "material=granite,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top_side"
+    },
+    "material=granite,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=granite,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=granite,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top",
+      "y": 90
+    },
+    "material=granite,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=granite,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=granite,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=granite,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top",
+      "y": 180
+    },
+    "material=granite,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=granite,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=granite,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=granite,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top",
+      "y": 270
+    },
+    "material=granite,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_granite_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=netherrack,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=netherrack,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_bottom_side"
+    },
+    "material=netherrack,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top"
+    },
+    "material=netherrack,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top_side"
+    },
+    "material=netherrack,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=netherrack,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=netherrack,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top",
+      "y": 90
+    },
+    "material=netherrack,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=netherrack,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=netherrack,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=netherrack,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top",
+      "y": 180
+    },
+    "material=netherrack,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=netherrack,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=netherrack,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=netherrack,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top",
+      "y": 270
+    },
+    "material=netherrack,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_netherrack_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=prismarine,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=prismarine,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_bottom_side"
+    },
+    "material=prismarine,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top"
+    },
+    "material=prismarine,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top_side"
+    },
+    "material=prismarine,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=prismarine,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=prismarine,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top",
+      "y": 90
+    },
+    "material=prismarine,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=prismarine,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=prismarine,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=prismarine,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top",
+      "y": 180
+    },
+    "material=prismarine,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=prismarine,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=prismarine,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=prismarine,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top",
+      "y": 270
+    },
+    "material=prismarine,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_prismarine_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=purpur,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=purpur,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_bottom_side"
+    },
+    "material=purpur,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top"
+    },
+    "material=purpur,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top_side"
+    },
+    "material=purpur,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=purpur,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=purpur,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top",
+      "y": 90
+    },
+    "material=purpur,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=purpur,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=purpur,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=purpur,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top",
+      "y": 180
+    },
+    "material=purpur,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=purpur,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=purpur,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=purpur,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top",
+      "y": 270
+    },
+    "material=purpur,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_purpur_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=quartz,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=quartz,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side"
+    },
+    "material=quartz,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top"
+    },
+    "material=quartz,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side"
+    },
+    "material=quartz,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=quartz,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=quartz,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top",
+      "y": 90
+    },
+    "material=quartz,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=quartz,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=quartz,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=quartz,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top",
+      "y": 180
+    },
+    "material=quartz,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=quartz,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=quartz,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=quartz,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top",
+      "y": 270
+    },
+    "material=quartz,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=red_sandstone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=red_sandstone,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_bottom_side"
+    },
+    "material=red_sandstone,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top"
+    },
+    "material=red_sandstone,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top_side"
+    },
+    "material=red_sandstone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=red_sandstone,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=red_sandstone,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=red_sandstone,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=red_sandstone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=red_sandstone,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=red_sandstone,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=red_sandstone,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=red_sandstone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=red_sandstone,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=red_sandstone,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=red_sandstone,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_red_sandstone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=sandstone,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=sandstone,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_bottom_side"
+    },
+    "material=sandstone,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top"
+    },
+    "material=sandstone,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top_side"
+    },
+    "material=sandstone,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=sandstone,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=sandstone,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top",
+      "y": 90
+    },
+    "material=sandstone,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=sandstone,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=sandstone,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=sandstone,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top",
+      "y": 180
+    },
+    "material=sandstone,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=sandstone,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=sandstone,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=sandstone,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top",
+      "y": 270
+    },
+    "material=sandstone,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_sandstone_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=tuff,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=tuff,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_bottom_side"
+    },
+    "material=tuff,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top"
+    },
+    "material=tuff,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top_side"
+    },
+    "material=tuff,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=tuff,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=tuff,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top",
+      "y": 90
+    },
+    "material=tuff,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=tuff,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=tuff,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=tuff,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top",
+      "y": 180
+    },
+    "material=tuff,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=tuff,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=tuff,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=tuff,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top",
+      "y": 270
+    },
+    "material=tuff,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_tuff_bricks_window_side_top_side",
+      "y": 270
+    },
+    "material=marble,facing=north,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom"
+    },
+    "material=marble,facing=north,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side"
+    },
+    "material=marble,facing=north,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top"
+    },
+    "material=marble,facing=north,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side"
+    },
+    "material=marble,facing=east,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 90
+    },
+    "material=marble,facing=east,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side",
+      "y": 90
+    },
+    "material=marble,facing=east,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top",
+      "y": 90
+    },
+    "material=marble,facing=east,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side",
+      "y": 90
+    },
+    "material=marble,facing=south,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 180
+    },
+    "material=marble,facing=south,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side",
+      "y": 180
+    },
+    "material=marble,facing=south,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top",
+      "y": 180
+    },
+    "material=marble,facing=south,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side",
+      "y": 180
+    },
+    "material=marble,facing=west,attached=false,up=false": {
+      "model": "dawnoftimebuilder:block/german/lattice_window_side_bottom",
+      "y": 270
+    },
+    "material=marble,facing=west,attached=true,up=false": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_bottom_side",
+      "y": 270
+    },
+    "material=marble,facing=west,attached=false,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top",
+      "y": 270
+    },
+    "material=marble,facing=west,attached=true,up=true": {
+      "model": "dotea:block/lattice_quartz_bricks_window_side_top_side",
+      "y": 270
+    }
+  }
+}

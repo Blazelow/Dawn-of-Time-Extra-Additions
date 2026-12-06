@@ -15,7 +15,8 @@ import java.util.EnumMap;
 import java.util.Map;
 import java.util.function.Predicate;
 
-public class EdgeBlock extends CorneringBlock {
+public class EdgeBlock extends CorneringBlock implements net.minecraft.world.level.block.SimpleWaterloggedBlock {
+
     public static final EnumProperty<Half> HALF = BlockStateProperties.HALF;
 
     private static final Map<Direction, VoxelShape> BOTTOM = new EnumMap<>(Direction.class);
@@ -38,6 +39,7 @@ public class EdgeBlock extends CorneringBlock {
         super(properties);
         this.registerDefaultState(this.defaultBlockState().setValue(HALF, Half.BOTTOM));
     }
+
 
     @Override
     public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {

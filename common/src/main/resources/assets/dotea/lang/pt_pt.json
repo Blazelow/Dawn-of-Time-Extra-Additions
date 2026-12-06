@@ -1,0 +1,9 @@
+{
+  "dotea.removed.title": "A atualizar para Dawn of Time: Extra Additions %s!",
+  "dotea.removed.body": "Parece que podes estar a atualizar de uma versão antiga do Dawn of Time: Extra Additions! Muitos blocos foram removidos, juntos ou mudaram de nome.",
+  "dotea.removed.body2": "Faz cópias de segurança dos teus mundos antes de abrires qualquer um! Muitos blocos e itens de versões antigas vão simplesmente desaparecer!",
+  "dotea.removed.ok": "Entendido! Vou fazer cópias",
+  "dotea.jade.contains": "Contém:",
+  "config.jade.plugin_dotea.painted_stone_contents": "Conteúdo da pedra pintada",
+  "config.jade.plugin_dotea.material": "Material da pedra pintada"
+}

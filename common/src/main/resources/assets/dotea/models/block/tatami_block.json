@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "dotea:block/tatami_block_extendable_n0_s0_w0_e0",
+    "bottom": "dotea:block/tatami_block_extendable_n0_s0_w0_e0",
+    "side": "dotea:block/tatami_block_extendable_side_north_l0_r0",
+    "particle": "dotea:block/tatami_block_extendable_side_north_l0_r0"
+  }
+}

@@ -1,0 +1,1504 @@
+{
+  "variants": {
+    "material=stone,facing=east,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster",
+      "y": 270
+    },
+    "material=stone,facing=west,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster",
+      "y": 90
+    },
+    "material=stone,facing=south,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster"
+    },
+    "material=stone,facing=north,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster",
+      "y": 180
+    },
+    "material=stone,facing=east,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 270
+    },
+    "material=stone,facing=west,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 90
+    },
+    "material=stone,facing=south,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer"
+    },
+    "material=stone,facing=north,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 180
+    },
+    "material=stone,facing=east,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 180
+    },
+    "material=stone,facing=west,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer"
+    },
+    "material=stone,facing=south,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 270
+    },
+    "material=stone,facing=north,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 90
+    },
+    "material=stone,facing=east,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 270
+    },
+    "material=stone,facing=west,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 90
+    },
+    "material=stone,facing=south,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner"
+    },
+    "material=stone,facing=north,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 180
+    },
+    "material=stone,facing=east,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 180
+    },
+    "material=stone,facing=west,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner"
+    },
+    "material=stone,facing=south,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 270
+    },
+    "material=stone,facing=north,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 90
+    },
+    "material=limestone,facing=east,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster",
+      "y": 270
+    },
+    "material=limestone,facing=west,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster",
+      "y": 90
+    },
+    "material=limestone,facing=south,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster"
+    },
+    "material=limestone,facing=north,shape=straight": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster",
+      "y": 180
+    },
+    "material=limestone,facing=east,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 270
+    },
+    "material=limestone,facing=west,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 90
+    },
+    "material=limestone,facing=south,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer"
+    },
+    "material=limestone,facing=north,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 180
+    },
+    "material=limestone,facing=east,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 180
+    },
+    "material=limestone,facing=west,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer"
+    },
+    "material=limestone,facing=south,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 270
+    },
+    "material=limestone,facing=north,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_outer",
+      "y": 90
+    },
+    "material=limestone,facing=east,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 270
+    },
+    "material=limestone,facing=west,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 90
+    },
+    "material=limestone,facing=south,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner"
+    },
+    "material=limestone,facing=north,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 180
+    },
+    "material=limestone,facing=east,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 180
+    },
+    "material=limestone,facing=west,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner"
+    },
+    "material=limestone,facing=south,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 270
+    },
+    "material=limestone,facing=north,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/french/limestone_baluster_inner",
+      "y": 90
+    },
+    "material=andesite,facing=south,shape=straight": {
+      "model": "dotea:block/andesite_baluster"
+    },
+    "material=andesite,facing=south,shape=inner_left": {
+      "model": "dotea:block/andesite_baluster_inner",
+      "y": 270
+    },
+    "material=andesite,facing=south,shape=inner_right": {
+      "model": "dotea:block/andesite_baluster_inner"
+    },
+    "material=andesite,facing=south,shape=outer_left": {
+      "model": "dotea:block/andesite_baluster_outer",
+      "y": 270
+    },
+    "material=andesite,facing=south,shape=outer_right": {
+      "model": "dotea:block/andesite_baluster_outer"
+    },
+    "material=andesite,facing=west,shape=straight": {
+      "model": "dotea:block/andesite_baluster",
+      "y": 90
+    },
+    "material=andesite,facing=west,shape=inner_left": {
+      "model": "dotea:block/andesite_baluster_inner"
+    },
+    "material=andesite,facing=west,shape=inner_right": {
+      "model": "dotea:block/andesite_baluster_inner",
+      "y": 90
+    },
+    "material=andesite,facing=west,shape=outer_left": {
+      "model": "dotea:block/andesite_baluster_outer"
+    },
+    "material=andesite,facing=west,shape=outer_right": {
+      "model": "dotea:block/andesite_baluster_outer",
+      "y": 90
+    },
+    "material=andesite,facing=north,shape=straight": {
+      "model": "dotea:block/andesite_baluster",
+      "y": 180
+    },
+    "material=andesite,facing=north,shape=inner_left": {
+      "model": "dotea:block/andesite_baluster_inner",
+      "y": 90
+    },
+    "material=andesite,facing=north,shape=inner_right": {
+      "model": "dotea:block/andesite_baluster_inner",
+      "y": 180
+    },
+    "material=andesite,facing=north,shape=outer_left": {
+      "model": "dotea:block/andesite_baluster_outer",
+      "y": 90
+    },
+    "material=andesite,facing=north,shape=outer_right": {
+      "model": "dotea:block/andesite_baluster_outer",
+      "y": 180
+    },
+    "material=andesite,facing=east,shape=straight": {
+      "model": "dotea:block/andesite_baluster",
+      "y": 270
+    },
+    "material=andesite,facing=east,shape=inner_left": {
+      "model": "dotea:block/andesite_baluster_inner",
+      "y": 180
+    },
+    "material=andesite,facing=east,shape=inner_right": {
+      "model": "dotea:block/andesite_baluster_inner",
+      "y": 270
+    },
+    "material=andesite,facing=east,shape=outer_left": {
+      "model": "dotea:block/andesite_baluster_outer",
+      "y": 180
+    },
+    "material=andesite,facing=east,shape=outer_right": {
+      "model": "dotea:block/andesite_baluster_outer",
+      "y": 270
+    },
+    "material=basalt,facing=south,shape=straight": {
+      "model": "dotea:block/basalt_baluster"
+    },
+    "material=basalt,facing=south,shape=inner_left": {
+      "model": "dotea:block/basalt_baluster_inner",
+      "y": 270
+    },
+    "material=basalt,facing=south,shape=inner_right": {
+      "model": "dotea:block/basalt_baluster_inner"
+    },
+    "material=basalt,facing=south,shape=outer_left": {
+      "model": "dotea:block/basalt_baluster_outer",
+      "y": 270
+    },
+    "material=basalt,facing=south,shape=outer_right": {
+      "model": "dotea:block/basalt_baluster_outer"
+    },
+    "material=basalt,facing=west,shape=straight": {
+      "model": "dotea:block/basalt_baluster",
+      "y": 90
+    },
+    "material=basalt,facing=west,shape=inner_left": {
+      "model": "dotea:block/basalt_baluster_inner"
+    },
+    "material=basalt,facing=west,shape=inner_right": {
+      "model": "dotea:block/basalt_baluster_inner",
+      "y": 90
+    },
+    "material=basalt,facing=west,shape=outer_left": {
+      "model": "dotea:block/basalt_baluster_outer"
+    },
+    "material=basalt,facing=west,shape=outer_right": {
+      "model": "dotea:block/basalt_baluster_outer",
+      "y": 90
+    },
+    "material=basalt,facing=north,shape=straight": {
+      "model": "dotea:block/basalt_baluster",
+      "y": 180
+    },
+    "material=basalt,facing=north,shape=inner_left": {
+      "model": "dotea:block/basalt_baluster_inner",
+      "y": 90
+    },
+    "material=basalt,facing=north,shape=inner_right": {
+      "model": "dotea:block/basalt_baluster_inner",
+      "y": 180
+    },
+    "material=basalt,facing=north,shape=outer_left": {
+      "model": "dotea:block/basalt_baluster_outer",
+      "y": 90
+    },
+    "material=basalt,facing=north,shape=outer_right": {
+      "model": "dotea:block/basalt_baluster_outer",
+      "y": 180
+    },
+    "material=basalt,facing=east,shape=straight": {
+      "model": "dotea:block/basalt_baluster",
+      "y": 270
+    },
+    "material=basalt,facing=east,shape=inner_left": {
+      "model": "dotea:block/basalt_baluster_inner",
+      "y": 180
+    },
+    "material=basalt,facing=east,shape=inner_right": {
+      "model": "dotea:block/basalt_baluster_inner",
+      "y": 270
+    },
+    "material=basalt,facing=east,shape=outer_left": {
+      "model": "dotea:block/basalt_baluster_outer",
+      "y": 180
+    },
+    "material=basalt,facing=east,shape=outer_right": {
+      "model": "dotea:block/basalt_baluster_outer",
+      "y": 270
+    },
+    "material=blackstone,facing=south,shape=straight": {
+      "model": "dotea:block/blackstone_baluster"
+    },
+    "material=blackstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/blackstone_baluster_inner",
+      "y": 270
+    },
+    "material=blackstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/blackstone_baluster_inner"
+    },
+    "material=blackstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/blackstone_baluster_outer",
+      "y": 270
+    },
+    "material=blackstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/blackstone_baluster_outer"
+    },
+    "material=blackstone,facing=west,shape=straight": {
+      "model": "dotea:block/blackstone_baluster",
+      "y": 90
+    },
+    "material=blackstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/blackstone_baluster_inner"
+    },
+    "material=blackstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/blackstone_baluster_inner",
+      "y": 90
+    },
+    "material=blackstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/blackstone_baluster_outer"
+    },
+    "material=blackstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/blackstone_baluster_outer",
+      "y": 90
+    },
+    "material=blackstone,facing=north,shape=straight": {
+      "model": "dotea:block/blackstone_baluster",
+      "y": 180
+    },
+    "material=blackstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/blackstone_baluster_inner",
+      "y": 90
+    },
+    "material=blackstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/blackstone_baluster_inner",
+      "y": 180
+    },
+    "material=blackstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/blackstone_baluster_outer",
+      "y": 90
+    },
+    "material=blackstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/blackstone_baluster_outer",
+      "y": 180
+    },
+    "material=blackstone,facing=east,shape=straight": {
+      "model": "dotea:block/blackstone_baluster",
+      "y": 270
+    },
+    "material=blackstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/blackstone_baluster_inner",
+      "y": 180
+    },
+    "material=blackstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/blackstone_baluster_inner",
+      "y": 270
+    },
+    "material=blackstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/blackstone_baluster_outer",
+      "y": 180
+    },
+    "material=blackstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/blackstone_baluster_outer",
+      "y": 270
+    },
+    "material=calcite,facing=south,shape=straight": {
+      "model": "dotea:block/calcite_baluster"
+    },
+    "material=calcite,facing=south,shape=inner_left": {
+      "model": "dotea:block/calcite_baluster_inner",
+      "y": 270
+    },
+    "material=calcite,facing=south,shape=inner_right": {
+      "model": "dotea:block/calcite_baluster_inner"
+    },
+    "material=calcite,facing=south,shape=outer_left": {
+      "model": "dotea:block/calcite_baluster_outer",
+      "y": 270
+    },
+    "material=calcite,facing=south,shape=outer_right": {
+      "model": "dotea:block/calcite_baluster_outer"
+    },
+    "material=calcite,facing=west,shape=straight": {
+      "model": "dotea:block/calcite_baluster",
+      "y": 90
+    },
+    "material=calcite,facing=west,shape=inner_left": {
+      "model": "dotea:block/calcite_baluster_inner"
+    },
+    "material=calcite,facing=west,shape=inner_right": {
+      "model": "dotea:block/calcite_baluster_inner",
+      "y": 90
+    },
+    "material=calcite,facing=west,shape=outer_left": {
+      "model": "dotea:block/calcite_baluster_outer"
+    },
+    "material=calcite,facing=west,shape=outer_right": {
+      "model": "dotea:block/calcite_baluster_outer",
+      "y": 90
+    },
+    "material=calcite,facing=north,shape=straight": {
+      "model": "dotea:block/calcite_baluster",
+      "y": 180
+    },
+    "material=calcite,facing=north,shape=inner_left": {
+      "model": "dotea:block/calcite_baluster_inner",
+      "y": 90
+    },
+    "material=calcite,facing=north,shape=inner_right": {
+      "model": "dotea:block/calcite_baluster_inner",
+      "y": 180
+    },
+    "material=calcite,facing=north,shape=outer_left": {
+      "model": "dotea:block/calcite_baluster_outer",
+      "y": 90
+    },
+    "material=calcite,facing=north,shape=outer_right": {
+      "model": "dotea:block/calcite_baluster_outer",
+      "y": 180
+    },
+    "material=calcite,facing=east,shape=straight": {
+      "model": "dotea:block/calcite_baluster",
+      "y": 270
+    },
+    "material=calcite,facing=east,shape=inner_left": {
+      "model": "dotea:block/calcite_baluster_inner",
+      "y": 180
+    },
+    "material=calcite,facing=east,shape=inner_right": {
+      "model": "dotea:block/calcite_baluster_inner",
+      "y": 270
+    },
+    "material=calcite,facing=east,shape=outer_left": {
+      "model": "dotea:block/calcite_baluster_outer",
+      "y": 180
+    },
+    "material=calcite,facing=east,shape=outer_right": {
+      "model": "dotea:block/calcite_baluster_outer",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=south,shape=straight": {
+      "model": "dotea:block/dark_prismarine_baluster"
+    },
+    "material=dark_prismarine,facing=south,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_baluster_inner",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=south,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_baluster_inner"
+    },
+    "material=dark_prismarine,facing=south,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_baluster_outer",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=south,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_baluster_outer"
+    },
+    "material=dark_prismarine,facing=west,shape=straight": {
+      "model": "dotea:block/dark_prismarine_baluster",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=west,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_baluster_inner"
+    },
+    "material=dark_prismarine,facing=west,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_baluster_inner",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=west,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_baluster_outer"
+    },
+    "material=dark_prismarine,facing=west,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_baluster_outer",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=north,shape=straight": {
+      "model": "dotea:block/dark_prismarine_baluster",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=north,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_baluster_inner",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=north,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_baluster_inner",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=north,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_baluster_outer",
+      "y": 90
+    },
+    "material=dark_prismarine,facing=north,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_baluster_outer",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=east,shape=straight": {
+      "model": "dotea:block/dark_prismarine_baluster",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=east,shape=inner_left": {
+      "model": "dotea:block/dark_prismarine_baluster_inner",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=east,shape=inner_right": {
+      "model": "dotea:block/dark_prismarine_baluster_inner",
+      "y": 270
+    },
+    "material=dark_prismarine,facing=east,shape=outer_left": {
+      "model": "dotea:block/dark_prismarine_baluster_outer",
+      "y": 180
+    },
+    "material=dark_prismarine,facing=east,shape=outer_right": {
+      "model": "dotea:block/dark_prismarine_baluster_outer",
+      "y": 270
+    },
+    "material=deepslate,facing=south,shape=straight": {
+      "model": "dotea:block/deepslate_baluster"
+    },
+    "material=deepslate,facing=south,shape=inner_left": {
+      "model": "dotea:block/deepslate_baluster_inner",
+      "y": 270
+    },
+    "material=deepslate,facing=south,shape=inner_right": {
+      "model": "dotea:block/deepslate_baluster_inner"
+    },
+    "material=deepslate,facing=south,shape=outer_left": {
+      "model": "dotea:block/deepslate_baluster_outer",
+      "y": 270
+    },
+    "material=deepslate,facing=south,shape=outer_right": {
+      "model": "dotea:block/deepslate_baluster_outer"
+    },
+    "material=deepslate,facing=west,shape=straight": {
+      "model": "dotea:block/deepslate_baluster",
+      "y": 90
+    },
+    "material=deepslate,facing=west,shape=inner_left": {
+      "model": "dotea:block/deepslate_baluster_inner"
+    },
+    "material=deepslate,facing=west,shape=inner_right": {
+      "model": "dotea:block/deepslate_baluster_inner",
+      "y": 90
+    },
+    "material=deepslate,facing=west,shape=outer_left": {
+      "model": "dotea:block/deepslate_baluster_outer"
+    },
+    "material=deepslate,facing=west,shape=outer_right": {
+      "model": "dotea:block/deepslate_baluster_outer",
+      "y": 90
+    },
+    "material=deepslate,facing=north,shape=straight": {
+      "model": "dotea:block/deepslate_baluster",
+      "y": 180
+    },
+    "material=deepslate,facing=north,shape=inner_left": {
+      "model": "dotea:block/deepslate_baluster_inner",
+      "y": 90
+    },
+    "material=deepslate,facing=north,shape=inner_right": {
+      "model": "dotea:block/deepslate_baluster_inner",
+      "y": 180
+    },
+    "material=deepslate,facing=north,shape=outer_left": {
+      "model": "dotea:block/deepslate_baluster_outer",
+      "y": 90
+    },
+    "material=deepslate,facing=north,shape=outer_right": {
+      "model": "dotea:block/deepslate_baluster_outer",
+      "y": 180
+    },
+    "material=deepslate,facing=east,shape=straight": {
+      "model": "dotea:block/deepslate_baluster",
+      "y": 270
+    },
+    "material=deepslate,facing=east,shape=inner_left": {
+      "model": "dotea:block/deepslate_baluster_inner",
+      "y": 180
+    },
+    "material=deepslate,facing=east,shape=inner_right": {
+      "model": "dotea:block/deepslate_baluster_inner",
+      "y": 270
+    },
+    "material=deepslate,facing=east,shape=outer_left": {
+      "model": "dotea:block/deepslate_baluster_outer",
+      "y": 180
+    },
+    "material=deepslate,facing=east,shape=outer_right": {
+      "model": "dotea:block/deepslate_baluster_outer",
+      "y": 270
+    },
+    "material=diorite,facing=south,shape=straight": {
+      "model": "dotea:block/diorite_baluster"
+    },
+    "material=diorite,facing=south,shape=inner_left": {
+      "model": "dotea:block/diorite_baluster_inner",
+      "y": 270
+    },
+    "material=diorite,facing=south,shape=inner_right": {
+      "model": "dotea:block/diorite_baluster_inner"
+    },
+    "material=diorite,facing=south,shape=outer_left": {
+      "model": "dotea:block/diorite_baluster_outer",
+      "y": 270
+    },
+    "material=diorite,facing=south,shape=outer_right": {
+      "model": "dotea:block/diorite_baluster_outer"
+    },
+    "material=diorite,facing=west,shape=straight": {
+      "model": "dotea:block/diorite_baluster",
+      "y": 90
+    },
+    "material=diorite,facing=west,shape=inner_left": {
+      "model": "dotea:block/diorite_baluster_inner"
+    },
+    "material=diorite,facing=west,shape=inner_right": {
+      "model": "dotea:block/diorite_baluster_inner",
+      "y": 90
+    },
+    "material=diorite,facing=west,shape=outer_left": {
+      "model": "dotea:block/diorite_baluster_outer"
+    },
+    "material=diorite,facing=west,shape=outer_right": {
+      "model": "dotea:block/diorite_baluster_outer",
+      "y": 90
+    },
+    "material=diorite,facing=north,shape=straight": {
+      "model": "dotea:block/diorite_baluster",
+      "y": 180
+    },
+    "material=diorite,facing=north,shape=inner_left": {
+      "model": "dotea:block/diorite_baluster_inner",
+      "y": 90
+    },
+    "material=diorite,facing=north,shape=inner_right": {
+      "model": "dotea:block/diorite_baluster_inner",
+      "y": 180
+    },
+    "material=diorite,facing=north,shape=outer_left": {
+      "model": "dotea:block/diorite_baluster_outer",
+      "y": 90
+    },
+    "material=diorite,facing=north,shape=outer_right": {
+      "model": "dotea:block/diorite_baluster_outer",
+      "y": 180
+    },
+    "material=diorite,facing=east,shape=straight": {
+      "model": "dotea:block/diorite_baluster",
+      "y": 270
+    },
+    "material=diorite,facing=east,shape=inner_left": {
+      "model": "dotea:block/diorite_baluster_inner",
+      "y": 180
+    },
+    "material=diorite,facing=east,shape=inner_right": {
+      "model": "dotea:block/diorite_baluster_inner",
+      "y": 270
+    },
+    "material=diorite,facing=east,shape=outer_left": {
+      "model": "dotea:block/diorite_baluster_outer",
+      "y": 180
+    },
+    "material=diorite,facing=east,shape=outer_right": {
+      "model": "dotea:block/diorite_baluster_outer",
+      "y": 270
+    },
+    "material=dripstone,facing=south,shape=straight": {
+      "model": "dotea:block/dripstone_baluster"
+    },
+    "material=dripstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/dripstone_baluster_inner",
+      "y": 270
+    },
+    "material=dripstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/dripstone_baluster_inner"
+    },
+    "material=dripstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/dripstone_baluster_outer",
+      "y": 270
+    },
+    "material=dripstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/dripstone_baluster_outer"
+    },
+    "material=dripstone,facing=west,shape=straight": {
+      "model": "dotea:block/dripstone_baluster",
+      "y": 90
+    },
+    "material=dripstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/dripstone_baluster_inner"
+    },
+    "material=dripstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/dripstone_baluster_inner",
+      "y": 90
+    },
+    "material=dripstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/dripstone_baluster_outer"
+    },
+    "material=dripstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/dripstone_baluster_outer",
+      "y": 90
+    },
+    "material=dripstone,facing=north,shape=straight": {
+      "model": "dotea:block/dripstone_baluster",
+      "y": 180
+    },
+    "material=dripstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/dripstone_baluster_inner",
+      "y": 90
+    },
+    "material=dripstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/dripstone_baluster_inner",
+      "y": 180
+    },
+    "material=dripstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/dripstone_baluster_outer",
+      "y": 90
+    },
+    "material=dripstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/dripstone_baluster_outer",
+      "y": 180
+    },
+    "material=dripstone,facing=east,shape=straight": {
+      "model": "dotea:block/dripstone_baluster",
+      "y": 270
+    },
+    "material=dripstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/dripstone_baluster_inner",
+      "y": 180
+    },
+    "material=dripstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/dripstone_baluster_inner",
+      "y": 270
+    },
+    "material=dripstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/dripstone_baluster_outer",
+      "y": 180
+    },
+    "material=dripstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/dripstone_baluster_outer",
+      "y": 270
+    },
+    "material=end_stone,facing=south,shape=straight": {
+      "model": "dotea:block/end_stone_baluster"
+    },
+    "material=end_stone,facing=south,shape=inner_left": {
+      "model": "dotea:block/end_stone_baluster_inner",
+      "y": 270
+    },
+    "material=end_stone,facing=south,shape=inner_right": {
+      "model": "dotea:block/end_stone_baluster_inner"
+    },
+    "material=end_stone,facing=south,shape=outer_left": {
+      "model": "dotea:block/end_stone_baluster_outer",
+      "y": 270
+    },
+    "material=end_stone,facing=south,shape=outer_right": {
+      "model": "dotea:block/end_stone_baluster_outer"
+    },
+    "material=end_stone,facing=west,shape=straight": {
+      "model": "dotea:block/end_stone_baluster",
+      "y": 90
+    },
+    "material=end_stone,facing=west,shape=inner_left": {
+      "model": "dotea:block/end_stone_baluster_inner"
+    },
+    "material=end_stone,facing=west,shape=inner_right": {
+      "model": "dotea:block/end_stone_baluster_inner",
+      "y": 90
+    },
+    "material=end_stone,facing=west,shape=outer_left": {
+      "model": "dotea:block/end_stone_baluster_outer"
+    },
+    "material=end_stone,facing=west,shape=outer_right": {
+      "model": "dotea:block/end_stone_baluster_outer",
+      "y": 90
+    },
+    "material=end_stone,facing=north,shape=straight": {
+      "model": "dotea:block/end_stone_baluster",
+      "y": 180
+    },
+    "material=end_stone,facing=north,shape=inner_left": {
+      "model": "dotea:block/end_stone_baluster_inner",
+      "y": 90
+    },
+    "material=end_stone,facing=north,shape=inner_right": {
+      "model": "dotea:block/end_stone_baluster_inner",
+      "y": 180
+    },
+    "material=end_stone,facing=north,shape=outer_left": {
+      "model": "dotea:block/end_stone_baluster_outer",
+      "y": 90
+    },
+    "material=end_stone,facing=north,shape=outer_right": {
+      "model": "dotea:block/end_stone_baluster_outer",
+      "y": 180
+    },
+    "material=end_stone,facing=east,shape=straight": {
+      "model": "dotea:block/end_stone_baluster",
+      "y": 270
+    },
+    "material=end_stone,facing=east,shape=inner_left": {
+      "model": "dotea:block/end_stone_baluster_inner",
+      "y": 180
+    },
+    "material=end_stone,facing=east,shape=inner_right": {
+      "model": "dotea:block/end_stone_baluster_inner",
+      "y": 270
+    },
+    "material=end_stone,facing=east,shape=outer_left": {
+      "model": "dotea:block/end_stone_baluster_outer",
+      "y": 180
+    },
+    "material=end_stone,facing=east,shape=outer_right": {
+      "model": "dotea:block/end_stone_baluster_outer",
+      "y": 270
+    },
+    "material=granite,facing=south,shape=straight": {
+      "model": "dotea:block/granite_baluster"
+    },
+    "material=granite,facing=south,shape=inner_left": {
+      "model": "dotea:block/granite_baluster_inner",
+      "y": 270
+    },
+    "material=granite,facing=south,shape=inner_right": {
+      "model": "dotea:block/granite_baluster_inner"
+    },
+    "material=granite,facing=south,shape=outer_left": {
+      "model": "dotea:block/granite_baluster_outer",
+      "y": 270
+    },
+    "material=granite,facing=south,shape=outer_right": {
+      "model": "dotea:block/granite_baluster_outer"
+    },
+    "material=granite,facing=west,shape=straight": {
+      "model": "dotea:block/granite_baluster",
+      "y": 90
+    },
+    "material=granite,facing=west,shape=inner_left": {
+      "model": "dotea:block/granite_baluster_inner"
+    },
+    "material=granite,facing=west,shape=inner_right": {
+      "model": "dotea:block/granite_baluster_inner",
+      "y": 90
+    },
+    "material=granite,facing=west,shape=outer_left": {
+      "model": "dotea:block/granite_baluster_outer"
+    },
+    "material=granite,facing=west,shape=outer_right": {
+      "model": "dotea:block/granite_baluster_outer",
+      "y": 90
+    },
+    "material=granite,facing=north,shape=straight": {
+      "model": "dotea:block/granite_baluster",
+      "y": 180
+    },
+    "material=granite,facing=north,shape=inner_left": {
+      "model": "dotea:block/granite_baluster_inner",
+      "y": 90
+    },
+    "material=granite,facing=north,shape=inner_right": {
+      "model": "dotea:block/granite_baluster_inner",
+      "y": 180
+    },
+    "material=granite,facing=north,shape=outer_left": {
+      "model": "dotea:block/granite_baluster_outer",
+      "y": 90
+    },
+    "material=granite,facing=north,shape=outer_right": {
+      "model": "dotea:block/granite_baluster_outer",
+      "y": 180
+    },
+    "material=granite,facing=east,shape=straight": {
+      "model": "dotea:block/granite_baluster",
+      "y": 270
+    },
+    "material=granite,facing=east,shape=inner_left": {
+      "model": "dotea:block/granite_baluster_inner",
+      "y": 180
+    },
+    "material=granite,facing=east,shape=inner_right": {
+      "model": "dotea:block/granite_baluster_inner",
+      "y": 270
+    },
+    "material=granite,facing=east,shape=outer_left": {
+      "model": "dotea:block/granite_baluster_outer",
+      "y": 180
+    },
+    "material=granite,facing=east,shape=outer_right": {
+      "model": "dotea:block/granite_baluster_outer",
+      "y": 270
+    },
+    "material=netherrack,facing=south,shape=straight": {
+      "model": "dotea:block/netherrack_baluster"
+    },
+    "material=netherrack,facing=south,shape=inner_left": {
+      "model": "dotea:block/netherrack_baluster_inner",
+      "y": 270
+    },
+    "material=netherrack,facing=south,shape=inner_right": {
+      "model": "dotea:block/netherrack_baluster_inner"
+    },
+    "material=netherrack,facing=south,shape=outer_left": {
+      "model": "dotea:block/netherrack_baluster_outer",
+      "y": 270
+    },
+    "material=netherrack,facing=south,shape=outer_right": {
+      "model": "dotea:block/netherrack_baluster_outer"
+    },
+    "material=netherrack,facing=west,shape=straight": {
+      "model": "dotea:block/netherrack_baluster",
+      "y": 90
+    },
+    "material=netherrack,facing=west,shape=inner_left": {
+      "model": "dotea:block/netherrack_baluster_inner"
+    },
+    "material=netherrack,facing=west,shape=inner_right": {
+      "model": "dotea:block/netherrack_baluster_inner",
+      "y": 90
+    },
+    "material=netherrack,facing=west,shape=outer_left": {
+      "model": "dotea:block/netherrack_baluster_outer"
+    },
+    "material=netherrack,facing=west,shape=outer_right": {
+      "model": "dotea:block/netherrack_baluster_outer",
+      "y": 90
+    },
+    "material=netherrack,facing=north,shape=straight": {
+      "model": "dotea:block/netherrack_baluster",
+      "y": 180
+    },
+    "material=netherrack,facing=north,shape=inner_left": {
+      "model": "dotea:block/netherrack_baluster_inner",
+      "y": 90
+    },
+    "material=netherrack,facing=north,shape=inner_right": {
+      "model": "dotea:block/netherrack_baluster_inner",
+      "y": 180
+    },
+    "material=netherrack,facing=north,shape=outer_left": {
+      "model": "dotea:block/netherrack_baluster_outer",
+      "y": 90
+    },
+    "material=netherrack,facing=north,shape=outer_right": {
+      "model": "dotea:block/netherrack_baluster_outer",
+      "y": 180
+    },
+    "material=netherrack,facing=east,shape=straight": {
+      "model": "dotea:block/netherrack_baluster",
+      "y": 270
+    },
+    "material=netherrack,facing=east,shape=inner_left": {
+      "model": "dotea:block/netherrack_baluster_inner",
+      "y": 180
+    },
+    "material=netherrack,facing=east,shape=inner_right": {
+      "model": "dotea:block/netherrack_baluster_inner",
+      "y": 270
+    },
+    "material=netherrack,facing=east,shape=outer_left": {
+      "model": "dotea:block/netherrack_baluster_outer",
+      "y": 180
+    },
+    "material=netherrack,facing=east,shape=outer_right": {
+      "model": "dotea:block/netherrack_baluster_outer",
+      "y": 270
+    },
+    "material=prismarine,facing=south,shape=straight": {
+      "model": "dotea:block/prismarine_baluster"
+    },
+    "material=prismarine,facing=south,shape=inner_left": {
+      "model": "dotea:block/prismarine_baluster_inner",
+      "y": 270
+    },
+    "material=prismarine,facing=south,shape=inner_right": {
+      "model": "dotea:block/prismarine_baluster_inner"
+    },
+    "material=prismarine,facing=south,shape=outer_left": {
+      "model": "dotea:block/prismarine_baluster_outer",
+      "y": 270
+    },
+    "material=prismarine,facing=south,shape=outer_right": {
+      "model": "dotea:block/prismarine_baluster_outer"
+    },
+    "material=prismarine,facing=west,shape=straight": {
+      "model": "dotea:block/prismarine_baluster",
+      "y": 90
+    },
+    "material=prismarine,facing=west,shape=inner_left": {
+      "model": "dotea:block/prismarine_baluster_inner"
+    },
+    "material=prismarine,facing=west,shape=inner_right": {
+      "model": "dotea:block/prismarine_baluster_inner",
+      "y": 90
+    },
+    "material=prismarine,facing=west,shape=outer_left": {
+      "model": "dotea:block/prismarine_baluster_outer"
+    },
+    "material=prismarine,facing=west,shape=outer_right": {
+      "model": "dotea:block/prismarine_baluster_outer",
+      "y": 90
+    },
+    "material=prismarine,facing=north,shape=straight": {
+      "model": "dotea:block/prismarine_baluster",
+      "y": 180
+    },
+    "material=prismarine,facing=north,shape=inner_left": {
+      "model": "dotea:block/prismarine_baluster_inner",
+      "y": 90
+    },
+    "material=prismarine,facing=north,shape=inner_right": {
+      "model": "dotea:block/prismarine_baluster_inner",
+      "y": 180
+    },
+    "material=prismarine,facing=north,shape=outer_left": {
+      "model": "dotea:block/prismarine_baluster_outer",
+      "y": 90
+    },
+    "material=prismarine,facing=north,shape=outer_right": {
+      "model": "dotea:block/prismarine_baluster_outer",
+      "y": 180
+    },
+    "material=prismarine,facing=east,shape=straight": {
+      "model": "dotea:block/prismarine_baluster",
+      "y": 270
+    },
+    "material=prismarine,facing=east,shape=inner_left": {
+      "model": "dotea:block/prismarine_baluster_inner",
+      "y": 180
+    },
+    "material=prismarine,facing=east,shape=inner_right": {
+      "model": "dotea:block/prismarine_baluster_inner",
+      "y": 270
+    },
+    "material=prismarine,facing=east,shape=outer_left": {
+      "model": "dotea:block/prismarine_baluster_outer",
+      "y": 180
+    },
+    "material=prismarine,facing=east,shape=outer_right": {
+      "model": "dotea:block/prismarine_baluster_outer",
+      "y": 270
+    },
+    "material=purpur,facing=south,shape=straight": {
+      "model": "dotea:block/purpur_baluster"
+    },
+    "material=purpur,facing=south,shape=inner_left": {
+      "model": "dotea:block/purpur_baluster_inner",
+      "y": 270
+    },
+    "material=purpur,facing=south,shape=inner_right": {
+      "model": "dotea:block/purpur_baluster_inner"
+    },
+    "material=purpur,facing=south,shape=outer_left": {
+      "model": "dotea:block/purpur_baluster_outer",
+      "y": 270
+    },
+    "material=purpur,facing=south,shape=outer_right": {
+      "model": "dotea:block/purpur_baluster_outer"
+    },
+    "material=purpur,facing=west,shape=straight": {
+      "model": "dotea:block/purpur_baluster",
+      "y": 90
+    },
+    "material=purpur,facing=west,shape=inner_left": {
+      "model": "dotea:block/purpur_baluster_inner"
+    },
+    "material=purpur,facing=west,shape=inner_right": {
+      "model": "dotea:block/purpur_baluster_inner",
+      "y": 90
+    },
+    "material=purpur,facing=west,shape=outer_left": {
+      "model": "dotea:block/purpur_baluster_outer"
+    },
+    "material=purpur,facing=west,shape=outer_right": {
+      "model": "dotea:block/purpur_baluster_outer",
+      "y": 90
+    },
+    "material=purpur,facing=north,shape=straight": {
+      "model": "dotea:block/purpur_baluster",
+      "y": 180
+    },
+    "material=purpur,facing=north,shape=inner_left": {
+      "model": "dotea:block/purpur_baluster_inner",
+      "y": 90
+    },
+    "material=purpur,facing=north,shape=inner_right": {
+      "model": "dotea:block/purpur_baluster_inner",
+      "y": 180
+    },
+    "material=purpur,facing=north,shape=outer_left": {
+      "model": "dotea:block/purpur_baluster_outer",
+      "y": 90
+    },
+    "material=purpur,facing=north,shape=outer_right": {
+      "model": "dotea:block/purpur_baluster_outer",
+      "y": 180
+    },
+    "material=purpur,facing=east,shape=straight": {
+      "model": "dotea:block/purpur_baluster",
+      "y": 270
+    },
+    "material=purpur,facing=east,shape=inner_left": {
+      "model": "dotea:block/purpur_baluster_inner",
+      "y": 180
+    },
+    "material=purpur,facing=east,shape=inner_right": {
+      "model": "dotea:block/purpur_baluster_inner",
+      "y": 270
+    },
+    "material=purpur,facing=east,shape=outer_left": {
+      "model": "dotea:block/purpur_baluster_outer",
+      "y": 180
+    },
+    "material=purpur,facing=east,shape=outer_right": {
+      "model": "dotea:block/purpur_baluster_outer",
+      "y": 270
+    },
+    "material=quartz,facing=south,shape=straight": {
+      "model": "dotea:block/quartz_baluster"
+    },
+    "material=quartz,facing=south,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 270
+    },
+    "material=quartz,facing=south,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner"
+    },
+    "material=quartz,facing=south,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 270
+    },
+    "material=quartz,facing=south,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer"
+    },
+    "material=quartz,facing=west,shape=straight": {
+      "model": "dotea:block/quartz_baluster",
+      "y": 90
+    },
+    "material=quartz,facing=west,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner"
+    },
+    "material=quartz,facing=west,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 90
+    },
+    "material=quartz,facing=west,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer"
+    },
+    "material=quartz,facing=west,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 90
+    },
+    "material=quartz,facing=north,shape=straight": {
+      "model": "dotea:block/quartz_baluster",
+      "y": 180
+    },
+    "material=quartz,facing=north,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 90
+    },
+    "material=quartz,facing=north,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 180
+    },
+    "material=quartz,facing=north,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 90
+    },
+    "material=quartz,facing=north,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 180
+    },
+    "material=quartz,facing=east,shape=straight": {
+      "model": "dotea:block/quartz_baluster",
+      "y": 270
+    },
+    "material=quartz,facing=east,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 180
+    },
+    "material=quartz,facing=east,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 270
+    },
+    "material=quartz,facing=east,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 180
+    },
+    "material=quartz,facing=east,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 270
+    },
+    "material=red_sandstone,facing=south,shape=straight": {
+      "model": "dotea:block/red_sandstone_baluster"
+    },
+    "material=red_sandstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_baluster_inner",
+      "y": 270
+    },
+    "material=red_sandstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_baluster_inner"
+    },
+    "material=red_sandstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_baluster_outer",
+      "y": 270
+    },
+    "material=red_sandstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_baluster_outer"
+    },
+    "material=red_sandstone,facing=west,shape=straight": {
+      "model": "dotea:block/red_sandstone_baluster",
+      "y": 90
+    },
+    "material=red_sandstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_baluster_inner"
+    },
+    "material=red_sandstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_baluster_inner",
+      "y": 90
+    },
+    "material=red_sandstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_baluster_outer"
+    },
+    "material=red_sandstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_baluster_outer",
+      "y": 90
+    },
+    "material=red_sandstone,facing=north,shape=straight": {
+      "model": "dotea:block/red_sandstone_baluster",
+      "y": 180
+    },
+    "material=red_sandstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_baluster_inner",
+      "y": 90
+    },
+    "material=red_sandstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_baluster_inner",
+      "y": 180
+    },
+    "material=red_sandstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_baluster_outer",
+      "y": 90
+    },
+    "material=red_sandstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_baluster_outer",
+      "y": 180
+    },
+    "material=red_sandstone,facing=east,shape=straight": {
+      "model": "dotea:block/red_sandstone_baluster",
+      "y": 270
+    },
+    "material=red_sandstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/red_sandstone_baluster_inner",
+      "y": 180
+    },
+    "material=red_sandstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/red_sandstone_baluster_inner",
+      "y": 270
+    },
+    "material=red_sandstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/red_sandstone_baluster_outer",
+      "y": 180
+    },
+    "material=red_sandstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/red_sandstone_baluster_outer",
+      "y": 270
+    },
+    "material=sandstone,facing=south,shape=straight": {
+      "model": "dotea:block/sandstone_baluster"
+    },
+    "material=sandstone,facing=south,shape=inner_left": {
+      "model": "dotea:block/sandstone_baluster_inner",
+      "y": 270
+    },
+    "material=sandstone,facing=south,shape=inner_right": {
+      "model": "dotea:block/sandstone_baluster_inner"
+    },
+    "material=sandstone,facing=south,shape=outer_left": {
+      "model": "dotea:block/sandstone_baluster_outer",
+      "y": 270
+    },
+    "material=sandstone,facing=south,shape=outer_right": {
+      "model": "dotea:block/sandstone_baluster_outer"
+    },
+    "material=sandstone,facing=west,shape=straight": {
+      "model": "dotea:block/sandstone_baluster",
+      "y": 90
+    },
+    "material=sandstone,facing=west,shape=inner_left": {
+      "model": "dotea:block/sandstone_baluster_inner"
+    },
+    "material=sandstone,facing=west,shape=inner_right": {
+      "model": "dotea:block/sandstone_baluster_inner",
+      "y": 90
+    },
+    "material=sandstone,facing=west,shape=outer_left": {
+      "model": "dotea:block/sandstone_baluster_outer"
+    },
+    "material=sandstone,facing=west,shape=outer_right": {
+      "model": "dotea:block/sandstone_baluster_outer",
+      "y": 90
+    },
+    "material=sandstone,facing=north,shape=straight": {
+      "model": "dotea:block/sandstone_baluster",
+      "y": 180
+    },
+    "material=sandstone,facing=north,shape=inner_left": {
+      "model": "dotea:block/sandstone_baluster_inner",
+      "y": 90
+    },
+    "material=sandstone,facing=north,shape=inner_right": {
+      "model": "dotea:block/sandstone_baluster_inner",
+      "y": 180
+    },
+    "material=sandstone,facing=north,shape=outer_left": {
+      "model": "dotea:block/sandstone_baluster_outer",
+      "y": 90
+    },
+    "material=sandstone,facing=north,shape=outer_right": {
+      "model": "dotea:block/sandstone_baluster_outer",
+      "y": 180
+    },
+    "material=sandstone,facing=east,shape=straight": {
+      "model": "dotea:block/sandstone_baluster",
+      "y": 270
+    },
+    "material=sandstone,facing=east,shape=inner_left": {
+      "model": "dotea:block/sandstone_baluster_inner",
+      "y": 180
+    },
+    "material=sandstone,facing=east,shape=inner_right": {
+      "model": "dotea:block/sandstone_baluster_inner",
+      "y": 270
+    },
+    "material=sandstone,facing=east,shape=outer_left": {
+      "model": "dotea:block/sandstone_baluster_outer",
+      "y": 180
+    },
+    "material=sandstone,facing=east,shape=outer_right": {
+      "model": "dotea:block/sandstone_baluster_outer",
+      "y": 270
+    },
+    "material=tuff,facing=south,shape=straight": {
+      "model": "dotea:block/tuff_baluster"
+    },
+    "material=tuff,facing=south,shape=inner_left": {
+      "model": "dotea:block/tuff_baluster_inner",
+      "y": 270
+    },
+    "material=tuff,facing=south,shape=inner_right": {
+      "model": "dotea:block/tuff_baluster_inner"
+    },
+    "material=tuff,facing=south,shape=outer_left": {
+      "model": "dotea:block/tuff_baluster_outer",
+      "y": 270
+    },
+    "material=tuff,facing=south,shape=outer_right": {
+      "model": "dotea:block/tuff_baluster_outer"
+    },
+    "material=tuff,facing=west,shape=straight": {
+      "model": "dotea:block/tuff_baluster",
+      "y": 90
+    },
+    "material=tuff,facing=west,shape=inner_left": {
+      "model": "dotea:block/tuff_baluster_inner"
+    },
+    "material=tuff,facing=west,shape=inner_right": {
+      "model": "dotea:block/tuff_baluster_inner",
+      "y": 90
+    },
+    "material=tuff,facing=west,shape=outer_left": {
+      "model": "dotea:block/tuff_baluster_outer"
+    },
+    "material=tuff,facing=west,shape=outer_right": {
+      "model": "dotea:block/tuff_baluster_outer",
+      "y": 90
+    },
+    "material=tuff,facing=north,shape=straight": {
+      "model": "dotea:block/tuff_baluster",
+      "y": 180
+    },
+    "material=tuff,facing=north,shape=inner_left": {
+      "model": "dotea:block/tuff_baluster_inner",
+      "y": 90
+    },
+    "material=tuff,facing=north,shape=inner_right": {
+      "model": "dotea:block/tuff_baluster_inner",
+      "y": 180
+    },
+    "material=tuff,facing=north,shape=outer_left": {
+      "model": "dotea:block/tuff_baluster_outer",
+      "y": 90
+    },
+    "material=tuff,facing=north,shape=outer_right": {
+      "model": "dotea:block/tuff_baluster_outer",
+      "y": 180
+    },
+    "material=tuff,facing=east,shape=straight": {
+      "model": "dotea:block/tuff_baluster",
+      "y": 270
+    },
+    "material=tuff,facing=east,shape=inner_left": {
+      "model": "dotea:block/tuff_baluster_inner",
+      "y": 180
+    },
+    "material=tuff,facing=east,shape=inner_right": {
+      "model": "dotea:block/tuff_baluster_inner",
+      "y": 270
+    },
+    "material=tuff,facing=east,shape=outer_left": {
+      "model": "dotea:block/tuff_baluster_outer",
+      "y": 180
+    },
+    "material=tuff,facing=east,shape=outer_right": {
+      "model": "dotea:block/tuff_baluster_outer",
+      "y": 270
+    },
+    "material=marble,facing=south,shape=straight": {
+      "model": "dotea:block/quartz_baluster"
+    },
+    "material=marble,facing=south,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 270
+    },
+    "material=marble,facing=south,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner"
+    },
+    "material=marble,facing=south,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 270
+    },
+    "material=marble,facing=south,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer"
+    },
+    "material=marble,facing=west,shape=straight": {
+      "model": "dotea:block/quartz_baluster",
+      "y": 90
+    },
+    "material=marble,facing=west,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner"
+    },
+    "material=marble,facing=west,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 90
+    },
+    "material=marble,facing=west,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer"
+    },
+    "material=marble,facing=west,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 90
+    },
+    "material=marble,facing=north,shape=straight": {
+      "model": "dotea:block/quartz_baluster",
+      "y": 180
+    },
+    "material=marble,facing=north,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 90
+    },
+    "material=marble,facing=north,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 180
+    },
+    "material=marble,facing=north,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 90
+    },
+    "material=marble,facing=north,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 180
+    },
+    "material=marble,facing=east,shape=straight": {
+      "model": "dotea:block/quartz_baluster",
+      "y": 270
+    },
+    "material=marble,facing=east,shape=inner_left": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 180
+    },
+    "material=marble,facing=east,shape=inner_right": {
+      "model": "dotea:block/quartz_baluster_inner",
+      "y": 270
+    },
+    "material=marble,facing=east,shape=outer_left": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 180
+    },
+    "material=marble,facing=east,shape=outer_right": {
+      "model": "dotea:block/quartz_baluster_outer",
+      "y": 270
+    }
+  }
+}

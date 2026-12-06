@@ -1,0 +1,8 @@
+{
+    "parent": "block/slab_top",
+    "textures": {
+        "bottom": "dotea:block/painted_puuc_limestone",
+        "top": "dotea:block/painted_puuc_limestone",
+        "side": "dotea:block/painted_puuc_limestone"
+    }
+}

@@ -1,6 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "dawnoftimeextras:block/light_gray_mosaic_floor_rosette_2"
-  }
-}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:charred_spruce_fancy_railing"
+    }
+  ],
+  "result": {
+    "item": "dotea:japanese_fancy_railing"
+  }
+}

@@ -1,8 +1,0 @@
-{
-    "parent": "block/outer_stairs",
-    "textures": {
-        "bottom": "dawnoftimeextras:block/birch_boards",
-        "top": "dawnoftimeextras:block/birch_boards",
-        "side": "dawnoftimeextras:block/birch_boards"
-    }
-}

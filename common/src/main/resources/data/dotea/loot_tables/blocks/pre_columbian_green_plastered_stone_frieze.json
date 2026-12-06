@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:pre_columbian_green_plastered_stone_frieze",
+          "functions": [
+            {
+              "function": "minecraft:copy_nbt",
+              "source": "block_entity",
+              "ops": [
+                {
+                  "source": "Body",
+                  "target": "dotea_colours.Body",
+                  "op": "replace"
+                },
+                {
+                  "source": "Line",
+                  "target": "dotea_colours.Line",
+                  "op": "replace"
+                },
+                {
+                  "source": "Circle",
+                  "target": "dotea_colours.Circle",
+                  "op": "replace"
+                },
+                {
+                  "source": "Arrow",
+                  "target": "dotea_colours.Arrow",
+                  "op": "replace"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

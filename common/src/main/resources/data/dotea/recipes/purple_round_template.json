@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " i ",
+    "idi",
+    " i "
+  ],
+  "key": {
+    "i": {
+      "item": "dawnoftimebuilder:white_painted_stone"
+    },
+    "d": {
+      "item": "minecraft:purple_dye"
+    }
+  },
+  "result": {
+    "item": "dotea:pre_columbian_purple_round_template",
+    "count": 6
+  }
+}

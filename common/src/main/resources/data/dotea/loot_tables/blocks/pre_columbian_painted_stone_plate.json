@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "name": "dotea:pre_columbian_painted_stone_plate",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:pre_columbian_painted_stone_plate",
+              "properties": [
+                "colour", "painted_white"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

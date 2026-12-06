@@ -1,0 +1,904 @@
+{
+  "variants": {
+    "wood=oak,facing=south,shape=straight": {
+      "model": "dotea:block/oak_baluster"
+    },
+    "wood=oak,facing=south,shape=inner_left": {
+      "model": "dotea:block/oak_baluster_inner",
+      "y": 270
+    },
+    "wood=oak,facing=south,shape=inner_right": {
+      "model": "dotea:block/oak_baluster_inner"
+    },
+    "wood=oak,facing=south,shape=outer_left": {
+      "model": "dotea:block/oak_baluster_outer",
+      "y": 270
+    },
+    "wood=oak,facing=south,shape=outer_right": {
+      "model": "dotea:block/oak_baluster_outer"
+    },
+    "wood=oak,facing=west,shape=straight": {
+      "model": "dotea:block/oak_baluster",
+      "y": 90
+    },
+    "wood=oak,facing=west,shape=inner_left": {
+      "model": "dotea:block/oak_baluster_inner"
+    },
+    "wood=oak,facing=west,shape=inner_right": {
+      "model": "dotea:block/oak_baluster_inner",
+      "y": 90
+    },
+    "wood=oak,facing=west,shape=outer_left": {
+      "model": "dotea:block/oak_baluster_outer"
+    },
+    "wood=oak,facing=west,shape=outer_right": {
+      "model": "dotea:block/oak_baluster_outer",
+      "y": 90
+    },
+    "wood=oak,facing=north,shape=straight": {
+      "model": "dotea:block/oak_baluster",
+      "y": 180
+    },
+    "wood=oak,facing=north,shape=inner_left": {
+      "model": "dotea:block/oak_baluster_inner",
+      "y": 90
+    },
+    "wood=oak,facing=north,shape=inner_right": {
+      "model": "dotea:block/oak_baluster_inner",
+      "y": 180
+    },
+    "wood=oak,facing=north,shape=outer_left": {
+      "model": "dotea:block/oak_baluster_outer",
+      "y": 90
+    },
+    "wood=oak,facing=north,shape=outer_right": {
+      "model": "dotea:block/oak_baluster_outer",
+      "y": 180
+    },
+    "wood=oak,facing=east,shape=straight": {
+      "model": "dotea:block/oak_baluster",
+      "y": 270
+    },
+    "wood=oak,facing=east,shape=inner_left": {
+      "model": "dotea:block/oak_baluster_inner",
+      "y": 180
+    },
+    "wood=oak,facing=east,shape=inner_right": {
+      "model": "dotea:block/oak_baluster_inner",
+      "y": 270
+    },
+    "wood=oak,facing=east,shape=outer_left": {
+      "model": "dotea:block/oak_baluster_outer",
+      "y": 180
+    },
+    "wood=oak,facing=east,shape=outer_right": {
+      "model": "dotea:block/oak_baluster_outer",
+      "y": 270
+    },
+    "wood=spruce,facing=south,shape=straight": {
+      "model": "dotea:block/spruce_baluster"
+    },
+    "wood=spruce,facing=south,shape=inner_left": {
+      "model": "dotea:block/spruce_baluster_inner",
+      "y": 270
+    },
+    "wood=spruce,facing=south,shape=inner_right": {
+      "model": "dotea:block/spruce_baluster_inner"
+    },
+    "wood=spruce,facing=south,shape=outer_left": {
+      "model": "dotea:block/spruce_baluster_outer",
+      "y": 270
+    },
+    "wood=spruce,facing=south,shape=outer_right": {
+      "model": "dotea:block/spruce_baluster_outer"
+    },
+    "wood=spruce,facing=west,shape=straight": {
+      "model": "dotea:block/spruce_baluster",
+      "y": 90
+    },
+    "wood=spruce,facing=west,shape=inner_left": {
+      "model": "dotea:block/spruce_baluster_inner"
+    },
+    "wood=spruce,facing=west,shape=inner_right": {
+      "model": "dotea:block/spruce_baluster_inner",
+      "y": 90
+    },
+    "wood=spruce,facing=west,shape=outer_left": {
+      "model": "dotea:block/spruce_baluster_outer"
+    },
+    "wood=spruce,facing=west,shape=outer_right": {
+      "model": "dotea:block/spruce_baluster_outer",
+      "y": 90
+    },
+    "wood=spruce,facing=north,shape=straight": {
+      "model": "dotea:block/spruce_baluster",
+      "y": 180
+    },
+    "wood=spruce,facing=north,shape=inner_left": {
+      "model": "dotea:block/spruce_baluster_inner",
+      "y": 90
+    },
+    "wood=spruce,facing=north,shape=inner_right": {
+      "model": "dotea:block/spruce_baluster_inner",
+      "y": 180
+    },
+    "wood=spruce,facing=north,shape=outer_left": {
+      "model": "dotea:block/spruce_baluster_outer",
+      "y": 90
+    },
+    "wood=spruce,facing=north,shape=outer_right": {
+      "model": "dotea:block/spruce_baluster_outer",
+      "y": 180
+    },
+    "wood=spruce,facing=east,shape=straight": {
+      "model": "dotea:block/spruce_baluster",
+      "y": 270
+    },
+    "wood=spruce,facing=east,shape=inner_left": {
+      "model": "dotea:block/spruce_baluster_inner",
+      "y": 180
+    },
+    "wood=spruce,facing=east,shape=inner_right": {
+      "model": "dotea:block/spruce_baluster_inner",
+      "y": 270
+    },
+    "wood=spruce,facing=east,shape=outer_left": {
+      "model": "dotea:block/spruce_baluster_outer",
+      "y": 180
+    },
+    "wood=spruce,facing=east,shape=outer_right": {
+      "model": "dotea:block/spruce_baluster_outer",
+      "y": 270
+    },
+    "wood=birch,facing=south,shape=straight": {
+      "model": "dotea:block/birch_baluster"
+    },
+    "wood=birch,facing=south,shape=inner_left": {
+      "model": "dotea:block/birch_baluster_inner",
+      "y": 270
+    },
+    "wood=birch,facing=south,shape=inner_right": {
+      "model": "dotea:block/birch_baluster_inner"
+    },
+    "wood=birch,facing=south,shape=outer_left": {
+      "model": "dotea:block/birch_baluster_outer",
+      "y": 270
+    },
+    "wood=birch,facing=south,shape=outer_right": {
+      "model": "dotea:block/birch_baluster_outer"
+    },
+    "wood=birch,facing=west,shape=straight": {
+      "model": "dotea:block/birch_baluster",
+      "y": 90
+    },
+    "wood=birch,facing=west,shape=inner_left": {
+      "model": "dotea:block/birch_baluster_inner"
+    },
+    "wood=birch,facing=west,shape=inner_right": {
+      "model": "dotea:block/birch_baluster_inner",
+      "y": 90
+    },
+    "wood=birch,facing=west,shape=outer_left": {
+      "model": "dotea:block/birch_baluster_outer"
+    },
+    "wood=birch,facing=west,shape=outer_right": {
+      "model": "dotea:block/birch_baluster_outer",
+      "y": 90
+    },
+    "wood=birch,facing=north,shape=straight": {
+      "model": "dotea:block/birch_baluster",
+      "y": 180
+    },
+    "wood=birch,facing=north,shape=inner_left": {
+      "model": "dotea:block/birch_baluster_inner",
+      "y": 90
+    },
+    "wood=birch,facing=north,shape=inner_right": {
+      "model": "dotea:block/birch_baluster_inner",
+      "y": 180
+    },
+    "wood=birch,facing=north,shape=outer_left": {
+      "model": "dotea:block/birch_baluster_outer",
+      "y": 90
+    },
+    "wood=birch,facing=north,shape=outer_right": {
+      "model": "dotea:block/birch_baluster_outer",
+      "y": 180
+    },
+    "wood=birch,facing=east,shape=straight": {
+      "model": "dotea:block/birch_baluster",
+      "y": 270
+    },
+    "wood=birch,facing=east,shape=inner_left": {
+      "model": "dotea:block/birch_baluster_inner",
+      "y": 180
+    },
+    "wood=birch,facing=east,shape=inner_right": {
+      "model": "dotea:block/birch_baluster_inner",
+      "y": 270
+    },
+    "wood=birch,facing=east,shape=outer_left": {
+      "model": "dotea:block/birch_baluster_outer",
+      "y": 180
+    },
+    "wood=birch,facing=east,shape=outer_right": {
+      "model": "dotea:block/birch_baluster_outer",
+      "y": 270
+    },
+    "wood=jungle,facing=south,shape=straight": {
+      "model": "dotea:block/jungle_baluster"
+    },
+    "wood=jungle,facing=south,shape=inner_left": {
+      "model": "dotea:block/jungle_baluster_inner",
+      "y": 270
+    },
+    "wood=jungle,facing=south,shape=inner_right": {
+      "model": "dotea:block/jungle_baluster_inner"
+    },
+    "wood=jungle,facing=south,shape=outer_left": {
+      "model": "dotea:block/jungle_baluster_outer",
+      "y": 270
+    },
+    "wood=jungle,facing=south,shape=outer_right": {
+      "model": "dotea:block/jungle_baluster_outer"
+    },
+    "wood=jungle,facing=west,shape=straight": {
+      "model": "dotea:block/jungle_baluster",
+      "y": 90
+    },
+    "wood=jungle,facing=west,shape=inner_left": {
+      "model": "dotea:block/jungle_baluster_inner"
+    },
+    "wood=jungle,facing=west,shape=inner_right": {
+      "model": "dotea:block/jungle_baluster_inner",
+      "y": 90
+    },
+    "wood=jungle,facing=west,shape=outer_left": {
+      "model": "dotea:block/jungle_baluster_outer"
+    },
+    "wood=jungle,facing=west,shape=outer_right": {
+      "model": "dotea:block/jungle_baluster_outer",
+      "y": 90
+    },
+    "wood=jungle,facing=north,shape=straight": {
+      "model": "dotea:block/jungle_baluster",
+      "y": 180
+    },
+    "wood=jungle,facing=north,shape=inner_left": {
+      "model": "dotea:block/jungle_baluster_inner",
+      "y": 90
+    },
+    "wood=jungle,facing=north,shape=inner_right": {
+      "model": "dotea:block/jungle_baluster_inner",
+      "y": 180
+    },
+    "wood=jungle,facing=north,shape=outer_left": {
+      "model": "dotea:block/jungle_baluster_outer",
+      "y": 90
+    },
+    "wood=jungle,facing=north,shape=outer_right": {
+      "model": "dotea:block/jungle_baluster_outer",
+      "y": 180
+    },
+    "wood=jungle,facing=east,shape=straight": {
+      "model": "dotea:block/jungle_baluster",
+      "y": 270
+    },
+    "wood=jungle,facing=east,shape=inner_left": {
+      "model": "dotea:block/jungle_baluster_inner",
+      "y": 180
+    },
+    "wood=jungle,facing=east,shape=inner_right": {
+      "model": "dotea:block/jungle_baluster_inner",
+      "y": 270
+    },
+    "wood=jungle,facing=east,shape=outer_left": {
+      "model": "dotea:block/jungle_baluster_outer",
+      "y": 180
+    },
+    "wood=jungle,facing=east,shape=outer_right": {
+      "model": "dotea:block/jungle_baluster_outer",
+      "y": 270
+    },
+    "wood=acacia,facing=south,shape=straight": {
+      "model": "dotea:block/acacia_baluster"
+    },
+    "wood=acacia,facing=south,shape=inner_left": {
+      "model": "dotea:block/acacia_baluster_inner",
+      "y": 270
+    },
+    "wood=acacia,facing=south,shape=inner_right": {
+      "model": "dotea:block/acacia_baluster_inner"
+    },
+    "wood=acacia,facing=south,shape=outer_left": {
+      "model": "dotea:block/acacia_baluster_outer",
+      "y": 270
+    },
+    "wood=acacia,facing=south,shape=outer_right": {
+      "model": "dotea:block/acacia_baluster_outer"
+    },
+    "wood=acacia,facing=west,shape=straight": {
+      "model": "dotea:block/acacia_baluster",
+      "y": 90
+    },
+    "wood=acacia,facing=west,shape=inner_left": {
+      "model": "dotea:block/acacia_baluster_inner"
+    },
+    "wood=acacia,facing=west,shape=inner_right": {
+      "model": "dotea:block/acacia_baluster_inner",
+      "y": 90
+    },
+    "wood=acacia,facing=west,shape=outer_left": {
+      "model": "dotea:block/acacia_baluster_outer"
+    },
+    "wood=acacia,facing=west,shape=outer_right": {
+      "model": "dotea:block/acacia_baluster_outer",
+      "y": 90
+    },
+    "wood=acacia,facing=north,shape=straight": {
+      "model": "dotea:block/acacia_baluster",
+      "y": 180
+    },
+    "wood=acacia,facing=north,shape=inner_left": {
+      "model": "dotea:block/acacia_baluster_inner",
+      "y": 90
+    },
+    "wood=acacia,facing=north,shape=inner_right": {
+      "model": "dotea:block/acacia_baluster_inner",
+      "y": 180
+    },
+    "wood=acacia,facing=north,shape=outer_left": {
+      "model": "dotea:block/acacia_baluster_outer",
+      "y": 90
+    },
+    "wood=acacia,facing=north,shape=outer_right": {
+      "model": "dotea:block/acacia_baluster_outer",
+      "y": 180
+    },
+    "wood=acacia,facing=east,shape=straight": {
+      "model": "dotea:block/acacia_baluster",
+      "y": 270
+    },
+    "wood=acacia,facing=east,shape=inner_left": {
+      "model": "dotea:block/acacia_baluster_inner",
+      "y": 180
+    },
+    "wood=acacia,facing=east,shape=inner_right": {
+      "model": "dotea:block/acacia_baluster_inner",
+      "y": 270
+    },
+    "wood=acacia,facing=east,shape=outer_left": {
+      "model": "dotea:block/acacia_baluster_outer",
+      "y": 180
+    },
+    "wood=acacia,facing=east,shape=outer_right": {
+      "model": "dotea:block/acacia_baluster_outer",
+      "y": 270
+    },
+    "wood=dark_oak,facing=south,shape=straight": {
+      "model": "dotea:block/dark_oak_baluster"
+    },
+    "wood=dark_oak,facing=south,shape=inner_left": {
+      "model": "dotea:block/dark_oak_baluster_inner",
+      "y": 270
+    },
+    "wood=dark_oak,facing=south,shape=inner_right": {
+      "model": "dotea:block/dark_oak_baluster_inner"
+    },
+    "wood=dark_oak,facing=south,shape=outer_left": {
+      "model": "dotea:block/dark_oak_baluster_outer",
+      "y": 270
+    },
+    "wood=dark_oak,facing=south,shape=outer_right": {
+      "model": "dotea:block/dark_oak_baluster_outer"
+    },
+    "wood=dark_oak,facing=west,shape=straight": {
+      "model": "dotea:block/dark_oak_baluster",
+      "y": 90
+    },
+    "wood=dark_oak,facing=west,shape=inner_left": {
+      "model": "dotea:block/dark_oak_baluster_inner"
+    },
+    "wood=dark_oak,facing=west,shape=inner_right": {
+      "model": "dotea:block/dark_oak_baluster_inner",
+      "y": 90
+    },
+    "wood=dark_oak,facing=west,shape=outer_left": {
+      "model": "dotea:block/dark_oak_baluster_outer"
+    },
+    "wood=dark_oak,facing=west,shape=outer_right": {
+      "model": "dotea:block/dark_oak_baluster_outer",
+      "y": 90
+    },
+    "wood=dark_oak,facing=north,shape=straight": {
+      "model": "dotea:block/dark_oak_baluster",
+      "y": 180
+    },
+    "wood=dark_oak,facing=north,shape=inner_left": {
+      "model": "dotea:block/dark_oak_baluster_inner",
+      "y": 90
+    },
+    "wood=dark_oak,facing=north,shape=inner_right": {
+      "model": "dotea:block/dark_oak_baluster_inner",
+      "y": 180
+    },
+    "wood=dark_oak,facing=north,shape=outer_left": {
+      "model": "dotea:block/dark_oak_baluster_outer",
+      "y": 90
+    },
+    "wood=dark_oak,facing=north,shape=outer_right": {
+      "model": "dotea:block/dark_oak_baluster_outer",
+      "y": 180
+    },
+    "wood=dark_oak,facing=east,shape=straight": {
+      "model": "dotea:block/dark_oak_baluster",
+      "y": 270
+    },
+    "wood=dark_oak,facing=east,shape=inner_left": {
+      "model": "dotea:block/dark_oak_baluster_inner",
+      "y": 180
+    },
+    "wood=dark_oak,facing=east,shape=inner_right": {
+      "model": "dotea:block/dark_oak_baluster_inner",
+      "y": 270
+    },
+    "wood=dark_oak,facing=east,shape=outer_left": {
+      "model": "dotea:block/dark_oak_baluster_outer",
+      "y": 180
+    },
+    "wood=dark_oak,facing=east,shape=outer_right": {
+      "model": "dotea:block/dark_oak_baluster_outer",
+      "y": 270
+    },
+    "wood=mangrove,facing=south,shape=straight": {
+      "model": "dotea:block/mangrove_baluster"
+    },
+    "wood=mangrove,facing=south,shape=inner_left": {
+      "model": "dotea:block/mangrove_baluster_inner",
+      "y": 270
+    },
+    "wood=mangrove,facing=south,shape=inner_right": {
+      "model": "dotea:block/mangrove_baluster_inner"
+    },
+    "wood=mangrove,facing=south,shape=outer_left": {
+      "model": "dotea:block/mangrove_baluster_outer",
+      "y": 270
+    },
+    "wood=mangrove,facing=south,shape=outer_right": {
+      "model": "dotea:block/mangrove_baluster_outer"
+    },
+    "wood=mangrove,facing=west,shape=straight": {
+      "model": "dotea:block/mangrove_baluster",
+      "y": 90
+    },
+    "wood=mangrove,facing=west,shape=inner_left": {
+      "model": "dotea:block/mangrove_baluster_inner"
+    },
+    "wood=mangrove,facing=west,shape=inner_right": {
+      "model": "dotea:block/mangrove_baluster_inner",
+      "y": 90
+    },
+    "wood=mangrove,facing=west,shape=outer_left": {
+      "model": "dotea:block/mangrove_baluster_outer"
+    },
+    "wood=mangrove,facing=west,shape=outer_right": {
+      "model": "dotea:block/mangrove_baluster_outer",
+      "y": 90
+    },
+    "wood=mangrove,facing=north,shape=straight": {
+      "model": "dotea:block/mangrove_baluster",
+      "y": 180
+    },
+    "wood=mangrove,facing=north,shape=inner_left": {
+      "model": "dotea:block/mangrove_baluster_inner",
+      "y": 90
+    },
+    "wood=mangrove,facing=north,shape=inner_right": {
+      "model": "dotea:block/mangrove_baluster_inner",
+      "y": 180
+    },
+    "wood=mangrove,facing=north,shape=outer_left": {
+      "model": "dotea:block/mangrove_baluster_outer",
+      "y": 90
+    },
+    "wood=mangrove,facing=north,shape=outer_right": {
+      "model": "dotea:block/mangrove_baluster_outer",
+      "y": 180
+    },
+    "wood=mangrove,facing=east,shape=straight": {
+      "model": "dotea:block/mangrove_baluster",
+      "y": 270
+    },
+    "wood=mangrove,facing=east,shape=inner_left": {
+      "model": "dotea:block/mangrove_baluster_inner",
+      "y": 180
+    },
+    "wood=mangrove,facing=east,shape=inner_right": {
+      "model": "dotea:block/mangrove_baluster_inner",
+      "y": 270
+    },
+    "wood=mangrove,facing=east,shape=outer_left": {
+      "model": "dotea:block/mangrove_baluster_outer",
+      "y": 180
+    },
+    "wood=mangrove,facing=east,shape=outer_right": {
+      "model": "dotea:block/mangrove_baluster_outer",
+      "y": 270
+    },
+    "wood=cherry,facing=south,shape=straight": {
+      "model": "dotea:block/cherry_baluster"
+    },
+    "wood=cherry,facing=south,shape=inner_left": {
+      "model": "dotea:block/cherry_baluster_inner",
+      "y": 270
+    },
+    "wood=cherry,facing=south,shape=inner_right": {
+      "model": "dotea:block/cherry_baluster_inner"
+    },
+    "wood=cherry,facing=south,shape=outer_left": {
+      "model": "dotea:block/cherry_baluster_outer",
+      "y": 270
+    },
+    "wood=cherry,facing=south,shape=outer_right": {
+      "model": "dotea:block/cherry_baluster_outer"
+    },
+    "wood=cherry,facing=west,shape=straight": {
+      "model": "dotea:block/cherry_baluster",
+      "y": 90
+    },
+    "wood=cherry,facing=west,shape=inner_left": {
+      "model": "dotea:block/cherry_baluster_inner"
+    },
+    "wood=cherry,facing=west,shape=inner_right": {
+      "model": "dotea:block/cherry_baluster_inner",
+      "y": 90
+    },
+    "wood=cherry,facing=west,shape=outer_left": {
+      "model": "dotea:block/cherry_baluster_outer"
+    },
+    "wood=cherry,facing=west,shape=outer_right": {
+      "model": "dotea:block/cherry_baluster_outer",
+      "y": 90
+    },
+    "wood=cherry,facing=north,shape=straight": {
+      "model": "dotea:block/cherry_baluster",
+      "y": 180
+    },
+    "wood=cherry,facing=north,shape=inner_left": {
+      "model": "dotea:block/cherry_baluster_inner",
+      "y": 90
+    },
+    "wood=cherry,facing=north,shape=inner_right": {
+      "model": "dotea:block/cherry_baluster_inner",
+      "y": 180
+    },
+    "wood=cherry,facing=north,shape=outer_left": {
+      "model": "dotea:block/cherry_baluster_outer",
+      "y": 90
+    },
+    "wood=cherry,facing=north,shape=outer_right": {
+      "model": "dotea:block/cherry_baluster_outer",
+      "y": 180
+    },
+    "wood=cherry,facing=east,shape=straight": {
+      "model": "dotea:block/cherry_baluster",
+      "y": 270
+    },
+    "wood=cherry,facing=east,shape=inner_left": {
+      "model": "dotea:block/cherry_baluster_inner",
+      "y": 180
+    },
+    "wood=cherry,facing=east,shape=inner_right": {
+      "model": "dotea:block/cherry_baluster_inner",
+      "y": 270
+    },
+    "wood=cherry,facing=east,shape=outer_left": {
+      "model": "dotea:block/cherry_baluster_outer",
+      "y": 180
+    },
+    "wood=cherry,facing=east,shape=outer_right": {
+      "model": "dotea:block/cherry_baluster_outer",
+      "y": 270
+    },
+    "wood=bamboo,facing=south,shape=straight": {
+      "model": "dotea:block/bamboo_baluster"
+    },
+    "wood=bamboo,facing=south,shape=inner_left": {
+      "model": "dotea:block/bamboo_baluster_inner",
+      "y": 270
+    },
+    "wood=bamboo,facing=south,shape=inner_right": {
+      "model": "dotea:block/bamboo_baluster_inner"
+    },
+    "wood=bamboo,facing=south,shape=outer_left": {
+      "model": "dotea:block/bamboo_baluster_outer",
+      "y": 270
+    },
+    "wood=bamboo,facing=south,shape=outer_right": {
+      "model": "dotea:block/bamboo_baluster_outer"
+    },
+    "wood=bamboo,facing=west,shape=straight": {
+      "model": "dotea:block/bamboo_baluster",
+      "y": 90
+    },
+    "wood=bamboo,facing=west,shape=inner_left": {
+      "model": "dotea:block/bamboo_baluster_inner"
+    },
+    "wood=bamboo,facing=west,shape=inner_right": {
+      "model": "dotea:block/bamboo_baluster_inner",
+      "y": 90
+    },
+    "wood=bamboo,facing=west,shape=outer_left": {
+      "model": "dotea:block/bamboo_baluster_outer"
+    },
+    "wood=bamboo,facing=west,shape=outer_right": {
+      "model": "dotea:block/bamboo_baluster_outer",
+      "y": 90
+    },
+    "wood=bamboo,facing=north,shape=straight": {
+      "model": "dotea:block/bamboo_baluster",
+      "y": 180
+    },
+    "wood=bamboo,facing=north,shape=inner_left": {
+      "model": "dotea:block/bamboo_baluster_inner",
+      "y": 90
+    },
+    "wood=bamboo,facing=north,shape=inner_right": {
+      "model": "dotea:block/bamboo_baluster_inner",
+      "y": 180
+    },
+    "wood=bamboo,facing=north,shape=outer_left": {
+      "model": "dotea:block/bamboo_baluster_outer",
+      "y": 90
+    },
+    "wood=bamboo,facing=north,shape=outer_right": {
+      "model": "dotea:block/bamboo_baluster_outer",
+      "y": 180
+    },
+    "wood=bamboo,facing=east,shape=straight": {
+      "model": "dotea:block/bamboo_baluster",
+      "y": 270
+    },
+    "wood=bamboo,facing=east,shape=inner_left": {
+      "model": "dotea:block/bamboo_baluster_inner",
+      "y": 180
+    },
+    "wood=bamboo,facing=east,shape=inner_right": {
+      "model": "dotea:block/bamboo_baluster_inner",
+      "y": 270
+    },
+    "wood=bamboo,facing=east,shape=outer_left": {
+      "model": "dotea:block/bamboo_baluster_outer",
+      "y": 180
+    },
+    "wood=bamboo,facing=east,shape=outer_right": {
+      "model": "dotea:block/bamboo_baluster_outer",
+      "y": 270
+    },
+    "wood=crimson,facing=south,shape=straight": {
+      "model": "dotea:block/crimson_baluster"
+    },
+    "wood=crimson,facing=south,shape=inner_left": {
+      "model": "dotea:block/crimson_baluster_inner",
+      "y": 270
+    },
+    "wood=crimson,facing=south,shape=inner_right": {
+      "model": "dotea:block/crimson_baluster_inner"
+    },
+    "wood=crimson,facing=south,shape=outer_left": {
+      "model": "dotea:block/crimson_baluster_outer",
+      "y": 270
+    },
+    "wood=crimson,facing=south,shape=outer_right": {
+      "model": "dotea:block/crimson_baluster_outer"
+    },
+    "wood=crimson,facing=west,shape=straight": {
+      "model": "dotea:block/crimson_baluster",
+      "y": 90
+    },
+    "wood=crimson,facing=west,shape=inner_left": {
+      "model": "dotea:block/crimson_baluster_inner"
+    },
+    "wood=crimson,facing=west,shape=inner_right": {
+      "model": "dotea:block/crimson_baluster_inner",
+      "y": 90
+    },
+    "wood=crimson,facing=west,shape=outer_left": {
+      "model": "dotea:block/crimson_baluster_outer"
+    },
+    "wood=crimson,facing=west,shape=outer_right": {
+      "model": "dotea:block/crimson_baluster_outer",
+      "y": 90
+    },
+    "wood=crimson,facing=north,shape=straight": {
+      "model": "dotea:block/crimson_baluster",
+      "y": 180
+    },
+    "wood=crimson,facing=north,shape=inner_left": {
+      "model": "dotea:block/crimson_baluster_inner",
+      "y": 90
+    },
+    "wood=crimson,facing=north,shape=inner_right": {
+      "model": "dotea:block/crimson_baluster_inner",
+      "y": 180
+    },
+    "wood=crimson,facing=north,shape=outer_left": {
+      "model": "dotea:block/crimson_baluster_outer",
+      "y": 90
+    },
+    "wood=crimson,facing=north,shape=outer_right": {
+      "model": "dotea:block/crimson_baluster_outer",
+      "y": 180
+    },
+    "wood=crimson,facing=east,shape=straight": {
+      "model": "dotea:block/crimson_baluster",
+      "y": 270
+    },
+    "wood=crimson,facing=east,shape=inner_left": {
+      "model": "dotea:block/crimson_baluster_inner",
+      "y": 180
+    },
+    "wood=crimson,facing=east,shape=inner_right": {
+      "model": "dotea:block/crimson_baluster_inner",
+      "y": 270
+    },
+    "wood=crimson,facing=east,shape=outer_left": {
+      "model": "dotea:block/crimson_baluster_outer",
+      "y": 180
+    },
+    "wood=crimson,facing=east,shape=outer_right": {
+      "model": "dotea:block/crimson_baluster_outer",
+      "y": 270
+    },
+    "wood=warped,facing=south,shape=straight": {
+      "model": "dotea:block/warped_baluster"
+    },
+    "wood=warped,facing=south,shape=inner_left": {
+      "model": "dotea:block/warped_baluster_inner",
+      "y": 270
+    },
+    "wood=warped,facing=south,shape=inner_right": {
+      "model": "dotea:block/warped_baluster_inner"
+    },
+    "wood=warped,facing=south,shape=outer_left": {
+      "model": "dotea:block/warped_baluster_outer",
+      "y": 270
+    },
+    "wood=warped,facing=south,shape=outer_right": {
+      "model": "dotea:block/warped_baluster_outer"
+    },
+    "wood=warped,facing=west,shape=straight": {
+      "model": "dotea:block/warped_baluster",
+      "y": 90
+    },
+    "wood=warped,facing=west,shape=inner_left": {
+      "model": "dotea:block/warped_baluster_inner"
+    },
+    "wood=warped,facing=west,shape=inner_right": {
+      "model": "dotea:block/warped_baluster_inner",
+      "y": 90
+    },
+    "wood=warped,facing=west,shape=outer_left": {
+      "model": "dotea:block/warped_baluster_outer"
+    },
+    "wood=warped,facing=west,shape=outer_right": {
+      "model": "dotea:block/warped_baluster_outer",
+      "y": 90
+    },
+    "wood=warped,facing=north,shape=straight": {
+      "model": "dotea:block/warped_baluster",
+      "y": 180
+    },
+    "wood=warped,facing=north,shape=inner_left": {
+      "model": "dotea:block/warped_baluster_inner",
+      "y": 90
+    },
+    "wood=warped,facing=north,shape=inner_right": {
+      "model": "dotea:block/warped_baluster_inner",
+      "y": 180
+    },
+    "wood=warped,facing=north,shape=outer_left": {
+      "model": "dotea:block/warped_baluster_outer",
+      "y": 90
+    },
+    "wood=warped,facing=north,shape=outer_right": {
+      "model": "dotea:block/warped_baluster_outer",
+      "y": 180
+    },
+    "wood=warped,facing=east,shape=straight": {
+      "model": "dotea:block/warped_baluster",
+      "y": 270
+    },
+    "wood=warped,facing=east,shape=inner_left": {
+      "model": "dotea:block/warped_baluster_inner",
+      "y": 180
+    },
+    "wood=warped,facing=east,shape=inner_right": {
+      "model": "dotea:block/warped_baluster_inner",
+      "y": 270
+    },
+    "wood=warped,facing=east,shape=outer_left": {
+      "model": "dotea:block/warped_baluster_outer",
+      "y": 180
+    },
+    "wood=warped,facing=east,shape=outer_right": {
+      "model": "dotea:block/warped_baluster_outer",
+      "y": 270
+    },
+    "wood=charred_spruce,facing=east,shape=straight": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster",
+      "y": 270
+    },
+    "wood=charred_spruce,facing=west,shape=straight": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster",
+      "y": 90
+    },
+    "wood=charred_spruce,facing=south,shape=straight": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster"
+    },
+    "wood=charred_spruce,facing=north,shape=straight": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster",
+      "y": 180
+    },
+    "wood=charred_spruce,facing=east,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer",
+      "y": 270
+    },
+    "wood=charred_spruce,facing=west,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer",
+      "y": 90
+    },
+    "wood=charred_spruce,facing=south,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer"
+    },
+    "wood=charred_spruce,facing=north,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer",
+      "y": 180
+    },
+    "wood=charred_spruce,facing=east,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer",
+      "y": 180
+    },
+    "wood=charred_spruce,facing=west,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer"
+    },
+    "wood=charred_spruce,facing=south,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer",
+      "y": 270
+    },
+    "wood=charred_spruce,facing=north,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_outer",
+      "y": 90
+    },
+    "wood=charred_spruce,facing=east,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner",
+      "y": 270
+    },
+    "wood=charred_spruce,facing=west,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner",
+      "y": 90
+    },
+    "wood=charred_spruce,facing=south,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner"
+    },
+    "wood=charred_spruce,facing=north,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner",
+      "y": 180
+    },
+    "wood=charred_spruce,facing=east,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner",
+      "y": 180
+    },
+    "wood=charred_spruce,facing=west,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner"
+    },
+    "wood=charred_spruce,facing=south,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner",
+      "y": 270
+    },
+    "wood=charred_spruce,facing=north,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/german/waxed_oak_baluster_inner",
+      "y": 90
+    }
+  }
+}

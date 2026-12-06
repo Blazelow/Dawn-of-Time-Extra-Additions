@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "colour=white,painted_white=false": {"model": "dotea:block/puuc_original/painted_puuc_limestone_decorated"},
+    "colour=white,painted_white=true": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=orange": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=magenta": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=light_blue": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=yellow": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=lime": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=pink": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=gray": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=light_gray": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=cyan": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=purple": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=blue": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=brown": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=green": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=red": {"model": "dotea:block/painted_puuc_limestone_decorated"},
+    "colour=black": {"model": "dotea:block/painted_puuc_limestone_decorated"}
+  }
+}

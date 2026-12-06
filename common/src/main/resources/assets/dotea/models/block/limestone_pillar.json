@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "dotea:block/limestone_pillar_top",
+    "side": "dotea:block/limestone_pillar"
+  }
+}

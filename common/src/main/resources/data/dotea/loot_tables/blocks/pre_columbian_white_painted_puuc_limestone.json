@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dotea:pre_columbian_white_painted_puuc_limestone",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "dotea:pre_columbian_white_painted_puuc_limestone",
+              "properties": [
+                "colour", "painted_white"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

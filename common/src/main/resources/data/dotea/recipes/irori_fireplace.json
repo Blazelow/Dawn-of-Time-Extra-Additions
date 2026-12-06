@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:irori_fireplace"
+    }
+  ],
+  "result": {
+    "item": "dotea:irori_fireplace"
+  }
+}

@@ -1,0 +1,1084 @@
+{
+  "variants": {
+    "facing=east,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=east,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=north,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner"
+    },
+    "facing=south,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner"
+    },
+    "facing=south,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer"
+    },
+    "facing=south,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer"
+    },
+    "facing=south,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate"
+    },
+    "facing=south,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate"
+    },
+    "facing=south,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_boards_plate"
+    },
+    "facing=south,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate"
+    },
+    "facing=south,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate"
+    },
+    "facing=south,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate"
+    },
+    "facing=south,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate"
+    },
+    "facing=south,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate"
+    },
+    "facing=south,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_boards_plate"
+    },
+    "facing=south,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate"
+    },
+    "facing=south,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_boards_plate"
+    },
+    "facing=west,shape=inner_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner"
+    },
+    "facing=west,shape=inner_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner"
+    },
+    "facing=west,shape=inner_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_left,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer"
+    },
+    "facing=west,shape=outer_left,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer"
+    },
+    "facing=west,shape=outer_right,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=birch": {
+      "model": "dotea:block/birch_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=oak": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right,wood=warped": {
+      "model": "dotea:block/warped_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=acacia": {
+      "model": "dotea:block/acacia_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=bamboo": {
+      "model": "dotea:block/bamboo_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=birch": {
+      "model": "dotea:block/birch_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=cherry": {
+      "model": "dotea:block/cherry_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=crimson": {
+      "model": "dotea:block/crimson_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=dark_oak": {
+      "model": "dotea:block/dark_oak_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=jungle": {
+      "model": "dotea:block/jungle_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=mangrove": {
+      "model": "dotea:block/mangrove_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=oak": {
+      "model": "dotea:block/oak_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=spruce": {
+      "model": "dotea:block/oak_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=west,shape=straight,wood=warped": {
+      "model": "dotea:block/warped_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate"
+    },
+    "wood=charred_spruce,facing=north,shape=straight": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer"
+    },
+    "wood=charred_spruce,facing=north,shape=outer_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer"
+    },
+    "wood=charred_spruce,facing=south,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,shape=outer_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_outer",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=south,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner"
+    },
+    "wood=charred_spruce,facing=north,shape=inner_right": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=east,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner",
+      "y": 180,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=west,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner"
+    },
+    "wood=charred_spruce,facing=south,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner",
+      "y": 270,
+      "uvlock": true
+    },
+    "wood=charred_spruce,facing=north,shape=inner_left": {
+      "model": "dawnoftimebuilder:block/japanese/charred_spruce_boards_plate_inner",
+      "y": 90,
+      "uvlock": true
+    }
+  }
+}

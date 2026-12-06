@@ -24,14 +24,7 @@ public class ExtraAdditionsGroupButton extends Button {
         if (this.visible) {
             this.isHovered = mouseX >= this.getX() && mouseY >= this.getY()
                     && mouseX < this.getX() + this.width && mouseY < this.getY() + this.height;
-            graphics.pose().pushPose();
-            RenderSystem.clearColor(1.0F, 1.0F, 1.0F, this.alpha);
-            RenderSystem.enableBlend();
-            int state = !this.active ? 0 : this.isHoveredOrFocused() ? 2 : 1;
-            graphics.blitNineSliced(WIDGETS_LOCATION, this.getX(), this.getY(), this.getWidth(), this.getHeight(),
-                    20, 4, 200, 20, 0, 46 + state * 20);
-            RenderSystem.disableBlend();
-            graphics.pose().popPose();
+            super.renderWidget(graphics, mouseX, mouseY, partialTick);
             graphics.pose().pushPose();
             if (!this.active) {
                 graphics.setColor(0.5F, 0.5F, 0.5F, 1.0F);

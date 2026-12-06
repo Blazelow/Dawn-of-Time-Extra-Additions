@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:charred_spruce_roof_support"
+    }
+  ],
+  "result": {
+    "item": "dotea:japanese_roof_support"
+  }
+}

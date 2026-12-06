@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:chiseled_plastered_stone_frieze"
+    }
+  ],
+  "result": {
+    "item": "dotea:pre_columbian_chiseled_plastered_stone_frieze"
+  }
+}

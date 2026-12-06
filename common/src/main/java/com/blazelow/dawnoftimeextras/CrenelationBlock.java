@@ -11,6 +11,7 @@ import java.util.Map;
 import java.util.function.Predicate;
 
 public class CrenelationBlock extends CorneringBlock {
+
     private static final double HEIGHT = 14.657;
 
     private static final Map<Direction, VoxelShape> SHAPES = new EnumMap<>(Direction.class);
@@ -27,6 +28,7 @@ public class CrenelationBlock extends CorneringBlock {
     public CrenelationBlock(BlockBehaviour.Properties properties) {
         super(properties);
     }
+
 
     @Override
     protected VoxelShape sideShape(BlockState state, Direction side) {

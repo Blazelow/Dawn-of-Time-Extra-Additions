@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "dawnoftimebuilder:charred_spruce_foundation_slab"
+    }
+  ],
+  "result": {
+    "item": "dotea:japanese_foundation_column_slab"
+  }
+}

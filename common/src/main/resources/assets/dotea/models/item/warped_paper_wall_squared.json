@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "dotea:block/warped_paper_wall_squared"
+  }
+}
