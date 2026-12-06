@@ -85,6 +85,18 @@ public final class DecorationCatalog {
                     ResourceLocation.fromNamespaceAndPath(MOD_ID, "block/painted_relief/" + colour + "_lattice"),
                     Kind.LATTICE, colour, item));
         }
+        String[][] original = {{"blue_wave_template", "WAVE", "blue"}, {"blue_round_template", "ROUND", "blue"},
+                {"white_spiral_template", "SPIRAL", "white"}, {"stone_wave_template", "WAVE", "gray"},
+                {"stone_round_template", "ROUND", "gray"}, {"stone_spiral_template", "SPIRAL", "gray"}};
+        for (String[] template : original) {
+            Kind kind = Kind.valueOf(template[1]);
+            ResourceLocation item = ResourceLocation.fromNamespaceAndPath("dawnoftimebuilder", template[0]);
+            entries.put(item, new Entry(item,
+                    ResourceLocation.fromNamespaceAndPath("dawnoftimebuilder", "block/" + template[0]),
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "block/painted_shadow/dot_" + template[0]),
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "block/painted_relief/red_" + kind.id()),
+                    kind, template[2], item));
+        }
         return Collections.unmodifiableMap(entries);
     }
 

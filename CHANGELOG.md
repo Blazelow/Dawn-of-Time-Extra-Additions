@@ -28,6 +28,7 @@
 - You can now sit inside the pools
 - Added shader compatibility for the water
 - Right-clicking some metal blocks with a gold ingot, a diamond or a netherite ingot changes their metal, and their tooltip now says so
+- The original Dawn of Time wave, round and spiral templates can now also be used on Painted Stone and Painted Rimmed Stone
 - Roman frescos, big flower pots, futons and paper lanterns can now be painted white
 - Only Dawn of Time is needed now: Beyond Vanilla and Fusion are no longer dependencies
 
