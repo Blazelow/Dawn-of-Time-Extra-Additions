@@ -42,6 +42,8 @@ jobs:
           dependencies: |
             dawn-of-time(required)
             fabric-api(required)
+            jade(optional)
+            jei(optional)
 
       - name: Publish NeoForge
         uses: Kir-Antipov/mc-publish@v3.3
@@ -57,3 +59,5 @@ jobs:
           java: 21
           dependencies: |
             dawn-of-time(required)
+            jade(optional)
+            jei(optional)
