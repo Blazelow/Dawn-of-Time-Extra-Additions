@@ -32,6 +32,8 @@ jobs:
         with:
           curseforge-id: ${{ vars.CURSEFORGE_PROJECT_ID }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          modrinth-id: dawn-of-time-extra-additions
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           files: fabric/build/libs/*.jar
           name: DoT-Extra-Additions-fabric-1.21.1-${{ env.MOD_VERSION }}.jar
           changelog-file: CHANGELOG.md
@@ -50,6 +52,8 @@ jobs:
         with:
           curseforge-id: ${{ vars.CURSEFORGE_PROJECT_ID }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          modrinth-id: dawn-of-time-extra-additions
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           files: neoforge/build/libs/*.jar
           name: DoT-Extra-Additions-neoforge-1.21.1-${{ env.MOD_VERSION }}.jar
           changelog-file: CHANGELOG.md
