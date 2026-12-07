@@ -52,7 +52,7 @@ dependencies {
     modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
 
-    modCompileOnly files("../${libs_dot_fabric}")
+    modCompileOnly "maven.modrinth:dawn-of-time:jODs6mUr"
     modCompileOnly "maven.modrinth:jade:ahavHbAT"
     modCompileOnly "maven.modrinth:jei:jJOr2rUn"
     compileOnly 'com.google.code.findbugs:jsr305:3.0.2'

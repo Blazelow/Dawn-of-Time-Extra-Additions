@@ -52,7 +52,7 @@ mixin {
 
 dependencies {
     annotationProcessor "org.spongepowered:mixin:0.8.5:processor"
-    modCompileOnly name: 'dawnoftime-forge-1.20.1-1.5.53'
+    modCompileOnly "maven.modrinth:dawn-of-time:c3G5J1Io"
     modCompileOnly "maven.modrinth:jade:xJQHCmWJ"
     modCompileOnly "maven.modrinth:jei:ujE6Mlsq"
 }
